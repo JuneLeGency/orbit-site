@@ -68,3 +68,5 @@ Edit the bilingual public inventory in `scripts/capability_catalog.py` and run `
 ## Display modes
 
 Run `python3 scripts/render_display_modes.py` to regenerate the bilingual guide. The four tablet views use a single live 900 × 1600 guest canvas on a Xiaomi tablet; Xiaomi 12 Pro supplies the eight phone presets and two takeover captures. All screenshots use a dedicated reading-list fixture. Source captures and continuity receipts stay in the Android project’s local archive.
+
+The Android companion also has a compact stacked layout and separating-hinge geometry. The December 3 update adds real tablet transition footage, a Xiaomi 12 Pro compact view, and a synthetic chat handoff notice. Physical foldable postures remain pending. The Android project's local evidence folder is `.local/compat-lab/2026-12-02-companion-handoff/`.
