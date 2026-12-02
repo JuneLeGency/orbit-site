@@ -64,3 +64,7 @@ The bilingual homepage links to public GitHub Issues in this repository, with bu
 ## Capability matrix
 
 Edit the bilingual public inventory in `scripts/capability_catalog.py` and run `python3 scripts/render_capabilities.py`. Coverage cells describe documented interfaces. Evidence labels refer to the example explained in each row. The reference inventory is the Android project's `docs/testing/orbit-capability-channel-matrix.md` (virtual-app/host table, connector table and acceptance index). Keep device logs, account details and private paths out of the public export.
+
+## Display modes
+
+Run `python3 scripts/render_display_modes.py` to regenerate the bilingual guide. The four tablet views use a single live 900 × 1600 guest canvas on a Xiaomi tablet; Xiaomi 12 Pro supplies the eight phone presets and two takeover captures. All screenshots use a dedicated reading-list fixture. Source captures and continuity receipts stay in the Android project’s local archive.

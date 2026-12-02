@@ -9,3 +9,6 @@ console.log('PASS: compatibility report locale routing');
 
 assert.match(run({path:'capabilities.html',query:'?lang=en',hash:'#connectors',blocked:true}).redirect,/capabilities.en.html\?lang=en#connectors$/);
 assert.equal(run({path:'capabilities.en.html',browser:'en-US'}).lang,'en');
+
+assert.match(run({path:'display-modes.html',query:'?lang=en',hash:'#companion',blocked:true}).redirect,/display-modes.en.html\?lang=en#companion$/);
+assert.equal(run({path:'display-modes.en.html',browser:'en-US'}).lang,'en');
