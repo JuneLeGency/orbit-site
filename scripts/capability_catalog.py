@@ -1,0 +1,72 @@
+"""Public capability families, curated from Orbit's capability-channel matrix (2026-12-02).
+Columns in each row follow the channel order below. Y=available, P=partial,
+N=no direct interface, U=not established in the inventory. Evidence is row-scoped.
+"""
+CHANNELS = {
+    "fn": ("Agent 函数", "Agent functions"), "aidl": ("签名 AIDL", "Signed AIDL"),
+    "http": ("MCP HTTP", "MCP HTTP"), "stdio": ("MCP stdio", "MCP stdio"),
+    "device": ("设备 CLI", "Device CLI"), "socket": ("本地 Socket", "Local socket"),
+    "adb": ("电脑 CLI / ADB", "Host CLI / ADB"), "appf": ("AppFunctions", "AppFunctions"),
+    "shell": ("内置 Shell", "Agent shell"), "desktop": ("Desktop MCP", "Desktop MCP"),
+}
+RUNTIME = ("fn", "aidl", "http", "stdio", "device", "socket", "adb", "appf")
+CONNECT = ("fn", "shell", "http", "stdio", "desktop", "adb")
+# zh, en, support, example identifiers, Chinese and English scope/evidence
+RUNTIME_ROWS = [
+ ("能力发现与空间列表","Capabilities & space inventory","YYYYYYPY","runtime.capabilities · users","列表包含空间内的安装数量。桌面可经 agent-call 查询完整能力。","Spaces report their installed app count. The host CLI can request full capabilities via agent-call."),
+ ("应用搜索、分页与状态","App search, paging & status","YYYYYYYY","agent-apps · agent-status","设备验证了分页、偏移及已安装和未安装对照。桌面高级查询经 Socket。","Device checks cover offsets, paging and installed/absent controls. Advanced host queries use the socket."),
+ ("创建与删除空间","Create & delete spaces","NYYYYYYY","create-user · delete-user","同签名 AIDL 在隔离空间完成创建、安装和清理。","A signed AIDL client created, populated and removed a test space."),
+ ("克隆、卸载与清除应用数据","Clone, uninstall & clear app data","NYYYYYYY","runtime.apps.clone","受 Runtime 变更开关和目标空间约束。已验证分身安装与卸载。","Requires runtime mutations and a target space. Installation and uninstall were device-tested."),
+ ("安装 APK 与拆分包","Install APKs & split packages","NPPPYYYP","install-apk · installApk","ADB 验证了拆分包；AIDL 使用单 APK 文件描述符。MCP 可克隆已安装应用。AppFunctions 使用单 APK URI。","Split APKs were tested over ADB. AIDL takes one APK descriptor. MCP supports cloning an installed app. AppFunctions takes a single APK URI."),
+ ("启动、停止、重启与等待","Launch, stop, restart & wait","PYYYYYYY","agent-launch · agent-wait","内置工具可启动分身。MCP 启动使用 Orbit 设置中的显示模式。","The built-in tool can launch a clone. MCP launches honor the configured display mode."),
+ ("显示状态与主屏接管","Display state & handoff","PYYYYYYY","agent-display-context","显示回执区分独立显示与主屏。固定画布、原生画中画等模式有独立测试记录。","Receipts distinguish dedicated displays from the main screen. Fixed canvas and native PiP have separate device runs."),
+ ("界面树、截图与元素标注","UI tree, screenshots & SoM","YYYYYYYY","openArtifact · resources/read","在同一快照上比较过树、截图和标注图的字节。AppFunctions 分块读取已装配，系统调用待验。","Tree, screen and marked-view bytes were compared for the same snapshot. Platform execution of AppFunctions chunked reads is pending."),
+ ("精确查找控件","Exact element lookup","YYYYYYYY","agent-find · agent_ui_find · findUi","同名按钮返回两个候选；会话过期时拒绝。五条外部通道及 AIDL 有真机记录。","Duplicate labels returned two candidates; stale sessions were rejected. Verified on five external routes and AIDL."),
+ ("点击、输入、滚动与返回","Click, type, scroll & navigate","YYYYYYYY","agent-ui-click · actUiGuarded","动作绑定快照。真机验证过点击后读回，以及过期显示会话拒绝。","Actions bind to a snapshot. Device tests confirmed click readback and stale display rejection."),
+ ("执行追踪","Execution diagnostics","PNYYYYYN","diagnostics.recent","内置 Agent 可见工具回执，桌面通过 agent-call 读取近期诊断。","The agent sees tool receipts. The host can query recent diagnostics via agent-call."),
+ ("分身进程内存","Virtual process memory","PNYYPNYN","orbit_agent.sh memory","独立插件经 MCP 或专用 CLI 提供 24 项操作，范围限于获准的分身进程。","The separate plugin exposes 24 operations via MCP or its dedicated CLI, scoped to authorized guest processes."),
+ ("实体 App 观察与操作","Physical app inspection & control","YNNNNNPN","orbit_app · android-a11y-cli","需要单独的主屏授权。Debug 会话入口可调用实体工具。真机已验证跨屏采集。","Main-screen access has separate consent. Debug sessions can call physical tools. Cross-screen collection was device-tested."),
+ ("运行、界面与显示设置","Runtime, UI & display settings","PPPPPPYP","agent-runtime-set · agent-display-set","桌面能读写开关；其他入口以查询为主。测试覆盖通道单独停用与恢复。","The host CLI reads and writes switches. Other routes mainly query them. Device tests cover disabling and restoring individual routes."),
+ ("宿主设置、模型与草稿","Host settings, models & drafts","PNNNNNPN","host-open · host-models · host-draft-model","宿主内部接口提供状态投影与页面导航。Release 支持指定草稿写入；全局模型写入仍有缺口。","Internal host interfaces expose status and navigation. Release supports targeted draft writes. Global model writes remain incomplete."),
+]
+CONNECT_ROWS = [
+ ("SIM 与本机号码","SIMs & device phone number","YYNNNN","phone_connection · android-phone","单活动 SIM 已真机核对。多活动 SIM 和系统无号码场景待验。","Single active SIM verified on device. Multiple active SIMs and unavailable numbers remain pending."),
+ ("短信与蜂窝电话","SMS & cellular calls","YYNNNN","phone_connection · android-sms · android-phone","运营商短信和真实电话接听、保持、恢复、挂断已有记录。线路切换、锁屏和双通话待验。","Carrier SMS and real call answer, hold, resume and hang-up were tested. Line switching, lock screen and concurrent calls remain pending."),
+ ("实体验证码填充","Physical OTP autofill","YYNNNN","sms_otp · android-sms-otp","按次确认，真实运营商测试短信已填入目标字段，模型只读填充状态。","Single-use confirmation. A carrier test SMS filled the intended field; the model received fill status."),
+ ("分身验证码与登录","Virtual OTP & login","YNNNNN","virtual_sms_code · virtual_sms_login","合成分身已完成等待、填入和读回。钉钉真实登录仍需账号完成额外认证。","A virtual fixture completed wait, fill and readback. Real DingTalk sign-in requires additional account verification."),
+ ("最近使用的应用","Recent app usage","YYNNNN","app_usage · android-app-usage","真机读回最近使用记录，需系统使用情况访问权。","Recent usage was read on-device with Android usage access."),
+ ("通知历史与触发","Notification history & triggers","PYNNNP","android-notification · host-connections","Shell 可按授权来源查询。ADB 可检查监听连接状态。原始记录与模型视图分层。","Shell queries authorized sources. ADB can inspect listener state. Raw history and model projections are kept separate."),
+ ("日历批量与事件触发","Calendar batches & triggers","PYNNNP","android-calendar · host-schedule-status","真机验证原子批量写入与应用冷启动触发；整机重启后仍待验。","Atomic writes and cold app start triggers were tested. Device reboot recovery remains pending."),
+ ("本地提醒","Local reminders","YYNNNP","local_reminders · android-reminders","真机改期后按新时间投递，归档对照保持静默；桌面仅查询计划状态。","Rescheduled reminders fired at the new time; archived controls stayed silent. The host can inspect scheduler state."),
+ ("健康数据","Health data","PYNNNN","android-health","Health Connect 在真机夹具中验证来源过滤、聚合与空结果。","A Health Connect device fixture verified source filtering, aggregation and empty results."),
+ ("智能家居","Smart home","YYNNNN","smart_home · android-home","Home Assistant 回环端点已实测读写，实际家居服务与设备待验。","Read/write tested against a loopback Home Assistant endpoint. Physical home devices remain pending."),
+ ("低功耗蓝牙","Bluetooth LE","YYNNNN","bluetooth · android-bluetooth","已用真实外设读写，并验证撤回授权后的行为。","Read/write tested with a physical peripheral, including revocation."),
+ ("NFC 标签","NFC tags","YYNNNN","nfc_tag · android-nfc","设备已验证读卡窗口退出。实体 NDEF 标签读写待验。","Reader-window dismissal was verified on-device. Physical NDEF tag read/write remains pending."),
+ ("通讯录、位置与相册","Contacts, location & photos","PYNNNN","android-contacts · android-location · android-photos","通过系统权限和内置 Shell 访问。本行记录入口，具体操作的授权各自生效。","Access uses Android permissions and the agent shell. Individual operations have their own authorization."),
+ ("网页附件上传","Browser attachment upload","YPNNNU","browser_use · upload_file","真机验证受批准字段的附件上传、接收端字节一致及字段被替换时的拒绝。Shell 仅覆盖部分浏览器操作。","Device tests verified approved uploads, byte-for-byte receipt and rejection after field replacement. Shell covers a subset of browser actions."),
+ ("文件与会话记忆","Files & conversation memory","YPNNNU","file_read · file_write","文件和记忆工具受会话边界约束；Shell 暴露部分会话能力。","File and memory tools are scoped to the conversation. The shell exposes part of the session interface."),
+ ("电脑派发任务","Desktop task dispatch","UUNNYY","orbit_desktop_submit","电脑 CLI 与独立 Desktop MCP 可提交任务、读回回执。授权 ADB 与配对 TLS 连接已有真机记录。","The desktop CLI and dedicated Desktop MCP submit jobs and read receipts. Authorized ADB and paired TLS were verified on-device."),
+ ("AI 通话与 VoIP","AI calls & VoIP","UUNNNP","voip-preflight · voip-status · voip-stop","设置页按空间和应用授权。桌面可查状态及停止 AI 会话。合成来电已验证，真实钉钉对端听音待验。","Settings bind consent to an app and space. The host can inspect and stop AI sessions. Synthetic calls passed; real DingTalk peer audio is pending."),
+ ("剪贴板与设备信息","Clipboard & device information","PYUUUN","android-clipboard · android-device","设备端已注册原生命令，Agent 可在获准的会话中通过 Shell 调用。","Registered native commands can be called from the shell of an authorized agent session."),
+ ("闹钟与计划任务","Alarms & scheduled tasks","PYUUUP","android-alarm · startrek-scheduled · host-schedule-status","Shell 管理计划任务；桌面可读取授权与调度状态。","The shell manages scheduled tasks. The host can inspect authorization and scheduling state."),
+ ("语音合成、识别与播放","Speech synthesis, recognition & playback","PYUUUU","android-speak · android-speech · android-player","这些原生入口在手机内执行，实际可用操作取决于权限和已配置的服务。","Native commands run on the phone. Operations depend on permissions and configured services."),
+ ("天气与系统打开操作","Weather & Android open actions","PYUUUU","android-weather · android-open","内置 Shell 已注册天气和系统打开命令。","Weather and Android open commands are registered in the agent shell."),
+ ("会话配置与模型调用","Session configuration & model calls","PYUUUP","startrek-config · startrek-model-use · startrek-sessions-cli","本机命令可操作会话配置；ADB 提供模型路由读回及指定草稿操作。","Local commands access session configuration. ADB exposes routing readback and targeted draft operations."),
+ ("无障碍与 Shizuku","Accessibility & Shizuku","PYUUUP","android-a11y-cli · android-shizuku-cli","依赖各自的系统授权与服务状态。桌面可检查实体屏幕就绪状态。","Requires the corresponding Android permissions and services. The host can inspect physical-screen readiness."),
+
+]
+
+# Level refers to the particular example in the scope note, not every cell.
+LEVELS = {
+    "contract": ("接口已定义", "Interface documented"),
+    "device": ("真机验证", "Device tested"),
+    "live": ("真实业务验证", "Live flow tested"),
+}
+ROW_LEVEL = {
+    "Apps & host": ["device"] * 15,
+    "System & session connectors": [
+        "device", "live", "live", "device", "device", "device", "device", "device",
+        "device", "device", "device", "device", "contract", "live", "contract", "live", "device",
+        "contract", "device", "contract", "contract", "contract", "device",
+    ],
+}

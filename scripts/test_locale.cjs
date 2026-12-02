@@ -6,3 +6,6 @@ assert.match(run({path:'compatibility.html',browser:'en-US',hash:'#native-checkl
 assert.equal(run({path:'compatibility.en.html',query:'?lang=en',browser:'zh-CN'}).lang,'en');
 assert.match(run({path:'compatibility.en.html',saved:'zh'}).redirect,/compatibility.html$/);
 console.log('PASS: compatibility report locale routing');
+
+assert.match(run({path:'capabilities.html',query:'?lang=en',hash:'#connectors',blocked:true}).redirect,/capabilities.en.html\?lang=en#connectors$/);
+assert.equal(run({path:'capabilities.en.html',browser:'en-US'}).lang,'en');
