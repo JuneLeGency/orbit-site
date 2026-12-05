@@ -382,6 +382,25 @@
       "mainScreenEn": "All devices accepted the policy. The Pad reached the investment dashboard in the switchable entrepreneur view. Xiaomi 12 reached the same view after relaunch. Xiaomi 17 remained on the branded splash screen even after reopening."
     },
     {
+      "package": "com.anjuke.android.app",
+      "name": "安居客",
+      "category": "居家生活",
+      "categoryEn": "Lifestyle",
+      "version": "17.42.0",
+      "icon": "assets/icons/com.anjuke.android.app.png",
+      "iconKind": "declared-bitmap",
+      "alias": "",
+      "versionCode": "322404",
+      "sha256": "ba608d5721c23b613687055e96349b0dda5cb11f6112ab303289373e87c017a3",
+      "results": {
+        "mi17": "HOME_NOT_REACHED",
+        "pad": "HOME_UNVERIFIED",
+        "mi12": "HOME_UNVERIFIED"
+      },
+      "mainScreen": "三机点过“同意并继续”。小米 17 进程停止，再次打开仍未就绪；平板和小米 12 进程就绪，但首次及重开后的截图均为黑屏，首页未核实",
+      "mainScreenEn": "After consent Xiaomi 17 stopped and did not become ready on relaunch. The Pad and Xiaomi 12 reported ready processes but captures remained black before and after reopening; Home could not be verified."
+    },
+    {
       "package": "com.tencent.mm",
       "name": "微信",
       "category": "聊天社交",
@@ -1667,23 +1686,6 @@
       "alias": "",
       "versionCode": "200006053",
       "sha256": "862a9e70893107b59f02ad243d0dd0d880c805edf88fb972dd87aea1caf80fc6",
-      "results": {
-        "mi17": "PENDING",
-        "pad": "PENDING",
-        "mi12": "PENDING"
-      }
-    },
-    {
-      "package": "com.anjuke.android.app",
-      "name": "安居客",
-      "category": "居家生活",
-      "categoryEn": "Lifestyle",
-      "version": "17.42.0",
-      "icon": "assets/icons/com.anjuke.android.app.png",
-      "iconKind": "declared-bitmap",
-      "alias": "",
-      "versionCode": "322404",
-      "sha256": "ba608d5721c23b613687055e96349b0dda5cb11f6112ab303289373e87c017a3",
       "results": {
         "mi17": "PENDING",
         "pad": "PENDING",
