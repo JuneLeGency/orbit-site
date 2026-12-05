@@ -2358,6 +2358,25 @@
       "mainScreenEn": "Tencent Maps home with the map, place search, travel controls, and bottom navigation"
     },
     {
+      "package": "com.tencent.tmgp.sixrooms",
+      "name": "六间房秀场",
+      "category": "影音视听",
+      "categoryEn": "Audio & video",
+      "version": "10.3.4.1",
+      "icon": "assets/icons/com.tencent.tmgp.sixrooms.png",
+      "iconKind": "declared-bitmap",
+      "alias": "",
+      "versionCode": "793",
+      "sha256": "ff00b5ae60cdb058d38346236427604c15ef17051801fec8e236a5a6e9185da7",
+      "results": {
+        "mi17": "LOGIN_REQUIRED",
+        "pad": "LOGIN_REQUIRED",
+        "mi12": "LOGIN_REQUIRED"
+      },
+      "mainScreen": "三台同意隐私协议后均显示六间房秀场登录页，首页未核实",
+      "mainScreenEn": "All three displayed the Six Rooms login screen after accepting the privacy agreement. Home was not verified"
+    },
+    {
       "package": "com.tencent.mm",
       "name": "微信",
       "category": "聊天社交",
@@ -2504,23 +2523,6 @@
       "alias": "QQ Browser",
       "versionCode": "9615190",
       "sha256": "69e8a5cb32a3085a4d41c3b0173b0c15a35fecdf2f328cc8adedea212d2edf9b",
-      "results": {
-        "mi17": "PENDING",
-        "pad": "PENDING",
-        "mi12": "PENDING"
-      }
-    },
-    {
-      "package": "com.tencent.tmgp.sixrooms",
-      "name": "六间房秀场",
-      "category": "影音视听",
-      "categoryEn": "Audio & video",
-      "version": "10.3.4.1",
-      "icon": "assets/icons/com.tencent.tmgp.sixrooms.png",
-      "iconKind": "declared-bitmap",
-      "alias": "",
-      "versionCode": "793",
-      "sha256": "ff00b5ae60cdb058d38346236427604c15ef17051801fec8e236a5a6e9185da7",
       "results": {
         "mi17": "PENDING",
         "pad": "PENDING",
