@@ -1997,6 +1997,25 @@
       "mainScreenEn": "All three accepted consent and showed Home behind an update dialog. The unobscured screen was unverified. Two devices reported the update downloaded; installation was not confirmed."
     },
     {
+      "package": "com.rj.syslearning",
+      "name": "同步学",
+      "category": "学习教育",
+      "categoryEn": "Education",
+      "version": "7.3.7",
+      "icon": "assets/icons/com.rj.syslearning.png",
+      "iconKind": "declared-bitmap",
+      "alias": "",
+      "versionCode": "243",
+      "sha256": "c8ae7d816eeaae0b2747d4df8bd3db61a34307dc2ef2fbbe10094aae6ba5fdd9",
+      "results": {
+        "mi17": "AGE_CHOICE_REQUIRED",
+        "pad": "AGE_CHOICE_REQUIRED",
+        "mi12": "AGE_CHOICE_REQUIRED"
+      },
+      "mainScreen": "三台均点击同意隐私协议，随后停在青少年保护计划年龄确认页。未选择年龄，主界面未验收，保留 APK",
+      "mainScreenEn": "All three agreed to the privacy notice and reached the age confirmation prompt. No age was selected."
+    },
+    {
       "package": "com.tencent.mm",
       "name": "微信",
       "category": "聊天社交",
@@ -2313,23 +2332,6 @@
       "alias": "Hongguo",
       "versionCode": "72932",
       "sha256": "6957c303f25f6f49fb5d25a27e30edc6ebf3a24cefb03fe63a4e7b3cd4073192",
-      "results": {
-        "mi17": "PENDING",
-        "pad": "PENDING",
-        "mi12": "PENDING"
-      }
-    },
-    {
-      "package": "com.rj.syslearning",
-      "name": "同步学",
-      "category": "学习教育",
-      "categoryEn": "Education",
-      "version": "7.3.7",
-      "icon": "assets/icons/com.rj.syslearning.png",
-      "iconKind": "declared-bitmap",
-      "alias": "",
-      "versionCode": "243",
-      "sha256": "c8ae7d816eeaae0b2747d4df8bd3db61a34307dc2ef2fbbe10094aae6ba5fdd9",
       "results": {
         "mi17": "PENDING",
         "pad": "PENDING",
