@@ -2054,6 +2054,25 @@
       "mainScreenEn": "Meituan home with service categories and recommendations"
     },
     {
+      "package": "com.sankuai.moviepro",
+      "name": "猫眼专业版",
+      "category": "居家生活",
+      "categoryEn": "Lifestyle",
+      "version": "8.13.1",
+      "icon": "assets/icons/com.sankuai.moviepro.png",
+      "iconKind": "declared-bitmap",
+      "alias": "",
+      "versionCode": "8013011",
+      "sha256": "68cf65f744d75cc8b8f2016c500734a26d3fe242598b4aad8e4423fab13b8fad",
+      "results": {
+        "mi17": "PASS",
+        "pad": "PASS",
+        "mi12": "PASS"
+      },
+      "mainScreen": "猫眼专业版票房首页，显示票房大盘和票房排名",
+      "mainScreenEn": "Maoyan Pro box-office home showing the market total and rankings"
+    },
+    {
       "package": "com.tencent.mm",
       "name": "微信",
       "category": "聊天社交",
@@ -2676,23 +2695,6 @@
       "alias": "",
       "versionCode": "340",
       "sha256": "a9f49b9747c3b4f5d25ff9f60e283ebb7265bec0b686913aab8839268ef27262",
-      "results": {
-        "mi17": "PENDING",
-        "pad": "PENDING",
-        "mi12": "PENDING"
-      }
-    },
-    {
-      "package": "com.sankuai.moviepro",
-      "name": "猫眼专业版",
-      "category": "居家生活",
-      "categoryEn": "Lifestyle",
-      "version": "8.13.1",
-      "icon": "assets/icons/com.sankuai.moviepro.png",
-      "iconKind": "declared-bitmap",
-      "alias": "",
-      "versionCode": "8013011",
-      "sha256": "68cf65f744d75cc8b8f2016c500734a26d3fe242598b4aad8e4423fab13b8fad",
       "results": {
         "mi17": "PENDING",
         "pad": "PENDING",
