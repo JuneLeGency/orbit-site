@@ -1066,6 +1066,25 @@
       "mainScreenEn": "All three accepted consent and reached the recommendations home with articles and navigation after leaving the promotional sign-in page."
     },
     {
+      "package": "com.fenbi.android.leo",
+      "name": "小猿AI",
+      "category": "学习教育",
+      "categoryEn": "Education",
+      "version": "3.142.2",
+      "icon": "assets/icons/com.fenbi.android.leo.png",
+      "iconKind": "declared-bitmap",
+      "alias": "",
+      "versionCode": "31420299",
+      "sha256": "ffaaa1286cbc8f5a9833ae97dd1e495413d21a7307bce41bc6830cd9398e6781",
+      "results": {
+        "mi17": "AGE_CHOICE_REQUIRED",
+        "pad": "AGE_CHOICE_REQUIRED",
+        "mi12": "AGE_CHOICE_REQUIRED"
+      },
+      "mainScreen": "三机均点击同意并使用，随后到达青少年守护年龄确认页。未选择年龄，未验收首页，保留 APK",
+      "mainScreenEn": "All three accepted the privacy notice and reached the age confirmation screen. No age was selected and Home was unverified."
+    },
+    {
       "package": "com.tencent.mm",
       "name": "微信",
       "category": "聊天社交",
@@ -1552,23 +1571,6 @@
       "alias": "",
       "versionCode": "484",
       "sha256": "cee108601d973340baf605147762465231049236d82d89840b0658752d80f9f5",
-      "results": {
-        "mi17": "PENDING",
-        "pad": "PENDING",
-        "mi12": "PENDING"
-      }
-    },
-    {
-      "package": "com.fenbi.android.leo",
-      "name": "小猿AI",
-      "category": "学习教育",
-      "categoryEn": "Education",
-      "version": "3.142.2",
-      "icon": "assets/icons/com.fenbi.android.leo.png",
-      "iconKind": "declared-bitmap",
-      "alias": "",
-      "versionCode": "31420299",
-      "sha256": "ffaaa1286cbc8f5a9833ae97dd1e495413d21a7307bce41bc6830cd9398e6781",
       "results": {
         "mi17": "PENDING",
         "pad": "PENDING",
