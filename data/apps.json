@@ -2035,6 +2035,25 @@
       "mainScreenEn": "All three reached the initial personalized-plan questionnaire after consent. No skip control was visible and Home was unverified."
     },
     {
+      "package": "com.sankuai.meituan",
+      "name": "美团",
+      "category": "居家生活",
+      "categoryEn": "Lifestyle",
+      "version": "12.66.202",
+      "icon": "assets/icons/com.sankuai.meituan.png",
+      "iconKind": "adaptive-bitmap-fallback",
+      "alias": "Meituan",
+      "versionCode": "1200660202",
+      "sha256": "0253d1ba875e157582ac040ae76f4709251ed55785ed18d238111f9cddae2945",
+      "results": {
+        "mi17": "PASS",
+        "pad": "PASS",
+        "mi12": "PASS"
+      },
+      "mainScreen": "美团首页，已显示服务分类和推荐内容",
+      "mainScreenEn": "Meituan home with service categories and recommendations"
+    },
+    {
       "package": "com.tencent.mm",
       "name": "微信",
       "category": "聊天社交",
@@ -2674,23 +2693,6 @@
       "alias": "",
       "versionCode": "8013011",
       "sha256": "68cf65f744d75cc8b8f2016c500734a26d3fe242598b4aad8e4423fab13b8fad",
-      "results": {
-        "mi17": "PENDING",
-        "pad": "PENDING",
-        "mi12": "PENDING"
-      }
-    },
-    {
-      "package": "com.sankuai.meituan",
-      "name": "美团",
-      "category": "居家生活",
-      "categoryEn": "Lifestyle",
-      "version": "12.66.202",
-      "icon": "assets/icons/com.sankuai.meituan.png",
-      "iconKind": "adaptive-bitmap-fallback",
-      "alias": "Meituan",
-      "versionCode": "1200660202",
-      "sha256": "0253d1ba875e157582ac040ae76f4709251ed55785ed18d238111f9cddae2945",
       "results": {
         "mi17": "PENDING",
         "pad": "PENDING",
