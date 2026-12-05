@@ -1864,6 +1864,25 @@
       "mainScreenEn": "All three dismissed the sign-in reminder, accepted consent and reached the notes home with search, view and create controls."
     },
     {
+      "package": "com.psyone.brainmusic",
+      "name": "小睡眠",
+      "category": "医疗健康",
+      "categoryEn": "Health",
+      "version": "7.0.7",
+      "icon": "assets/icons/com.psyone.brainmusic.png",
+      "iconKind": "declared-bitmap",
+      "alias": "",
+      "versionCode": "257",
+      "sha256": "18012a1b554b4f7d244967800e1d3366ba12a9a760bbeb0701ae6d85662f4912",
+      "results": {
+        "mi17": "HOME_NOT_REACHED",
+        "pad": "HOME_NOT_REACHED",
+        "mi12": "HOME_NOT_REACHED"
+      },
+      "mainScreen": "三机均取得协议点击回执，随后前台为其他页面，未见目标应用首页。保留 APK",
+      "mainScreenEn": "Consent taps were recorded on all three devices, but subsequent captures showed other screens. Home was not observed."
+    },
+    {
       "package": "com.tencent.mm",
       "name": "微信",
       "category": "聊天社交",
@@ -2418,23 +2437,6 @@
       "alias": "",
       "versionCode": "100110037",
       "sha256": "4782feb07b760dfd2bd6c94087b7a2acf24062157f86b37e210b551e5eb78744",
-      "results": {
-        "mi17": "PENDING",
-        "pad": "PENDING",
-        "mi12": "PENDING"
-      }
-    },
-    {
-      "package": "com.psyone.brainmusic",
-      "name": "小睡眠",
-      "category": "医疗健康",
-      "categoryEn": "Health",
-      "version": "7.0.7",
-      "icon": "assets/icons/com.psyone.brainmusic.png",
-      "iconKind": "declared-bitmap",
-      "alias": "",
-      "versionCode": "257",
-      "sha256": "18012a1b554b4f7d244967800e1d3366ba12a9a760bbeb0701ae6d85662f4912",
       "results": {
         "mi17": "PENDING",
         "pad": "PENDING",
