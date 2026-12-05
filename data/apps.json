@@ -135,6 +135,25 @@
       "mainScreenEn": "All three devices opened the drawing canvas with pen, layer and undo controls after consent and guest entry."
     },
     {
+      "package": "cn.medlive.guideline.android",
+      "name": "临床指南",
+      "category": "医疗健康",
+      "categoryEn": "Health",
+      "version": "9.15.0",
+      "icon": "assets/icons/cn.medlive.guideline.android.png",
+      "iconKind": "declared-bitmap",
+      "alias": "",
+      "versionCode": "450",
+      "sha256": "7a0a876e3fe63fb5be19a5e4a918704b395b918ef3b5b646fbfa55f367565080",
+      "results": {
+        "mi17": "PASS",
+        "pad": "PASS",
+        "mi12": "PASS"
+      },
+      "mainScreen": "三机勾选已阅读并点同意后，进入“指南推荐”首页，可见指南列表、搜索框和“指南解读”入口",
+      "mainScreenEn": "After checking the agreement and tapping consent, all three devices reached the recommended guideline list, search field and guideline interpretation entry."
+    },
+    {
       "package": "com.tencent.mm",
       "name": "微信",
       "category": "聊天社交",
@@ -1250,23 +1269,6 @@
       "alias": "",
       "versionCode": "2026091301",
       "sha256": "4950039429d12de8d5913b011f2316f77e09d6c66739d96b12f2d87158a373af",
-      "results": {
-        "mi17": "PENDING",
-        "pad": "PENDING",
-        "mi12": "PENDING"
-      }
-    },
-    {
-      "package": "cn.medlive.guideline.android",
-      "name": "临床指南",
-      "category": "医疗健康",
-      "categoryEn": "Health",
-      "version": "9.15.0",
-      "icon": "assets/icons/cn.medlive.guideline.android.png",
-      "iconKind": "declared-bitmap",
-      "alias": "",
-      "versionCode": "450",
-      "sha256": "7a0a876e3fe63fb5be19a5e4a918704b395b918ef3b5b646fbfa55f367565080",
       "results": {
         "mi17": "PENDING",
         "pad": "PENDING",
