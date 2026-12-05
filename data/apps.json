@@ -1959,6 +1959,25 @@
       "mainScreenEn": "Both phones accepted consent and reached the audio tools home. The tablet's consent control remained clipped after scrolling."
     },
     {
+      "package": "com.qq.ac.android",
+      "name": "腾讯动漫",
+      "category": "图书阅读",
+      "categoryEn": "Reading",
+      "version": "13.0.8",
+      "icon": "assets/icons/com.qq.ac.android.png",
+      "iconKind": "declared-bitmap",
+      "alias": "",
+      "versionCode": "247",
+      "sha256": "17ff93cf8ce4fbb26a61ea72b9bc1d60052c8e943ad7d064fc3646d1783aea8f",
+      "results": {
+        "mi17": "PASS",
+        "pad": "PASS",
+        "mi12": "PASS"
+      },
+      "mainScreen": "三机同意协议、跳过偏好并关闭提示后进入精选首页。小米 17 首次内容加载失败，点刷新后显示分类和作品卡片",
+      "mainScreenEn": "All three accepted consent and reached Featured Home. Xiaomi 17 initially failed to load content, then rendered categories and titles after refresh."
+    },
+    {
       "package": "com.tencent.mm",
       "name": "微信",
       "category": "聊天社交",
@@ -2836,23 +2855,6 @@
       "alias": "",
       "versionCode": "671",
       "sha256": "72ed58011bef7ade4cf90252a390a16911cc69aa4a65c4e2698735c0338292aa",
-      "results": {
-        "mi17": "PENDING",
-        "pad": "PENDING",
-        "mi12": "PENDING"
-      }
-    },
-    {
-      "package": "com.qq.ac.android",
-      "name": "腾讯动漫",
-      "category": "图书阅读",
-      "categoryEn": "Reading",
-      "version": "13.0.8",
-      "icon": "assets/icons/com.qq.ac.android.png",
-      "iconKind": "declared-bitmap",
-      "alias": "",
-      "versionCode": "247",
-      "sha256": "17ff93cf8ce4fbb26a61ea72b9bc1d60052c8e943ad7d064fc3646d1783aea8f",
       "results": {
         "mi17": "PENDING",
         "pad": "PENDING",
