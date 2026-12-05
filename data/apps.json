@@ -933,6 +933,25 @@
       "mainScreenEn": "All three accepted consent, completed onboarding, skipped sign-in and reached the bookstore."
     },
     {
+      "package": "com.dw.btime",
+      "name": "亲宝宝",
+      "category": "医疗健康",
+      "categoryEn": "Health",
+      "version": "11.15.5",
+      "icon": "assets/icons/com.dw.btime.png",
+      "iconKind": "declared-bitmap",
+      "alias": "",
+      "versionCode": "3800",
+      "sha256": "414ee1e1ed31ad1f6bbac8890ccd1e5c2301f826b231e5056718acc6bfb0748c",
+      "results": {
+        "mi17": "PASS",
+        "pad": "PASS",
+        "mi12": "PASS"
+      },
+      "mainScreen": "三机同意隐私协议后跳过登录和添加宝宝，选择宝宝模式，进入显示云相册和成长记录入口的主界面",
+      "mainScreenEn": "All three accepted consent and reached the baby-mode home with album and growth features after skipping sign-in and setup."
+    },
+    {
       "package": "com.tencent.mm",
       "name": "微信",
       "category": "聊天社交",
@@ -1810,23 +1829,6 @@
       "alias": "",
       "versionCode": "2026091301",
       "sha256": "4950039429d12de8d5913b011f2316f77e09d6c66739d96b12f2d87158a373af",
-      "results": {
-        "mi17": "PENDING",
-        "pad": "PENDING",
-        "mi12": "PENDING"
-      }
-    },
-    {
-      "package": "com.dw.btime",
-      "name": "亲宝宝",
-      "category": "医疗健康",
-      "categoryEn": "Health",
-      "version": "11.15.5",
-      "icon": "assets/icons/com.dw.btime.png",
-      "iconKind": "declared-bitmap",
-      "alias": "",
-      "versionCode": "3800",
-      "sha256": "414ee1e1ed31ad1f6bbac8890ccd1e5c2301f826b231e5056718acc6bfb0748c",
       "results": {
         "mi17": "PENDING",
         "pad": "PENDING",
