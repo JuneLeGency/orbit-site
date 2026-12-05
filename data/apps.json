@@ -762,6 +762,25 @@
       "mainScreenEn": "All three accepted consent and dismissed the youth-mode prompt. Two captures showed black content while the primary processes were ready. Home could not be verified."
     },
     {
+      "package": "com.codoon.gps",
+      "name": "咕咚",
+      "category": "体育运动",
+      "categoryEn": "Sports & fitness",
+      "version": "10.81.0",
+      "icon": "assets/icons/com.codoon.gps.png",
+      "iconKind": "declared-bitmap",
+      "alias": "",
+      "versionCode": "5680",
+      "sha256": "1b5e26c01d05c6b8e17ce4728cf8c4849617a3ac8cbf6c1d12372611ea401ee3",
+      "results": {
+        "mi17": "PASS",
+        "pad": "PASS",
+        "mi12": "PASS"
+      },
+      "mainScreen": "三机同意协议、跳过介绍并关闭登录页后进入运动首页，可见累计跑步、本周跑步和跑步 GO 按钮",
+      "mainScreenEn": "All three reached the sports dashboard after consent, onboarding and closing sign-in."
+    },
+    {
       "package": "com.tencent.mm",
       "name": "微信",
       "category": "聊天社交",
@@ -2608,23 +2627,6 @@
       "alias": "",
       "versionCode": "63",
       "sha256": "a324712a3aa323055b9064a70b95341d6abe959630c795fdbae47fecd0400603",
-      "results": {
-        "mi17": "PENDING",
-        "pad": "PENDING",
-        "mi12": "PENDING"
-      }
-    },
-    {
-      "package": "com.codoon.gps",
-      "name": "咕咚",
-      "category": "体育运动",
-      "categoryEn": "Sports & fitness",
-      "version": "10.81.0",
-      "icon": "assets/icons/com.codoon.gps.png",
-      "iconKind": "declared-bitmap",
-      "alias": "",
-      "versionCode": "5680",
-      "sha256": "1b5e26c01d05c6b8e17ce4728cf8c4849617a3ac8cbf6c1d12372611ea401ee3",
       "results": {
         "mi17": "PENDING",
         "pad": "PENDING",
