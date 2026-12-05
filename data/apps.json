@@ -857,6 +857,25 @@
       "mainScreenEn": "After consent all three devices only showed Xiaomi sign-in, with no visible guest entry. The resume editor was unverified."
     },
     {
+      "package": "com.douban.frodo",
+      "name": "豆瓣",
+      "category": "聊天社交",
+      "categoryEn": "Social",
+      "version": "7.134.0",
+      "icon": "assets/icons/com.douban.frodo.png",
+      "iconKind": "adaptive-bitmap-fallback",
+      "alias": "",
+      "versionCode": "362",
+      "sha256": "65dc7383f9d4e8829dc33164b8c4f18686f6437b4084bce5f439a298ec3b97c6",
+      "results": {
+        "mi17": "LOGIN_REQUIRED",
+        "pad": "HOME_NOT_REACHED",
+        "mi12": "HOME_NOT_REACHED"
+      },
+      "mainScreen": "三机均点击协议同意。小米 17 显示登录页，点击关闭后返回 Orbit 设置；平板和小米 12 同意后返回 Orbit 设置。三台均未见豆瓣首页，保留 APK",
+      "mainScreenEn": "All three accepted the consent prompt. Xiaomi 17 reached sign-in, then returned to Orbit when it was closed. Pad and Xiaomi 12 returned to Orbit after consent. Home was not observed."
+    },
+    {
       "package": "com.tencent.mm",
       "name": "微信",
       "category": "聊天社交",
@@ -969,23 +988,6 @@
       "alias": "",
       "versionCode": "73932",
       "sha256": "2329fd4c56bfb340478e6e077d309e870710f24234ec71402b7c76d833c061a9",
-      "results": {
-        "mi17": "PENDING",
-        "pad": "PENDING",
-        "mi12": "PENDING"
-      }
-    },
-    {
-      "package": "com.douban.frodo",
-      "name": "豆瓣",
-      "category": "聊天社交",
-      "categoryEn": "Social",
-      "version": "7.134.0",
-      "icon": "assets/icons/com.douban.frodo.png",
-      "iconKind": "adaptive-bitmap-fallback",
-      "alias": "",
-      "versionCode": "362",
-      "sha256": "65dc7383f9d4e8829dc33164b8c4f18686f6437b4084bce5f439a298ec3b97c6",
       "results": {
         "mi17": "PENDING",
         "pad": "PENDING",
