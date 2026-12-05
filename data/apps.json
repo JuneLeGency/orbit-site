@@ -1294,6 +1294,25 @@
       "mainScreenEn": "All three accepted consent and reached Home with game calculators and simulation entries."
     },
     {
+      "package": "com.hll.phone_recycle",
+      "name": "回收宝",
+      "category": "居家生活",
+      "categoryEn": "Lifestyle",
+      "version": "6.0.5.3",
+      "icon": "assets/icons/com.hll.phone_recycle.png",
+      "iconKind": "declared-bitmap",
+      "alias": "",
+      "versionCode": "200006053",
+      "sha256": "862a9e70893107b59f02ad243d0dd0d880c805edf88fb972dd87aea1caf80fc6",
+      "results": {
+        "mi17": "HOME_UNVERIFIED",
+        "pad": "HOME_UNVERIFIED",
+        "mi12": "HOME_UNVERIFIED"
+      },
+      "mainScreen": "两台手机同意协议后进入含品类和估价入口的首页，但没有原生一致性开启回执，产品对该包有关闭规则。平板横屏协议被裁切，滚动后未见同意按钮。保留 APK",
+      "mainScreenEn": "Both phones reached Home after consent, but native consistency was not verified and the product has an OFF rule for this app. The tablet notice was clipped and its consent control was not visible."
+    },
+    {
       "package": "com.tencent.mm",
       "name": "微信",
       "category": "聊天社交",
@@ -2154,23 +2173,6 @@
       "alias": "",
       "versionCode": "131110007",
       "sha256": "52e0bacbbf1ad5c7bc33f9b9d517de239c1144aa48d02512055358fb786f03b5",
-      "results": {
-        "mi17": "PENDING",
-        "pad": "PENDING",
-        "mi12": "PENDING"
-      }
-    },
-    {
-      "package": "com.hll.phone_recycle",
-      "name": "回收宝",
-      "category": "居家生活",
-      "categoryEn": "Lifestyle",
-      "version": "6.0.5.3",
-      "icon": "assets/icons/com.hll.phone_recycle.png",
-      "iconKind": "declared-bitmap",
-      "alias": "",
-      "versionCode": "200006053",
-      "sha256": "862a9e70893107b59f02ad243d0dd0d880c805edf88fb972dd87aea1caf80fc6",
       "results": {
         "mi17": "PENDING",
         "pad": "PENDING",
