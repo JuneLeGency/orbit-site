@@ -1465,6 +1465,25 @@
       "mainScreenEn": "All three accepted the privacy notice. Closing sign-in led to the feed on Pad and Xiaomi 12, but returned to Orbit settings on Xiaomi 17."
     },
     {
+      "package": "com.immomo.vchat",
+      "name": "赫兹",
+      "category": "聊天社交",
+      "categoryEn": "Social",
+      "version": "4.9.8",
+      "icon": "assets/icons/com.immomo.vchat.png",
+      "iconKind": "adaptive-bitmap-fallback",
+      "alias": "",
+      "versionCode": "2180",
+      "sha256": "9520423ac40338ce487b89b3aa6412cb3a7cdb727ef9fdd6518fcd976e3ca091",
+      "results": {
+        "mi17": "LOGIN_REQUIRED",
+        "pad": "LOGIN_REQUIRED",
+        "mi12": "LOGIN_REQUIRED"
+      },
+      "mainScreen": "三机点击同意隐私协议后均进入登录注册界面，未见游客入口，首页未核实。保留 APK",
+      "mainScreenEn": "All three accepted consent and reached the sign-in screen without a visible guest entry."
+    },
+    {
       "package": "com.tencent.mm",
       "name": "微信",
       "category": "聊天社交",
@@ -2733,23 +2752,6 @@
       "alias": "",
       "versionCode": "55",
       "sha256": "cb78c65de23d4b54391cb5242db788e473c13190873ef286d1150de6db54a75b",
-      "results": {
-        "mi17": "PENDING",
-        "pad": "PENDING",
-        "mi12": "PENDING"
-      }
-    },
-    {
-      "package": "com.immomo.vchat",
-      "name": "赫兹",
-      "category": "聊天社交",
-      "categoryEn": "Social",
-      "version": "4.9.8",
-      "icon": "assets/icons/com.immomo.vchat.png",
-      "iconKind": "adaptive-bitmap-fallback",
-      "alias": "",
-      "versionCode": "2180",
-      "sha256": "9520423ac40338ce487b89b3aa6412cb3a7cdb727ef9fdd6518fcd976e3ca091",
       "results": {
         "mi17": "PENDING",
         "pad": "PENDING",
