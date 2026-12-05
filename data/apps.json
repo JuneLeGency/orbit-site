@@ -1313,6 +1313,25 @@
       "mainScreenEn": "Both phones reached Home after consent, but native consistency was not verified and the product has an OFF rule for this app. The tablet notice was clipped and its consent control was not visible."
     },
     {
+      "package": "com.hm.hmysct",
+      "name": "河马畅听",
+      "category": "图书阅读",
+      "categoryEn": "Reading",
+      "version": "1.9.2",
+      "icon": "assets/icons/com.hm.hmysct.png",
+      "iconKind": "declared-bitmap",
+      "alias": "",
+      "versionCode": "192",
+      "sha256": "4785427252f3eafceaa567fafe56e4f07c3518bf23afe38ddcbebb0aa1f36117",
+      "results": {
+        "mi17": "PASS",
+        "pad": "PASS",
+        "mi12": "PASS"
+      },
+      "mainScreen": "三机同意隐私协议并关闭红包推广后进入推荐首页，可见搜索、听书分类和书目",
+      "mainScreenEn": "All three accepted consent, dismissed the promotion and reached Home with search, audiobook categories and listings."
+    },
+    {
       "package": "com.tencent.mm",
       "name": "微信",
       "category": "聊天社交",
@@ -2479,23 +2498,6 @@
       "alias": "",
       "versionCode": "161",
       "sha256": "a461b2ec2ddfb536478265213689ce71f0c63ec12620df57f5aedb559ea55c39",
-      "results": {
-        "mi17": "PENDING",
-        "pad": "PENDING",
-        "mi12": "PENDING"
-      }
-    },
-    {
-      "package": "com.hm.hmysct",
-      "name": "河马畅听",
-      "category": "图书阅读",
-      "categoryEn": "Reading",
-      "version": "1.9.2",
-      "icon": "assets/icons/com.hm.hmysct.png",
-      "iconKind": "declared-bitmap",
-      "alias": "",
-      "versionCode": "192",
-      "sha256": "4785427252f3eafceaa567fafe56e4f07c3518bf23afe38ddcbebb0aa1f36117",
       "results": {
         "mi17": "PENDING",
         "pad": "PENDING",
