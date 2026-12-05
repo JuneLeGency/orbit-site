@@ -1047,6 +1047,25 @@
       "mainScreenEn": "Xiaomi 17 had no ready primary process at the end of launch. Pad and Xiaomi 12 initially reported ready, but subsequent captures showed Orbit settings. Consent and Home were unverified."
     },
     {
+      "package": "com.faster.dsyd",
+      "name": "袋鼠阅读极速版",
+      "category": "新闻资讯",
+      "categoryEn": "News",
+      "version": "1.7.9",
+      "icon": "assets/icons/com.faster.dsyd.png",
+      "iconKind": "declared-bitmap",
+      "alias": "",
+      "versionCode": "49",
+      "sha256": "366b358589064a669d4e6664ce139a625ab9d323a4bf40dd2377718f22cb0713",
+      "results": {
+        "mi17": "PASS",
+        "pad": "PASS",
+        "mi12": "PASS"
+      },
+      "mainScreen": "三机同意隐私协议，退出新人红包登录推广后进入推荐首页，可见资讯卡片和底部导航",
+      "mainScreenEn": "All three accepted consent and reached the recommendations home with articles and navigation after leaving the promotional sign-in page."
+    },
+    {
       "package": "com.tencent.mm",
       "name": "微信",
       "category": "聊天社交",
@@ -2247,23 +2266,6 @@
       "alias": "",
       "versionCode": "91202",
       "sha256": "6b7defcf0afab8b21094e5742c741e6bc5646ff9f1479d8353e0fc27abe6aac3",
-      "results": {
-        "mi17": "PENDING",
-        "pad": "PENDING",
-        "mi12": "PENDING"
-      }
-    },
-    {
-      "package": "com.faster.dsyd",
-      "name": "袋鼠阅读极速版",
-      "category": "新闻资讯",
-      "categoryEn": "News",
-      "version": "1.7.9",
-      "icon": "assets/icons/com.faster.dsyd.png",
-      "iconKind": "declared-bitmap",
-      "alias": "",
-      "versionCode": "49",
-      "sha256": "366b358589064a669d4e6664ce139a625ab9d323a4bf40dd2377718f22cb0713",
       "results": {
         "mi17": "PENDING",
         "pad": "PENDING",
