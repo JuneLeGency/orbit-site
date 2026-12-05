@@ -572,6 +572,25 @@
       "mainScreenEn": "All three accepted the privacy notice and reached account sign-in. No guest entry was visible."
     },
     {
+      "package": "com.bikann.mfxssk",
+      "name": "洋葱免费小说",
+      "category": "图书阅读",
+      "categoryEn": "Reading",
+      "version": "2.47.00",
+      "icon": "assets/icons/com.bikann.mfxssk.png",
+      "iconKind": "declared-bitmap",
+      "alias": "",
+      "versionCode": "20470",
+      "sha256": "8f90d6dbb2d0ce052fb37b278a03a3d877e43464e1dceeb4ffbda4dcb8f83bbb",
+      "results": {
+        "mi17": "PASS",
+        "pad": "PASS",
+        "mi12": "PASS"
+      },
+      "mainScreen": "三机同意隐私协议并关闭可选阅读偏好弹窗后，书城首页显示精选、榜单和书架入口",
+      "mainScreenEn": "All three reached the bookstore after consent and dismissal of the optional preference prompt."
+    },
+    {
       "package": "com.tencent.mm",
       "name": "微信",
       "category": "聊天社交",
@@ -2231,23 +2250,6 @@
       "alias": "",
       "versionCode": "80692",
       "sha256": "325990356093aa9126fddfd6754f3a474a7b7998861418321b7a668b26404c47",
-      "results": {
-        "mi17": "PENDING",
-        "pad": "PENDING",
-        "mi12": "PENDING"
-      }
-    },
-    {
-      "package": "com.bikann.mfxssk",
-      "name": "洋葱免费小说",
-      "category": "图书阅读",
-      "categoryEn": "Reading",
-      "version": "2.47.00",
-      "icon": "assets/icons/com.bikann.mfxssk.png",
-      "iconKind": "declared-bitmap",
-      "alias": "",
-      "versionCode": "20470",
-      "sha256": "8f90d6dbb2d0ce052fb37b278a03a3d877e43464e1dceeb4ffbda4dcb8f83bbb",
       "results": {
         "mi17": "PENDING",
         "pad": "PENDING",
