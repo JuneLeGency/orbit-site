@@ -46,7 +46,7 @@ def appendix(lang):
   keywords=' '.join([a['name'],a['package'],a.get('alias',''),a['category'],a['categoryEn']])
   s+=f'<details id="app-{e(a["package"])}" class="compat-app" data-keywords="{e(keywords)}" data-category="{e(a["category"])}" data-bucket="{bucket}"><summary><img src="{a["icon"]}" width="56" height="56" loading="lazy" alt=""><span><strong>{e(a["name"])}</strong><small>{t(a["category"],a["categoryEn"])}</small></span><b>＋</b></summary><div class="app-record-detail"><code>{e(a["package"])}</code>'
   for key,device in DATA['devices'].items():
-   state=a['results'][key];label={'PASS':t('通过','Passed'),'PENDING':t('待测','Pending'),'AGE_CHOICE_REQUIRED':t('停在年龄确认','Age declaration required'),'RELAUNCH_REQUIRED':t('重新打开后进入首页','Home reached on relaunch')}.get(state,state)
+   state=a['results'][key];label={'PASS':t('通过','Passed'),'PENDING':t('待测','Pending'),'HOME_NOT_REACHED':t('未到首页','Home not reached'),'AGE_CHOICE_REQUIRED':t('停在年龄确认','Age declaration required'),'RELAUNCH_REQUIRED':t('重新打开后进入首页','Home reached on relaunch')}.get(state,state)
    s+=f'<p><span>{e(device["model"])} · API {device["api"]}</span><strong>{e(label)}</strong><small>v{e(a["version"])} ({e(a["versionCode"])})</small></p>'
   if a.get('mainScreen'):s+=f'<small>{e(t(a["mainScreen"],a["mainScreenEn"]))}</small>'
   s+='</div></details>'
