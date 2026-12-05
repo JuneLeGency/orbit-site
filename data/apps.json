@@ -116,6 +116,25 @@
       "mainScreenEn": "Xiaomi 17 and Pad reached the monthly calendar. The agreement button on the tablet was partially clipped. Xiaomi 12 returned to the previous app after consent and the calendar home screen remained unverified after relaunch."
     },
     {
+      "package": "cn.fjnu.edu.paint",
+      "name": "涂鸦画图",
+      "category": "实用工具",
+      "categoryEn": "Utilities",
+      "version": "9.3.4",
+      "icon": "assets/icons/cn.fjnu.edu.paint.png",
+      "iconKind": "declared-bitmap",
+      "alias": "",
+      "versionCode": "1169",
+      "sha256": "7d26747fffe1f65942509660824b031d43ee43a2d4f0a2585029b79a96533fb8",
+      "results": {
+        "mi17": "PASS",
+        "pad": "PASS",
+        "mi12": "PASS"
+      },
+      "mainScreen": "三机同意隐私协议后选择“暂不登录”，均打开带画笔、图层和撤销工具的绘图画布",
+      "mainScreenEn": "All three devices opened the drawing canvas with pen, layer and undo controls after consent and guest entry."
+    },
+    {
       "package": "com.tencent.mm",
       "name": "微信",
       "category": "聊天社交",
@@ -2880,23 +2899,6 @@
       "alias": "",
       "versionCode": "31034",
       "sha256": "640eb63334f928090b97b5a10ecc5789b5a54c396f68f75be8ac851d347d4f34",
-      "results": {
-        "mi17": "PENDING",
-        "pad": "PENDING",
-        "mi12": "PENDING"
-      }
-    },
-    {
-      "package": "cn.fjnu.edu.paint",
-      "name": "涂鸦画图",
-      "category": "实用工具",
-      "categoryEn": "Utilities",
-      "version": "9.3.4",
-      "icon": "assets/icons/cn.fjnu.edu.paint.png",
-      "iconKind": "declared-bitmap",
-      "alias": "",
-      "versionCode": "1169",
-      "sha256": "7d26747fffe1f65942509660824b031d43ee43a2d4f0a2585029b79a96533fb8",
       "results": {
         "mi17": "PENDING",
         "pad": "PENDING",
