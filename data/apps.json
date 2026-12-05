@@ -952,6 +952,25 @@
       "mainScreenEn": "All three accepted consent and reached the baby-mode home with album and growth features after skipping sign-in and setup."
     },
     {
+      "package": "com.dz.mfxsqj",
+      "name": "免费小说全集",
+      "category": "图书阅读",
+      "categoryEn": "Reading",
+      "version": "7.22.0",
+      "icon": "assets/icons/com.dz.mfxsqj.png",
+      "iconKind": "declared-bitmap",
+      "alias": "",
+      "versionCode": "11072200",
+      "sha256": "e81ec01898dd80c46e72085910a4dcff9c5847a8e4d1c7ef6b52dcdc2d97fc88",
+      "results": {
+        "mi17": "PASS",
+        "pad": "PASS",
+        "mi12": "PASS"
+      },
+      "mainScreen": "三机点击“我已阅读并同意”，完成首次引导后进入精选书城，可见口碑榜和书目",
+      "mainScreenEn": "All three accepted the privacy notice and reached the bookstore with rankings and listings."
+    },
+    {
       "package": "com.tencent.mm",
       "name": "微信",
       "category": "聊天社交",
@@ -2356,23 +2375,6 @@
       "alias": "",
       "versionCode": "49",
       "sha256": "07e9569cbfe17c44723badcfa600a83924c62bf7f8c61a7c2a12883484ec5f76",
-      "results": {
-        "mi17": "PENDING",
-        "pad": "PENDING",
-        "mi12": "PENDING"
-      }
-    },
-    {
-      "package": "com.dz.mfxsqj",
-      "name": "免费小说全集",
-      "category": "图书阅读",
-      "categoryEn": "Reading",
-      "version": "7.22.0",
-      "icon": "assets/icons/com.dz.mfxsqj.png",
-      "iconKind": "declared-bitmap",
-      "alias": "",
-      "versionCode": "11072200",
-      "sha256": "e81ec01898dd80c46e72085910a4dcff9c5847a8e4d1c7ef6b52dcdc2d97fc88",
       "results": {
         "mi17": "PENDING",
         "pad": "PENDING",
