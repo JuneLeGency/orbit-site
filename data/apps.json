@@ -1674,6 +1674,25 @@
       "mainScreenEn": "All three reached the news home after consent and dismissing onboarding. The tablet consent prompt was clipped, and its visible consent area worked."
     },
     {
+      "package": "com.leisu.sports",
+      "name": "雷速体育",
+      "category": "体育运动",
+      "categoryEn": "Sports & fitness",
+      "version": "11.1.0",
+      "icon": "assets/icons/com.leisu.sports.png",
+      "iconKind": "declared-bitmap",
+      "alias": "",
+      "versionCode": "2026070110",
+      "sha256": "3f6b8e4f96a5b101694b065c50782df7733fcc41e44d1ad0e6258df7bef2ec82",
+      "results": {
+        "mi17": "HOME_UNVERIFIED",
+        "pad": "PASS",
+        "mi12": "PASS"
+      },
+      "mainScreen": "三机同意协议并完成引导。平板和小米 12 关闭系统打开方式弹窗后进入赛事首页；小米 17 关闭升级提示后进入外部应用，本轮未核实无遮挡赛事首页。保留 APK",
+      "mainScreenEn": "All three accepted consent. Pad and Xiaomi 12 reached the match home after dismissing the chooser. Xiaomi 17 entered an external app after the update prompt; unobscured Home was unverified."
+    },
+    {
       "package": "com.tencent.mm",
       "name": "微信",
       "category": "聊天社交",
@@ -2908,23 +2927,6 @@
       "alias": "",
       "versionCode": "2026081701",
       "sha256": "2890cbff44fb380a91bb1292afdbb3a56183db6d4ba6eca82ea570a9f11ce8b8",
-      "results": {
-        "mi17": "PENDING",
-        "pad": "PENDING",
-        "mi12": "PENDING"
-      }
-    },
-    {
-      "package": "com.leisu.sports",
-      "name": "雷速体育",
-      "category": "体育运动",
-      "categoryEn": "Sports & fitness",
-      "version": "11.1.0",
-      "icon": "assets/icons/com.leisu.sports.png",
-      "iconKind": "declared-bitmap",
-      "alias": "",
-      "versionCode": "2026070110",
-      "sha256": "3f6b8e4f96a5b101694b065c50782df7733fcc41e44d1ad0e6258df7bef2ec82",
       "results": {
         "mi17": "PENDING",
         "pad": "PENDING",
