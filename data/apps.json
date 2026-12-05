@@ -1370,6 +1370,25 @@
       "mainScreenEn": "All three accepted consent and reached the recommendations home with search, categories and articles."
     },
     {
+      "package": "com.icbc",
+      "name": "中国工商银行",
+      "category": "金融理财",
+      "categoryEn": "Finance",
+      "version": "11.1.0.8.0",
+      "icon": "assets/icons/com.icbc.png",
+      "iconKind": "declared-bitmap",
+      "alias": "ICBC",
+      "versionCode": "1110800",
+      "sha256": "451d5a8e747f8618e59d8bef9b7ee021e43a1fdb5680ab675f81ed4f199dd4d0",
+      "results": {
+        "mi17": "LAUNCH_FAILED",
+        "pad": "LAUNCH_FAILED",
+        "mi12": "LAUNCH_FAILED"
+      },
+      "mainScreen": "三机均已导入，启动观察结束时没有就绪主进程，未完成协议点击和首页验收。小米 17记录为目标进程 Java 异常，平板记录为目标进程 Java 异常，小米 12记录为目标进程 Java 异常",
+      "mainScreenEn": "All three installations succeeded, but no primary process remained ready at the end of launch. Consent and Home were unverified."
+    },
+    {
       "package": "com.tencent.mm",
       "name": "微信",
       "category": "聊天社交",
@@ -1448,23 +1467,6 @@
       "alias": "",
       "versionCode": "73932",
       "sha256": "2329fd4c56bfb340478e6e077d309e870710f24234ec71402b7c76d833c061a9",
-      "results": {
-        "mi17": "PENDING",
-        "pad": "PENDING",
-        "mi12": "PENDING"
-      }
-    },
-    {
-      "package": "com.icbc",
-      "name": "中国工商银行",
-      "category": "金融理财",
-      "categoryEn": "Finance",
-      "version": "11.1.0.8.0",
-      "icon": "assets/icons/com.icbc.png",
-      "iconKind": "declared-bitmap",
-      "alias": "ICBC",
-      "versionCode": "1110800",
-      "sha256": "451d5a8e747f8618e59d8bef9b7ee021e43a1fdb5680ab675f81ed4f199dd4d0",
       "results": {
         "mi17": "PENDING",
         "pad": "PENDING",
