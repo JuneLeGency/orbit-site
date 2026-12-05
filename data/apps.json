@@ -1522,6 +1522,25 @@
       "mainScreenEn": "Both phones reached the launcher home after consent. On the Pad, the privacy prompt was clipped and tapping the visible part of the consent control returned to Orbit."
     },
     {
+      "package": "com.jiaming.qiming",
+      "name": "嘉铭宝宝起名平台",
+      "category": "实用工具",
+      "categoryEn": "Utilities",
+      "version": "5.5.4",
+      "icon": "assets/icons/com.jiaming.qiming.png",
+      "iconKind": "declared-bitmap",
+      "alias": "",
+      "versionCode": "5540",
+      "sha256": "eabe2a5428dca0f175b6c5a96342cbe0d5320422022dc537fd365c2641be63ca",
+      "results": {
+        "mi17": "HOME_NOT_REACHED",
+        "pad": "HOME_NOT_REACHED",
+        "mi12": "HOME_NOT_REACHED"
+      },
+      "mainScreen": "两次截图中，小米 17 显示 Orbit 设置，平板和小米 12 停在起名应用启动画面。三机均未取得协议点击或首页证据，保留 APK",
+      "mainScreenEn": "Xiaomi 17 showed Orbit settings. Pad and Xiaomi 12 remained on the splash screen in both captures. Consent and Home were unverified."
+    },
+    {
       "package": "com.tencent.mm",
       "name": "微信",
       "category": "聊天社交",
@@ -3045,23 +3064,6 @@
       "alias": "",
       "versionCode": "203",
       "sha256": "d0b079f09a090e2f1331570e2902c5acbf76cd960ccd0d5eefee3038c7849c4b",
-      "results": {
-        "mi17": "PENDING",
-        "pad": "PENDING",
-        "mi12": "PENDING"
-      }
-    },
-    {
-      "package": "com.jiaming.qiming",
-      "name": "嘉铭宝宝起名平台",
-      "category": "实用工具",
-      "categoryEn": "Utilities",
-      "version": "5.5.4",
-      "icon": "assets/icons/com.jiaming.qiming.png",
-      "iconKind": "declared-bitmap",
-      "alias": "",
-      "versionCode": "5540",
-      "sha256": "eabe2a5428dca0f175b6c5a96342cbe0d5320422022dc537fd365c2641be63ca",
       "results": {
         "mi17": "PENDING",
         "pad": "PENDING",
