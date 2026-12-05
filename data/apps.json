@@ -1351,6 +1351,25 @@
       "mainScreenEn": "All three accepted consent and reached the sports homepage via guest browsing."
     },
     {
+      "package": "com.huxiu",
+      "name": "虎嗅",
+      "category": "新闻资讯",
+      "categoryEn": "News",
+      "version": "9.12.2",
+      "icon": "assets/icons/com.huxiu.png",
+      "iconKind": "declared-bitmap",
+      "alias": "",
+      "versionCode": "91202",
+      "sha256": "6b7defcf0afab8b21094e5742c741e6bc5646ff9f1479d8353e0fc27abe6aac3",
+      "results": {
+        "mi17": "PASS",
+        "pad": "PASS",
+        "mi12": "PASS"
+      },
+      "mainScreen": "三机点击同意后进入推荐首页，可见搜索、资讯分类和推荐文章",
+      "mainScreenEn": "All three accepted consent and reached the recommendations home with search, categories and articles."
+    },
+    {
       "package": "com.tencent.mm",
       "name": "微信",
       "category": "聊天社交",
@@ -2381,23 +2400,6 @@
       "alias": "",
       "versionCode": "214",
       "sha256": "d66c3cfba97479194d5b9dca4b6d597123f19d3474d9720cf7e51081bb7d6de2",
-      "results": {
-        "mi17": "PENDING",
-        "pad": "PENDING",
-        "mi12": "PENDING"
-      }
-    },
-    {
-      "package": "com.huxiu",
-      "name": "虎嗅",
-      "category": "新闻资讯",
-      "categoryEn": "News",
-      "version": "9.12.2",
-      "icon": "assets/icons/com.huxiu.png",
-      "iconKind": "declared-bitmap",
-      "alias": "",
-      "versionCode": "91202",
-      "sha256": "6b7defcf0afab8b21094e5742c741e6bc5646ff9f1479d8353e0fc27abe6aac3",
       "results": {
         "mi17": "PENDING",
         "pad": "PENDING",
