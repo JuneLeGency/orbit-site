@@ -59,6 +59,25 @@
       "mainScreenEn": "All three devices reached the audiobook recommendation feed with book cards, categories and the player."
     },
     {
+      "package": "cn.com.langeasy.EasyListen",
+      "name": "轻听英语",
+      "category": "学习教育",
+      "categoryEn": "Education",
+      "version": "2.7.18",
+      "icon": "assets/icons/cn.com.langeasy.EasyListen.png",
+      "iconKind": "adaptive-foreground-bitmap",
+      "alias": "",
+      "versionCode": "211",
+      "sha256": "66db69081f75c0cdeea29e0c2387327bce916806a8abbf4fd0c1e4f6073989fc",
+      "results": {
+        "mi17": "AGE_CHOICE_REQUIRED",
+        "pad": "AGE_CHOICE_REQUIRED",
+        "mi12": "AGE_CHOICE_REQUIRED"
+      },
+      "mainScreen": "三机均点过“同意并继续”，随后要求选择未满或已满 14 岁。未提供测试年龄，未进入首页，保留 APK",
+      "mainScreenEn": "All three devices reached the age declaration after consent. No test age was supplied. Main screen unverified."
+    },
+    {
       "package": "com.tencent.mm",
       "name": "微信",
       "category": "聊天社交",
@@ -800,23 +819,6 @@
       "alias": "",
       "versionCode": "40105",
       "sha256": "c30f33f035873a54197094cb6812ef53087dbd614613eda35aef508a00d927f4",
-      "results": {
-        "mi17": "PENDING",
-        "pad": "PENDING",
-        "mi12": "PENDING"
-      }
-    },
-    {
-      "package": "cn.com.langeasy.EasyListen",
-      "name": "轻听英语",
-      "category": "学习教育",
-      "categoryEn": "Education",
-      "version": "2.7.18",
-      "icon": "assets/icons/cn.com.langeasy.EasyListen.png",
-      "iconKind": "adaptive-foreground-bitmap",
-      "alias": "",
-      "versionCode": "211",
-      "sha256": "66db69081f75c0cdeea29e0c2387327bce916806a8abbf4fd0c1e4f6073989fc",
       "results": {
         "mi17": "PENDING",
         "pad": "PENDING",
