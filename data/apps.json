@@ -1123,6 +1123,25 @@
       "mainScreenEn": "Xiaomi 17 and Pad accepted consent and reached Documents with Search and Create. Xiaomi 12 had no ready primary process at the end of launch."
     },
     {
+      "package": "com.funinput.digit",
+      "name": "数字尾巴",
+      "category": "新闻资讯",
+      "categoryEn": "News",
+      "version": "4.5.14",
+      "icon": "assets/icons/com.funinput.digit.png",
+      "iconKind": "adaptive-foreground-bitmap",
+      "alias": "",
+      "versionCode": "168",
+      "sha256": "2340fa05cdfe93efb1b39575c82a7c21b24fd99c27139fc827aaca291d5a6720",
+      "results": {
+        "mi17": "PASS",
+        "pad": "PASS",
+        "mi12": "PASS"
+      },
+      "mainScreen": "三机同意隐私协议并点击立即体验，进入数字尾巴首页，可见搜索栏、分类入口和社区内容",
+      "mainScreenEn": "All three accepted the notice and reached Home with search, categories and the community feed."
+    },
+    {
       "package": "com.tencent.mm",
       "name": "微信",
       "category": "聊天社交",
@@ -2221,23 +2240,6 @@
       "alias": "",
       "versionCode": "204",
       "sha256": "ae752ebd1825e1de4a9cc7b90d49a23bfaa6cf59648a0a2e2365b4b79d1e41a9",
-      "results": {
-        "mi17": "PENDING",
-        "pad": "PENDING",
-        "mi12": "PENDING"
-      }
-    },
-    {
-      "package": "com.funinput.digit",
-      "name": "数字尾巴",
-      "category": "新闻资讯",
-      "categoryEn": "News",
-      "version": "4.5.14",
-      "icon": "assets/icons/com.funinput.digit.png",
-      "iconKind": "adaptive-foreground-bitmap",
-      "alias": "",
-      "versionCode": "168",
-      "sha256": "2340fa05cdfe93efb1b39575c82a7c21b24fd99c27139fc827aaca291d5a6720",
       "results": {
         "mi17": "PENDING",
         "pad": "PENDING",
