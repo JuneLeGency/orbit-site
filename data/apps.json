@@ -249,6 +249,25 @@
       "mainScreenEn": "All three devices displayed a phone verification sign-in sheet after consent. Back and tapping outside did not dismiss it; the travel home screen was not verified."
     },
     {
+      "package": "com.adinnet.financialwaiter",
+      "name": "企盟堡",
+      "category": "效率办公",
+      "categoryEn": "Productivity",
+      "version": "6.0.2",
+      "icon": "assets/icons/com.adinnet.financialwaiter.png",
+      "iconKind": "declared-bitmap",
+      "alias": "",
+      "versionCode": "601",
+      "sha256": "6bb15a144cd8ab0b095dcdef7b2cf7b3ddde2e6379d7bc050bc909d618dd48e5",
+      "results": {
+        "mi17": "HOME_NOT_REACHED",
+        "pad": "HOME_NOT_REACHED",
+        "mi12": "HOME_NOT_REACHED"
+      },
+      "mainScreen": "三机均点击“同意并接受”，随后显示空白页面。复查截图仍为空白，客体界面树没有可读控件标签；未取得可辨认首页，保留 APK",
+      "mainScreenEn": "All three devices accepted the terms and displayed a blank page. A second capture and the guest UI tree showed no identifiable home controls."
+    },
+    {
       "package": "com.tencent.mm",
       "name": "微信",
       "category": "聊天社交",
@@ -1840,23 +1859,6 @@
       "alias": "",
       "versionCode": "494",
       "sha256": "a568fe1bd9cc9ae67ac97ee81f238144a2563901e25ca2b91b2988a6ff36e703",
-      "results": {
-        "mi17": "PENDING",
-        "pad": "PENDING",
-        "mi12": "PENDING"
-      }
-    },
-    {
-      "package": "com.adinnet.financialwaiter",
-      "name": "企盟堡",
-      "category": "效率办公",
-      "categoryEn": "Productivity",
-      "version": "6.0.2",
-      "icon": "assets/icons/com.adinnet.financialwaiter.png",
-      "iconKind": "declared-bitmap",
-      "alias": "",
-      "versionCode": "601",
-      "sha256": "6bb15a144cd8ab0b095dcdef7b2cf7b3ddde2e6379d7bc050bc909d618dd48e5",
       "results": {
         "mi17": "PENDING",
         "pad": "PENDING",
