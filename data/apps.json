@@ -1598,6 +1598,25 @@
       "mainScreenEn": "All three accepted consent and reached phone sign-in with no visible guest entry. The tablet layout was partially clipped."
     },
     {
+      "package": "com.kidsplus.bobo",
+      "name": "Hi BOBO",
+      "category": "学习教育",
+      "categoryEn": "Education",
+      "version": "4.0.7",
+      "icon": "assets/icons/com.kidsplus.bobo.png",
+      "iconKind": "declared-bitmap",
+      "alias": "",
+      "versionCode": "26022611",
+      "sha256": "a91bdff53513d0b773f64ba96a1c57d2cdec40764d15969ed1ecbc2b12019084",
+      "results": {
+        "mi17": "HOME_NOT_REACHED",
+        "pad": "HOME_NOT_REACHED",
+        "mi12": "HOME_NOT_REACHED"
+      },
+      "mainScreen": "三机均点击确认并同意，随后显示青少年保护弹窗，要求确认已取得监护人同意。本轮停在此确认页，未核实可操作首页，保留 APK",
+      "mainScreenEn": "All three accepted the privacy notice and reached a guardian-consent confirmation. The test stopped at that prompt and Home was unverified."
+    },
+    {
       "package": "com.tencent.mm",
       "name": "微信",
       "category": "聊天社交",
@@ -1948,23 +1967,6 @@
       "alias": "Hongguo",
       "versionCode": "72932",
       "sha256": "6957c303f25f6f49fb5d25a27e30edc6ebf3a24cefb03fe63a4e7b3cd4073192",
-      "results": {
-        "mi17": "PENDING",
-        "pad": "PENDING",
-        "mi12": "PENDING"
-      }
-    },
-    {
-      "package": "com.kidsplus.bobo",
-      "name": "Hi BOBO",
-      "category": "学习教育",
-      "categoryEn": "Education",
-      "version": "4.0.7",
-      "icon": "assets/icons/com.kidsplus.bobo.png",
-      "iconKind": "declared-bitmap",
-      "alias": "",
-      "versionCode": "26022611",
-      "sha256": "a91bdff53513d0b773f64ba96a1c57d2cdec40764d15969ed1ecbc2b12019084",
       "results": {
         "mi17": "PENDING",
         "pad": "PENDING",
