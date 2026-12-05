@@ -876,6 +876,25 @@
       "mainScreenEn": "All three accepted the consent prompt. Xiaomi 17 reached sign-in, then returned to Orbit when it was closed. Pad and Xiaomi 12 returned to Orbit after consent. Home was not observed."
     },
     {
+      "package": "com.douguo.recipe",
+      "name": "豆果美食",
+      "category": "居家生活",
+      "categoryEn": "Lifestyle",
+      "version": "8.2.30.2",
+      "icon": "assets/icons/com.douguo.recipe.png",
+      "iconKind": "declared-bitmap",
+      "alias": "",
+      "versionCode": "672",
+      "sha256": "4ea1e55489b929c3c0745ed9181b0b3b17ca8d431b2ebd798707cafc31ecd53b",
+      "results": {
+        "mi17": "LAUNCH_FAILED",
+        "pad": "PASS",
+        "mi12": "PASS"
+      },
+      "mainScreen": "平板和小米 12 点击同意并继续，完成引导后进入推荐首页。小米 17 启动观察结束时无就绪主进程，未能操作协议。保留 APK",
+      "mainScreenEn": "Pad and Xiaomi 12 accepted consent and reached the Recommendations home screen. Xiaomi 17 had no ready primary process before consent."
+    },
+    {
       "package": "com.tencent.mm",
       "name": "微信",
       "category": "聊天社交",
@@ -2042,23 +2061,6 @@
       "alias": "",
       "versionCode": "443",
       "sha256": "3718b2916731f258869a2dd5acf81548dbbf5aee96f7bb7a9622bd2e15f18495",
-      "results": {
-        "mi17": "PENDING",
-        "pad": "PENDING",
-        "mi12": "PENDING"
-      }
-    },
-    {
-      "package": "com.douguo.recipe",
-      "name": "豆果美食",
-      "category": "居家生活",
-      "categoryEn": "Lifestyle",
-      "version": "8.2.30.2",
-      "icon": "assets/icons/com.douguo.recipe.png",
-      "iconKind": "declared-bitmap",
-      "alias": "",
-      "versionCode": "672",
-      "sha256": "4ea1e55489b929c3c0745ed9181b0b3b17ca8d431b2ebd798707cafc31ecd53b",
       "results": {
         "mi17": "PENDING",
         "pad": "PENDING",
