@@ -1579,6 +1579,25 @@
       "mainScreenEn": "All three accepted consent and selected Beijing. Xiaomi 17 and Pad reached the unobscured exam home. Xiaomi 12 showed Home behind a prompt, then left the app before an unobscured capture."
     },
     {
+      "package": "com.ketech.thunderfire",
+      "name": "反诈帮帮团",
+      "category": "实用工具",
+      "categoryEn": "Utilities",
+      "version": "2.0.203",
+      "icon": "assets/icons/com.ketech.thunderfire.png",
+      "iconKind": "adaptive-bitmap-fallback",
+      "alias": "",
+      "versionCode": "203",
+      "sha256": "d0b079f09a090e2f1331570e2902c5acbf76cd960ccd0d5eefee3038c7849c4b",
+      "results": {
+        "mi17": "LOGIN_REQUIRED",
+        "pad": "LOGIN_REQUIRED",
+        "mi12": "LOGIN_REQUIRED"
+      },
+      "mainScreen": "三机均点击同意隐私协议，随后显示手机号验证码登录页，未见游客入口。平板横屏登录页部分裁切。保留 APK",
+      "mainScreenEn": "All three accepted consent and reached phone sign-in with no visible guest entry. The tablet layout was partially clipped."
+    },
+    {
       "package": "com.tencent.mm",
       "name": "微信",
       "category": "聊天社交",
@@ -3051,23 +3070,6 @@
       "alias": "UC Browser",
       "versionCode": "1035",
       "sha256": "68591f1d081bad4dd6ada5d2028efb40624d4c6e85db571fbc482f3237fbeb01",
-      "results": {
-        "mi17": "PENDING",
-        "pad": "PENDING",
-        "mi12": "PENDING"
-      }
-    },
-    {
-      "package": "com.ketech.thunderfire",
-      "name": "反诈帮帮团",
-      "category": "实用工具",
-      "categoryEn": "Utilities",
-      "version": "2.0.203",
-      "icon": "assets/icons/com.ketech.thunderfire.png",
-      "iconKind": "adaptive-bitmap-fallback",
-      "alias": "",
-      "versionCode": "203",
-      "sha256": "d0b079f09a090e2f1331570e2902c5acbf76cd960ccd0d5eefee3038c7849c4b",
       "results": {
         "mi17": "PENDING",
         "pad": "PENDING",
