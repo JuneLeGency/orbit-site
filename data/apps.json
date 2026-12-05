@@ -2624,6 +2624,25 @@
       "mainScreenEn": "All three accepted privacy consent. Xiaomi 17 and Xiaomi 12 reached home after dismissing onboarding and promotional overlays. The Pad rendered the underlying home, but its landscape login overlay overlapped privacy links and an interactive home was not verified"
     },
     {
+      "package": "com.xlzg.sign",
+      "name": "签到家",
+      "category": "实用工具",
+      "categoryEn": "Utilities",
+      "version": "2026.02.15",
+      "icon": "assets/icons/com.xlzg.sign.png",
+      "iconKind": "adaptive-foreground-bitmap",
+      "alias": "",
+      "versionCode": "20260215",
+      "sha256": "b7384d71a5b3006020ef5a6cd38c5c4c687aa263192cdbd878c33ebf9ead9f8e",
+      "results": {
+        "mi17": "HOME_UNVERIFIED",
+        "pad": "LOGIN_REQUIRED",
+        "mi12": "HOME_UNVERIFIED"
+      },
+      "mainScreen": "三台均同意隐私声明。小米 17 与小米 12 可通过先去看看进入功能介绍页，实际签到工作台未确认。小米平板横屏登录页未显示先去看看入口",
+      "mainScreenEn": "All three accepted the privacy notice. Xiaomi 17 and Xiaomi 12 reached the feature overview via the guest preview, but the check-in workspace was not verified. The Pad login screen did not show the guest preview in landscape"
+    },
+    {
       "package": "com.tencent.mm",
       "name": "微信",
       "category": "聊天社交",
@@ -3263,23 +3282,6 @@
       "alias": "",
       "versionCode": "99",
       "sha256": "1c3bdda1bc6508cd594d66d92d37596e93ef1b8845fe321ead03754d868301f8",
-      "results": {
-        "mi17": "PENDING",
-        "pad": "PENDING",
-        "mi12": "PENDING"
-      }
-    },
-    {
-      "package": "com.xlzg.sign",
-      "name": "签到家",
-      "category": "实用工具",
-      "categoryEn": "Utilities",
-      "version": "2026.02.15",
-      "icon": "assets/icons/com.xlzg.sign.png",
-      "iconKind": "adaptive-foreground-bitmap",
-      "alias": "",
-      "versionCode": "20260215",
-      "sha256": "b7384d71a5b3006020ef5a6cd38c5c4c687aa263192cdbd878c33ebf9ead9f8e",
       "results": {
         "mi17": "PENDING",
         "pad": "PENDING",
