@@ -1902,6 +1902,25 @@
       "mainScreenEn": "All three installations succeeded, but no primary process remained ready at the end of launch. Consent and Home were unverified."
     },
     {
+      "package": "com.pzds.pzds",
+      "name": "盼之账号",
+      "category": "实用工具",
+      "categoryEn": "Utilities",
+      "version": "5.3.7",
+      "icon": "assets/icons/com.pzds.pzds.png",
+      "iconKind": "declared-bitmap",
+      "alias": "",
+      "versionCode": "537",
+      "sha256": "f1df6b453726847ccefd4dd2841d7958aa922d9499276ff17ecba0f9920b26ef",
+      "results": {
+        "mi17": "PASS",
+        "pad": "PASS",
+        "mi12": "PASS"
+      },
+      "mainScreen": "三机同意隐私协议、跳过偏好并关闭推广后进入首页，可见搜索与游戏分类。平板协议裁切，点击同意控件可见区域后生效",
+      "mainScreenEn": "All three accepted consent and reached Home with search and game categories. The tablet consent control worked in its visible area."
+    },
+    {
       "package": "com.tencent.mm",
       "name": "微信",
       "category": "聊天社交",
@@ -3153,23 +3172,6 @@
       "alias": "",
       "versionCode": "99",
       "sha256": "1c3bdda1bc6508cd594d66d92d37596e93ef1b8845fe321ead03754d868301f8",
-      "results": {
-        "mi17": "PENDING",
-        "pad": "PENDING",
-        "mi12": "PENDING"
-      }
-    },
-    {
-      "package": "com.pzds.pzds",
-      "name": "盼之账号",
-      "category": "实用工具",
-      "categoryEn": "Utilities",
-      "version": "5.3.7",
-      "icon": "assets/icons/com.pzds.pzds.png",
-      "iconKind": "declared-bitmap",
-      "alias": "",
-      "versionCode": "537",
-      "sha256": "f1df6b453726847ccefd4dd2841d7958aa922d9499276ff17ecba0f9920b26ef",
       "results": {
         "mi17": "PENDING",
         "pad": "PENDING",
