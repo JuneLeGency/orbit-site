@@ -1427,6 +1427,25 @@
       "mainScreenEn": "All three accepted the initial and updated notices. A mandatory update blocked interaction with the translation screen, so the fixed sample did not pass."
     },
     {
+      "package": "com.ikang.official",
+      "name": "爱康约体检查报告",
+      "category": "医疗健康",
+      "categoryEn": "Health",
+      "version": "9.2.0",
+      "icon": "assets/icons/com.ikang.official.png",
+      "iconKind": "declared-bitmap",
+      "alias": "",
+      "versionCode": "177",
+      "sha256": "f945325c443539ed2e3b4d9cd6cdbc90515052270bc60f02c98001c3eef58a61",
+      "results": {
+        "mi17": "PASS",
+        "pad": "PASS",
+        "mi12": "PASS"
+      },
+      "mainScreen": "三机点击同意并完成引导，关闭推广和可选升级提示后进入首页，可见预约服务与报告查询入口",
+      "mainScreenEn": "All three accepted consent and reached Home with appointment and report entries after onboarding."
+    },
+    {
       "package": "com.tencent.mm",
       "name": "微信",
       "category": "聊天社交",
@@ -2202,23 +2221,6 @@
       "alias": "",
       "versionCode": "1589",
       "sha256": "eee2e1ff3a9da04916e124ee7e4a5a4a4d7162afbc5966c211f3587e20541ba6",
-      "results": {
-        "mi17": "PENDING",
-        "pad": "PENDING",
-        "mi12": "PENDING"
-      }
-    },
-    {
-      "package": "com.ikang.official",
-      "name": "爱康约体检查报告",
-      "category": "医疗健康",
-      "categoryEn": "Health",
-      "version": "9.2.0",
-      "icon": "assets/icons/com.ikang.official.png",
-      "iconKind": "declared-bitmap",
-      "alias": "",
-      "versionCode": "177",
-      "sha256": "f945325c443539ed2e3b4d9cd6cdbc90515052270bc60f02c98001c3eef58a61",
       "results": {
         "mi17": "PENDING",
         "pad": "PENDING",
