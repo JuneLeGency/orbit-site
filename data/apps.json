@@ -2605,6 +2605,25 @@
       "mainScreenEn": "All three reached phone login after accepting the privacy agreement. Home was not verified"
     },
     {
+      "package": "com.xinli.yixinli",
+      "name": "壹心理",
+      "category": "医疗健康",
+      "categoryEn": "Health",
+      "version": "11.0.37",
+      "icon": "assets/icons/com.xinli.yixinli.png",
+      "iconKind": "declared-bitmap",
+      "alias": "",
+      "versionCode": "100110037",
+      "sha256": "4782feb07b760dfd2bd6c94087b7a2acf24062157f86b37e210b551e5eb78744",
+      "results": {
+        "mi17": "PASS",
+        "pad": "HOME_UNVERIFIED",
+        "mi12": "PASS"
+      },
+      "mainScreen": "三台同意协议。小米 17 与小米 12 跳过登录引导和活动弹窗后进入首页。小米平板渲染了底层首页，但横屏登录弹层与协议链接重叠，未确认可操作首页",
+      "mainScreenEn": "All three accepted privacy consent. Xiaomi 17 and Xiaomi 12 reached home after dismissing onboarding and promotional overlays. The Pad rendered the underlying home, but its landscape login overlay overlapped privacy links and an interactive home was not verified"
+    },
+    {
       "package": "com.tencent.mm",
       "name": "微信",
       "category": "聊天社交",
@@ -2921,23 +2940,6 @@
       "alias": "",
       "versionCode": "125",
       "sha256": "66f53718f8b21b9e84428c244e81dbd5432e7b00eced1203197d7087e1d959ba",
-      "results": {
-        "mi17": "PENDING",
-        "pad": "PENDING",
-        "mi12": "PENDING"
-      }
-    },
-    {
-      "package": "com.xinli.yixinli",
-      "name": "壹心理",
-      "category": "医疗健康",
-      "categoryEn": "Health",
-      "version": "11.0.37",
-      "icon": "assets/icons/com.xinli.yixinli.png",
-      "iconKind": "declared-bitmap",
-      "alias": "",
-      "versionCode": "100110037",
-      "sha256": "4782feb07b760dfd2bd6c94087b7a2acf24062157f86b37e210b551e5eb78744",
       "results": {
         "mi17": "PENDING",
         "pad": "PENDING",
