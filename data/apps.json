@@ -1807,6 +1807,25 @@
       "mainScreenEn": "All three accepted consent and tapped Start. The app required sign-in to create a learning profile, with no visible guest entry."
     },
     {
+      "package": "com.netease.moyi",
+      "name": "心遇",
+      "category": "聊天社交",
+      "categoryEn": "Social",
+      "version": "2.30.1",
+      "icon": "assets/icons/com.netease.moyi.png",
+      "iconKind": "adaptive-bitmap-fallback",
+      "alias": "",
+      "versionCode": "212",
+      "sha256": "3c3fd4d59820d62b927deb4a769439b005572cbf6415171200855c131f714e56",
+      "results": {
+        "mi17": "LOGIN_REQUIRED",
+        "pad": "LOGIN_REQUIRED",
+        "mi12": "LOGIN_REQUIRED"
+      },
+      "mainScreen": "三台均点击同意进入 APP，随后显示手机号验证码登录页，未见游客入口，保留 APK",
+      "mainScreenEn": "All three accepted the privacy notice and reached phone verification sign-in, with no visible guest entry."
+    },
+    {
       "package": "com.tencent.mm",
       "name": "微信",
       "category": "聊天社交",
@@ -2820,23 +2839,6 @@
       "alias": "",
       "versionCode": "6159",
       "sha256": "1ce5b3c0d77a57678527ac248bcc5c4d90b2b57067a7c8532ff6678ceafcc799",
-      "results": {
-        "mi17": "PENDING",
-        "pad": "PENDING",
-        "mi12": "PENDING"
-      }
-    },
-    {
-      "package": "com.netease.moyi",
-      "name": "心遇",
-      "category": "聊天社交",
-      "categoryEn": "Social",
-      "version": "2.30.1",
-      "icon": "assets/icons/com.netease.moyi.png",
-      "iconKind": "adaptive-bitmap-fallback",
-      "alias": "",
-      "versionCode": "212",
-      "sha256": "3c3fd4d59820d62b927deb4a769439b005572cbf6415171200855c131f714e56",
       "results": {
         "mi17": "PENDING",
         "pad": "PENDING",
