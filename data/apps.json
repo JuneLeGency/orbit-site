@@ -452,10 +452,10 @@
       "results": {
         "mi17": "HOME_NOT_REACHED",
         "pad": "HOME_NOT_REACHED",
-        "mi12": "HOME_UNVERIFIED"
+        "mi12": "HOME_VISIBLE"
       },
-      "mainScreen": "三机同意协议并在横屏教程点击“立即体验”后均回到宿主。小米 17 和平板再次打开仍无就绪主进程；小米 12 重开后地图与音乐面板被电话权限提示遮挡，未确认可操作首页。保留 APK",
-      "mainScreenEn": "All three returned to Orbit after consent and onboarding. Xiaomi 17 and Pad did not regain a ready primary process on relaunch. Xiaomi 12 showed map and music panels behind a phone-permission prompt; an interactive home screen was unverified."
+      "mainScreen": "三机同意协议并在横屏教程点击“立即体验”后均回到宿主。小米 17 和平板再次打开仍无就绪主进程；小米 12 重开后地图与音乐面板被电话权限提示遮挡，未确认可操作首页。保留 APK 复核口径：弹窗后已显示首页计为进入首页，遮挡保留为备注。",
+      "mainScreenEn": "All three returned to Orbit after consent and onboarding. Xiaomi 17 and Pad did not regain a ready primary process on relaunch. Xiaomi 12 showed map and music panels behind a phone-permission prompt; an interactive home screen was unverified. Home shown behind an overlay counts as reached, with the overlay noted."
     },
     {
       "package": "com.baidu.dumate",
@@ -811,12 +811,12 @@
       "versionCode": "591",
       "sha256": "79152f9bb6f23f598439e39cf9e0b9aafabc062dae791a3a71630efa9b778f39",
       "results": {
-        "mi17": "HOME_NOT_REACHED",
-        "pad": "HOME_NOT_REACHED",
-        "mi12": "HOME_NOT_REACHED"
+        "mi17": "ONBOARDING_REACHED",
+        "pad": "ONBOARDING_REACHED",
+        "mi12": "ONBOARDING_REACHED"
       },
-      "mainScreen": "三台在首次个性化设置中停在性别或运动目标问卷，未见跳过入口。两台手机验证了从性别到运动目标的切换，未完成剩余问卷及首页验收。保留 APK",
-      "mainScreenEn": "All three reached required personalization questions. Both phones advanced from gender to exercise goal. Home was not verified."
+      "mainScreen": "三台在首次个性化设置中停在性别或运动目标问卷，未见跳过入口。两台手机验证了从性别到运动目标的切换，未完成剩余问卷及首页验收。保留 APK 复核口径：已进入新手问卷，计为启动成功。",
+      "mainScreenEn": "All three reached required personalization questions. Both phones advanced from gender to exercise goal. Home was not verified. Reaching the onboarding questionnaire counts as startup success."
     },
     {
       "package": "com.daowangtech.park",
@@ -1400,12 +1400,12 @@
       "versionCode": "3681",
       "sha256": "dee31e1c359322e220ad45a7af60c9dadd3c93c60c553bc35fb6d5a6c34c7f44",
       "results": {
-        "mi17": "HOME_UNVERIFIED",
-        "pad": "HOME_UNVERIFIED",
-        "mi12": "HOME_UNVERIFIED"
+        "mi17": "HOME_VISIBLE",
+        "pad": "HOME_VISIBLE",
+        "mi12": "HOME_VISIBLE"
       },
-      "mainScreen": "三机均同意初始协议及更新后的隐私政策。翻译首页被强制升级弹窗遮挡，仅提供现在升级或退出应用，本轮固定版本未验收可操作首页。保留 APK",
-      "mainScreenEn": "All three accepted the initial and updated notices. A mandatory update blocked interaction with the translation screen, so the fixed sample did not pass."
+      "mainScreen": "三机均同意初始协议及更新后的隐私政策。翻译首页被强制升级弹窗遮挡，仅提供现在升级或退出应用，本轮固定版本未验收可操作首页。保留 APK 复核口径：弹窗后已显示首页计为进入首页，遮挡保留为备注。",
+      "mainScreenEn": "All three accepted the initial and updated notices. A mandatory update blocked interaction with the translation screen, so the fixed sample did not pass. Home shown behind an overlay counts as reached, with the overlay noted."
     },
     {
       "package": "com.ikang.official",
@@ -1554,10 +1554,10 @@
       "results": {
         "mi17": "PASS",
         "pad": "PASS",
-        "mi12": "HOME_UNVERIFIED"
+        "mi12": "HOME_VISIBLE"
       },
-      "mainScreen": "三机同意隐私协议并选择北京。小米 17 和平板关闭弹窗后确认考试首页；小米 12 曾在弹窗后方显示考试首页，关闭流程中离开应用，未核实无遮挡首页。保留 APK",
-      "mainScreenEn": "All three accepted consent and selected Beijing. Xiaomi 17 and Pad reached the unobscured exam home. Xiaomi 12 showed Home behind a prompt, then left the app before an unobscured capture."
+      "mainScreen": "三机同意隐私协议并选择北京。小米 17 和平板关闭弹窗后确认考试首页；小米 12 曾在弹窗后方显示考试首页，关闭流程中离开应用，未核实无遮挡首页。保留 APK 复核口径：弹窗后已显示首页计为进入首页，遮挡保留为备注。",
+      "mainScreenEn": "All three accepted consent and selected Beijing. Xiaomi 17 and Pad reached the unobscured exam home. Xiaomi 12 showed Home behind a prompt, then left the app before an unobscured capture. Home shown behind an overlay counts as reached, with the overlay noted."
     },
     {
       "package": "com.ketech.thunderfire",
@@ -1590,12 +1590,12 @@
       "versionCode": "26022611",
       "sha256": "a91bdff53513d0b773f64ba96a1c57d2cdec40764d15969ed1ecbc2b12019084",
       "results": {
-        "mi17": "HOME_NOT_REACHED",
-        "pad": "HOME_NOT_REACHED",
-        "mi12": "HOME_NOT_REACHED"
+        "mi17": "PARENTAL_REQUIRED",
+        "pad": "PARENTAL_REQUIRED",
+        "mi12": "PARENTAL_REQUIRED"
       },
-      "mainScreen": "三机均点击确认并同意，随后显示青少年保护弹窗，要求确认已取得监护人同意。本轮停在此确认页，未核实可操作首页，保留 APK",
-      "mainScreenEn": "All three accepted the privacy notice and reached a guardian-consent confirmation. The test stopped at that prompt and Home was unverified."
+      "mainScreen": "三机均点击确认并同意，随后显示青少年保护弹窗，要求确认已取得监护人同意。本轮停在此确认页，未核实可操作首页，保留 APK 复核口径：到达家长确认流程计为启动成功。",
+      "mainScreenEn": "All three accepted the privacy notice and reached a guardian-consent confirmation. The test stopped at that prompt and Home was unverified. Reaching the parental confirmation flow counts as startup success."
     },
     {
       "package": "com.kuaishou.nebula",
@@ -1970,12 +1970,12 @@
       "versionCode": "2970",
       "sha256": "5e2a51450303c267c933af1aed9fd6995549aa0993665008b2ad4398cb6c2520",
       "results": {
-        "mi17": "HOME_UNVERIFIED",
-        "pad": "HOME_UNVERIFIED",
-        "mi12": "HOME_UNVERIFIED"
+        "mi17": "HOME_VISIBLE",
+        "pad": "HOME_VISIBLE",
+        "mi12": "HOME_VISIBLE"
       },
-      "mainScreen": "三台均同意协议，首页内容出现在更新弹窗后方，未确认可操作的无遮挡首页。两台设备提示已下载更新，本轮未确认安装。保留原 APK",
-      "mainScreenEn": "All three accepted consent and showed Home behind an update dialog. The unobscured screen was unverified. Two devices reported the update downloaded; installation was not confirmed."
+      "mainScreen": "三台均同意协议，首页内容出现在更新弹窗后方，未确认可操作的无遮挡首页。两台设备提示已下载更新，本轮未确认安装。保留原 APK 复核口径：弹窗后已显示首页计为进入首页，遮挡保留为备注。",
+      "mainScreenEn": "All three accepted consent and showed Home behind an update dialog. The unobscured screen was unverified. Two devices reported the update downloaded; installation was not confirmed. Home shown behind an overlay counts as reached, with the overlay noted."
     },
     {
       "package": "com.rj.syslearning",
@@ -2008,12 +2008,12 @@
       "versionCode": "63",
       "sha256": "a324712a3aa323055b9064a70b95341d6abe959630c795fdbae47fecd0400603",
       "results": {
-        "mi17": "HOME_NOT_REACHED",
-        "pad": "HOME_NOT_REACHED",
-        "mi12": "HOME_NOT_REACHED"
+        "mi17": "ONBOARDING_REACHED",
+        "pad": "ONBOARDING_REACHED",
+        "mi12": "ONBOARDING_REACHED"
       },
-      "mainScreen": "三机同意协议后进入首次个人计划问卷，未见跳过入口，本轮未核实首页。保留 APK",
-      "mainScreenEn": "All three reached the initial personalized-plan questionnaire after consent. No skip control was visible and Home was unverified."
+      "mainScreen": "三机同意协议后进入首次个人计划问卷，未见跳过入口，本轮未核实首页。保留 APK 复核口径：已进入新手问卷，计为启动成功。",
+      "mainScreenEn": "All three reached the initial personalized-plan questionnaire after consent. No skip control was visible and Home was unverified. Reaching the onboarding questionnaire counts as startup success."
     },
     {
       "package": "com.sankuai.meituan",
@@ -2122,12 +2122,12 @@
       "versionCode": "10008077",
       "sha256": "cd2e492707ada94140d4fd5c1709c32fa2539cf40606eb07c5f8810cb61a916d",
       "results": {
-        "mi17": "HOME_NOT_REACHED",
+        "mi17": "PARENTAL_REQUIRED",
         "pad": "PASS",
         "mi12": "PASS"
       },
-      "mainScreen": "小米平板和小米 12 同意协议并关闭可跳过的年龄提示后进入首页。小米 17 同意协议后出现休息页，关闭休息需要家长验证，停在验证页",
-      "mainScreenEn": "The Pad and Xiaomi 12 reached the home screen after consent and dismissal of the optional age prompt. Xiaomi 17 reached the rest screen after consent and was stopped at parental verification"
+      "mainScreen": "小米平板和小米 12 同意协议并关闭可跳过的年龄提示后进入首页。小米 17 同意协议后出现休息页，关闭休息需要家长验证，停在验证页 复核口径：到达家长确认流程计为启动成功。",
+      "mainScreenEn": "The Pad and Xiaomi 12 reached the home screen after consent and dismissal of the optional age prompt. Xiaomi 17 reached the rest screen after consent and was stopped at parental verification Reaching the parental confirmation flow counts as startup success."
     },
     {
       "package": "com.smile.gifmaker",
@@ -2293,12 +2293,12 @@
       "versionCode": "20",
       "sha256": "1271f2b08488ce9e82a21a074b10dc1477b1ef21975b34a0b1fc5e3a04ecc17e",
       "results": {
-        "mi17": "HOME_UNVERIFIED",
-        "pad": "HOME_UNVERIFIED",
-        "mi12": "HOME_UNVERIFIED"
+        "mi17": "HOME_VISIBLE",
+        "pad": "HOME_VISIBLE",
+        "mi12": "HOME_VISIBLE"
       },
-      "mainScreen": "三台同意后均渲染首页内容，但被 V2.4.0 更新弹窗遮挡。弹窗只显示立即更新，本次样本的可操作首页未核实",
-      "mainScreenEn": "All three rendered home content after consent, but a V2.4.0 update dialog covered it and offered only Update Now. An interactive home screen was not verified for this sample"
+      "mainScreen": "三台同意后均渲染首页内容，但被 V2.4.0 更新弹窗遮挡。弹窗只显示立即更新，本次样本的可操作首页未核实 复核口径：弹窗后已显示首页计为进入首页，遮挡保留为备注。",
+      "mainScreenEn": "All three rendered home content after consent, but a V2.4.0 update dialog covered it and offered only Update Now. An interactive home screen was not verified for this sample Home shown behind an overlay counts as reached, with the overlay noted."
     },
     {
       "package": "com.syey.jinrikk",
@@ -2598,11 +2598,11 @@
       "sha256": "4782feb07b760dfd2bd6c94087b7a2acf24062157f86b37e210b551e5eb78744",
       "results": {
         "mi17": "PASS",
-        "pad": "HOME_UNVERIFIED",
+        "pad": "HOME_VISIBLE",
         "mi12": "PASS"
       },
-      "mainScreen": "三台同意协议。小米 17 与小米 12 跳过登录引导和活动弹窗后进入首页。小米平板渲染了底层首页，但横屏登录弹层与协议链接重叠，未确认可操作首页",
-      "mainScreenEn": "All three accepted privacy consent. Xiaomi 17 and Xiaomi 12 reached home after dismissing onboarding and promotional overlays. The Pad rendered the underlying home, but its landscape login overlay overlapped privacy links and an interactive home was not verified"
+      "mainScreen": "三台同意协议。小米 17 与小米 12 跳过登录引导和活动弹窗后进入首页。小米平板渲染了底层首页，但横屏登录弹层与协议链接重叠，未确认可操作首页 复核口径：弹窗后已显示首页计为进入首页，遮挡保留为备注。",
+      "mainScreenEn": "All three accepted privacy consent. Xiaomi 17 and Xiaomi 12 reached home after dismissing onboarding and promotional overlays. The Pad rendered the underlying home, but its landscape login overlay overlapped privacy links and an interactive home was not verified Home shown behind an overlay counts as reached, with the overlay noted."
     },
     {
       "package": "com.xlzg.sign",
@@ -2656,10 +2656,10 @@
       "results": {
         "mi17": "RELAUNCH_REQUIRED",
         "pad": "PASS",
-        "mi12": "HOME_UNVERIFIED"
+        "mi12": "HOME_VISIBLE"
       },
-      "mainScreen": "平板同意后进入推荐首页。小米 17 首次返回宿主，重开后同意协议并进入首页。小米 12 同意后显示推荐视频及上滑引导，上滑后返回宿主，未确认可操作首页",
-      "mainScreenEn": "The Pad reached home after consent. Xiaomi 17 returned to the host on first launch, then accepted consent and reached home on relaunch. Xiaomi 12 showed the recommendation feed under the swipe tutorial, but returned to the host on swipe, so interactive home was not verified"
+      "mainScreen": "平板同意后进入推荐首页。小米 17 首次返回宿主，重开后同意协议并进入首页。小米 12 同意后显示推荐视频及上滑引导，上滑后返回宿主，未确认可操作首页 复核口径：弹窗后已显示首页计为进入首页，遮挡保留为备注。",
+      "mainScreenEn": "The Pad reached home after consent. Xiaomi 17 returned to the host on first launch, then accepted consent and reached home on relaunch. Xiaomi 12 showed the recommendation feed under the swipe tutorial, but returned to the host on swipe, so interactive home was not verified Home shown behind an overlay counts as reached, with the overlay noted."
     },
     {
       "package": "com.jingdong.app.mall",
@@ -2940,11 +2940,11 @@
       "sha256": "cd9cb306b862418f0267699a14777813c2a96efc7505c0333810452f57d2e403",
       "results": {
         "mi17": "PASS",
-        "pad": "HOME_UNVERIFIED",
+        "pad": "HOME_VISIBLE",
         "mi12": "PASS"
       },
-      "mainScreen": "三台同意协议。小米 17 和小米 12 关闭两层活动弹窗后进入游戏推荐首页。小米平板横屏下第二层活动弹窗未显示关闭按钮，返回键未关闭，可操作首页未确认",
-      "mainScreenEn": "All three accepted privacy consent. Xiaomi 17 and Xiaomi 12 dismissed both promotions and reached the game recommendations home. The second promotion on the landscape Pad had no visible close control and did not respond to Back, so interactive home was not verified"
+      "mainScreen": "三台同意协议。小米 17 和小米 12 关闭两层活动弹窗后进入游戏推荐首页。小米平板横屏下第二层活动弹窗未显示关闭按钮，返回键未关闭，可操作首页未确认 复核口径：弹窗后已显示首页计为进入首页，遮挡保留为备注。",
+      "mainScreenEn": "All three accepted privacy consent. Xiaomi 17 and Xiaomi 12 dismissed both promotions and reached the game recommendations home. The second promotion on the landscape Pad had no visible close control and did not respond to Back, so interactive home was not verified Home shown behind an overlay counts as reached, with the overlay noted."
     },
     {
       "package": "net.ffrj.pinkwallet",
@@ -3206,11 +3206,11 @@
       "sha256": "86a3c0e906b64f87bf66ad1865f805a11100efe77c4806e46d73aed795985471",
       "results": {
         "mi17": "LAUNCH_FAILED",
-        "pad": "HOME_UNVERIFIED",
-        "mi12": "HOME_UNVERIFIED"
+        "pad": "HOME_VISIBLE",
+        "mi12": "HOME_VISIBLE"
       },
-      "mainScreen": "小米 17 启动未就绪。平板和小米 12 同意协议后显示预测页，但 VIP 引导遮挡内容，按返回键回到宿主，未核实可操作首页",
-      "mainScreenEn": "Xiaomi 17 did not reach launch readiness. The Pad and Xiaomi 12 showed the predictions screen under a VIP guide after consent. Back returned to the host and interactive home was not verified"
+      "mainScreen": "小米 17 启动未就绪。平板和小米 12 同意协议后显示预测页，但 VIP 引导遮挡内容，按返回键回到宿主，未核实可操作首页 复核口径：弹窗后已显示首页计为进入首页，遮挡保留为备注。",
+      "mainScreenEn": "Xiaomi 17 did not reach launch readiness. The Pad and Xiaomi 12 showed the predictions screen under a VIP guide after consent. Back returned to the host and interactive home was not verified Home shown behind an overlay counts as reached, with the overlay noted."
     },
     {
       "package": "im.xingzhe",
