@@ -1,25 +1,25 @@
 {
-  "scope": "Historical clone-project startup observations, not current release or full business acceptance",
-  "stats": {
-    "corpus": 178,
-    "recordedApps": 172,
-    "anyStable": 161,
-    "bothStable": 138,
-    "phone": {
-      "INCONCLUSIVE": 23,
-      "STARTUP_WINDOW_STABLE": 143,
-      "OBSERVED_UNSTABLE": 3,
-      "NOT_SUPPORTED": 2
-    },
-    "tablet": {
-      "STARTUP_WINDOW_STABLE": 156,
-      "NOT_SUPPORTED": 2,
-      "INCONCLUSIVE": 5,
-      "OBSERVED_UNSTABLE": 1
-    },
-    "sourceRecordsVerified": 335
-  },
+  "scope": "Fresh guest install, accept privacy terms, reach main interface",
   "apps": [
+    {
+      "package": "air.com.gongfubb.wksz",
+      "name": "悟空识字",
+      "category": "学习教育",
+      "categoryEn": "Education",
+      "version": "3.16.70",
+      "icon": "assets/icons/air.com.gongfubb.wksz.png",
+      "iconKind": "declared-bitmap",
+      "alias": "",
+      "versionCode": "3016070",
+      "sha256": "5cfbd47fdc3fb943ce33135b206fe142333eb69a8abcd45322025bbbd4c4eee0",
+      "results": {
+        "mi17": "PASS",
+        "pad": "PASS",
+        "mi12": "PASS"
+      },
+      "mainScreen": "第一章 大闹天宫 · 第1组",
+      "mainScreenEn": "Chapter 1 learning map, Group 1"
+    },
     {
       "package": "com.tencent.mm",
       "name": "微信",
@@ -28,19 +28,14 @@
       "version": "8.0.78",
       "icon": "assets/icons/com.tencent.mm.png",
       "iconKind": "adaptive-bitmap-fallback",
-      "outcomes": {
-        "phone": {
-          "status": "INCONCLUSIVE",
-          "version": "8.0.78"
-        },
-        "tablet": {
-          "status": "NO_RECORD",
-          "version": "8.0.78"
-        }
-      },
       "alias": "WeChat",
-      "laterNote": "2026-10-13 后续专项：微信8.0.78在小米12/API35的修复候选进入登录/注册页；未登录。旧矩阵保持原值，不计入上方历史统计。",
-      "laterNoteEn": "Later targeted test, 2026-10-13: WeChat 8.0.78 reached the sign-in/registration page on a fixed Xiaomi 12 / API 35 candidate. No sign-in was performed. Original matrix values and counts are retained."
+      "versionCode": "3180",
+      "sha256": "41f7dc1f720767fa78fa20dd13ea034b817bbf6ebd23dfd1324c647499c9c1ba",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "com.ss.android.ugc.aweme",
@@ -50,17 +45,14 @@
       "version": "39.0.0",
       "icon": "assets/icons/com.ss.android.ugc.aweme.svg",
       "iconKind": "adaptive-vector-derived",
-      "outcomes": {
-        "phone": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "39.0.0"
-        },
-        "tablet": {
-          "status": "NO_RECORD",
-          "version": "39.0.0"
-        }
-      },
-      "alias": "Douyin"
+      "alias": "Douyin",
+      "versionCode": "390001",
+      "sha256": "ef06ba3b3461b20f2d699fcb0239b436ed6f3239b98a5a0dcee32e7ef743e798",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "com.jingdong.app.mall",
@@ -70,17 +62,14 @@
       "version": "16.0.50",
       "icon": "assets/icons/com.jingdong.app.mall.png",
       "iconKind": "adaptive-bitmap-fallback",
-      "outcomes": {
-        "phone": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "16.0.50"
-        },
-        "tablet": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "16.0.50"
-        }
-      },
-      "alias": "JD"
+      "alias": "JD",
+      "versionCode": "102810",
+      "sha256": "267fae3779527b83c6de4c87da016afc43858949458624e0bed08d0658b7fe5c",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "com.eg.android.AlipayGphone",
@@ -90,19 +79,14 @@
       "version": "12.12.26.8100",
       "icon": "assets/icons/com.eg.android.AlipayGphone.png",
       "iconKind": "adaptive-bitmap-fallback",
-      "outcomes": {
-        "phone": {
-          "status": "INCONCLUSIVE",
-          "version": "12.12.26.8100"
-        },
-        "tablet": {
-          "status": "INCONCLUSIVE",
-          "version": "12.12.26.8100"
-        }
-      },
       "alias": "Alipay",
-      "laterNote": "2026-10-13 后续专项：API36平板特定候选有启动页正例；登录、支付未验，不覆盖此处旧批次。",
-      "laterNoteEn": "Later targeted test, 2026-10-13: a specific API 36 tablet candidate has a startup-page result. Sign-in and payment were not tested; the old batch is not overwritten."
+      "versionCode": "212270",
+      "sha256": "26399ad98ebe0205e3f76416332740f8bad271a351d9cb040e810a465c2702d0",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "com.xingin.xhs",
@@ -112,17 +96,14 @@
       "version": "9.40.1",
       "icon": "assets/icons/com.xingin.xhs.png",
       "iconKind": "declared-bitmap",
-      "outcomes": {
-        "phone": {
-          "status": "NO_RECORD",
-          "version": "9.40.1"
-        },
-        "tablet": {
-          "status": "NO_RECORD",
-          "version": "9.40.1"
-        }
-      },
-      "alias": "Xiaohongshu"
+      "alias": "Xiaohongshu",
+      "versionCode": "9401803",
+      "sha256": "00dc9120c7a8792c23140a34b14f1bcfdf894e1d92dbea85df05b68b2f57b5a0",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "cn.wps.moffice_eng",
@@ -132,17 +113,14 @@
       "version": "26.9.0",
       "icon": "assets/icons/cn.wps.moffice_eng.png",
       "iconKind": "adaptive-foreground-bitmap",
-      "outcomes": {
-        "phone": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "26.9.0"
-        },
-        "tablet": {
-          "status": "NO_RECORD",
-          "version": "26.9.0"
-        }
-      },
-      "alias": "WPS Office"
+      "alias": "WPS Office",
+      "versionCode": "1990",
+      "sha256": "8600af4a7a413912a373f92ba00bb77ec221f62143fa4912e7a2436fae02a235",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "com.baidu.searchbox",
@@ -152,17 +130,14 @@
       "version": "15.76.0.10",
       "icon": "assets/icons/com.baidu.searchbox.png",
       "iconKind": "declared-bitmap",
-      "outcomes": {
-        "phone": {
-          "status": "INCONCLUSIVE",
-          "version": "15.76.0.10"
-        },
-        "tablet": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "15.76.0.10"
-        }
-      },
-      "alias": "Baidu"
+      "alias": "Baidu",
+      "versionCode": "513279232",
+      "sha256": "6df05f6c67298f01bbbccefa6c01e00bf5701bd19f2ee49a9f207532332bda83",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "com.gotokeep.keep",
@@ -172,17 +147,14 @@
       "version": "9.1.50",
       "icon": "assets/icons/com.gotokeep.keep.png",
       "iconKind": "adaptive-bitmap-fallback",
-      "outcomes": {
-        "phone": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "9.1.50"
-        },
-        "tablet": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "9.1.50"
-        }
-      },
-      "alias": ""
+      "alias": "",
+      "versionCode": "50113",
+      "sha256": "751990244967bb02e69014bfad16879c30b84dd41511cf92a4f6cd8b9fc3b858",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "com.dragon.read",
@@ -192,17 +164,14 @@
       "version": "7.3.9.32",
       "icon": "assets/icons/com.dragon.read.png",
       "iconKind": "declared-bitmap",
-      "outcomes": {
-        "phone": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "7.3.9.32"
-        },
-        "tablet": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "7.3.9.32"
-        }
-      },
-      "alias": ""
+      "alias": "",
+      "versionCode": "73932",
+      "sha256": "2329fd4c56bfb340478e6e077d309e870710f24234ec71402b7c76d833c061a9",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "com.Qunar",
@@ -212,17 +181,14 @@
       "version": "10.4.23",
       "icon": "assets/icons/com.Qunar.png",
       "iconKind": "adaptive-foreground-bitmap",
-      "outcomes": {
-        "phone": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "10.4.23"
-        },
-        "tablet": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "10.4.23"
-        }
-      },
-      "alias": "Qunar"
+      "alias": "Qunar",
+      "versionCode": "345",
+      "sha256": "6834433914f2ad469fc63b64b0bbd6ff4bc1f072377b3509be96e2cf046a3c2b",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "com.douban.frodo",
@@ -232,17 +198,14 @@
       "version": "7.134.0",
       "icon": "assets/icons/com.douban.frodo.png",
       "iconKind": "adaptive-bitmap-fallback",
-      "outcomes": {
-        "phone": {
-          "status": "INCONCLUSIVE",
-          "version": "7.134.0"
-        },
-        "tablet": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "7.134.0"
-        }
-      },
-      "alias": ""
+      "alias": "",
+      "versionCode": "362",
+      "sha256": "65dc7383f9d4e8829dc33164b8c4f18686f6437b4084bce5f439a298ec3b97c6",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "com.chinamworld.main",
@@ -252,17 +215,14 @@
       "version": "9.7.0",
       "icon": "assets/icons/com.chinamworld.main.png",
       "iconKind": "declared-bitmap",
-      "outcomes": {
-        "phone": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "9.7.0"
-        },
-        "tablet": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "9.7.0"
-        }
-      },
-      "alias": "China Construction Bank"
+      "alias": "China Construction Bank",
+      "versionCode": "2381",
+      "sha256": "90e3313a15c1e2506cab8e4fe3b61071d2d10db8949a25c3264527c9fc70a30a",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "com.android.bankabc",
@@ -272,17 +232,14 @@
       "version": "11.2.0",
       "icon": "assets/icons/com.android.bankabc.png",
       "iconKind": "declared-bitmap",
-      "outcomes": {
-        "phone": {
-          "status": "NO_RECORD",
-          "version": "11.2.0"
-        },
-        "tablet": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "11.2.0"
-        }
-      },
-      "alias": "Agricultural Bank of China"
+      "alias": "Agricultural Bank of China",
+      "versionCode": "116",
+      "sha256": "4b13d525419ba970060260174e9c6e4a14b92eff2c550ed092f74f05115b68a1",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "com.icbc",
@@ -292,19 +249,14 @@
       "version": "11.1.0.8.0",
       "icon": "assets/icons/com.icbc.png",
       "iconKind": "declared-bitmap",
-      "outcomes": {
-        "phone": {
-          "status": "INCONCLUSIVE",
-          "version": "11.1.0.8.0"
-        },
-        "tablet": {
-          "status": "INCONCLUSIVE",
-          "version": "11.1.0.8.0"
-        }
-      },
       "alias": "ICBC",
-      "laterNote": "2026-10-15 后续专项：11.1.0.8.0在小米12/d384按推荐原生一致性策略进入协议页；不是银行业务通过。",
-      "laterNoteEn": "Later targeted test, 2026-10-15: version 11.1.0.8.0 reached its agreement page on Xiaomi 12 / d384 using the recommended native-consistency policy. Banking flows were not validated."
+      "versionCode": "1110800",
+      "sha256": "451d5a8e747f8618e59d8bef9b7ee021e43a1fdb5680ab675f81ed4f199dd4d0",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "com.cmcc.cmvideo",
@@ -314,17 +266,14 @@
       "version": "6.7.5",
       "icon": "assets/icons/com.cmcc.cmvideo.png",
       "iconKind": "declared-bitmap",
-      "outcomes": {
-        "phone": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "6.7.5"
-        },
-        "tablet": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "6.7.5"
-        }
-      },
-      "alias": ""
+      "alias": "",
+      "versionCode": "260705006",
+      "sha256": "5d5dd2bbd68de1fe23f612eaeee9cc18cc38ac13036d057a7ab4f059597f1355",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "com.larus.nova",
@@ -334,17 +283,14 @@
       "version": "14.0.0",
       "icon": "assets/icons/com.larus.nova.png",
       "iconKind": "adaptive-bitmap-fallback",
-      "outcomes": {
-        "phone": {
-          "status": "NO_RECORD",
-          "version": "14.0.0"
-        },
-        "tablet": {
-          "status": "NO_RECORD",
-          "version": "14.0.0"
-        }
-      },
-      "alias": "Doubao"
+      "alias": "Doubao",
+      "versionCode": "14000001",
+      "sha256": "4c5954f297491ace93026773ea321cbaec9caa2fa9c34f0e34f60e2c6f6f0296",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "com.taobao.idlefish",
@@ -354,17 +300,14 @@
       "version": "7.28.40",
       "icon": "assets/icons/com.taobao.idlefish.png",
       "iconKind": "declared-bitmap",
-      "outcomes": {
-        "phone": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "7.28.40"
-        },
-        "tablet": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "7.28.40"
-        }
-      },
-      "alias": ""
+      "alias": "",
+      "versionCode": "521",
+      "sha256": "57ae1b6963dadae25998b821c05e8fbc7e11cbb760ef23d8287f3934f185650a",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "com.xunmeng.pinduoduo",
@@ -374,17 +317,14 @@
       "version": "8.26.0",
       "icon": "assets/icons/com.xunmeng.pinduoduo.png",
       "iconKind": "adaptive-foreground-bitmap",
-      "outcomes": {
-        "phone": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "8.26.0"
-        },
-        "tablet": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "8.26.0"
-        }
-      },
-      "alias": "Pinduoduo"
+      "alias": "Pinduoduo",
+      "versionCode": "82600",
+      "sha256": "d57b1ebcd757207ad569233ec8d7cf663dd1acb69a2fde8915b58af0aa0d7c1c",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "com.tencent.mtt",
@@ -394,17 +334,14 @@
       "version": "9.6.1.5215",
       "icon": "assets/icons/com.tencent.mtt.png",
       "iconKind": "declared-bitmap",
-      "outcomes": {
-        "phone": {
-          "status": "NOT_SUPPORTED",
-          "version": "9.6.1.5215"
-        },
-        "tablet": {
-          "status": "NOT_SUPPORTED",
-          "version": "9.6.1.5215"
-        }
-      },
-      "alias": "QQ Browser"
+      "alias": "QQ Browser",
+      "versionCode": "9615190",
+      "sha256": "69e8a5cb32a3085a4d41c3b0173b0c15a35fecdf2f328cc8adedea212d2edf9b",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "com.ss.readpoem",
@@ -414,17 +351,14 @@
       "version": "6.1.56",
       "icon": "assets/icons/com.ss.readpoem.png",
       "iconKind": "declared-bitmap",
-      "outcomes": {
-        "phone": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "6.1.56"
-        },
-        "tablet": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "6.1.56"
-        }
-      },
-      "alias": ""
+      "alias": "",
+      "versionCode": "246",
+      "sha256": "80466e6f4be44a1508893a15339b05aa488ff9d78a5184005f69feb9d2950c64",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "com.tencent.tmgp.sixrooms",
@@ -434,17 +368,14 @@
       "version": "10.3.4.1",
       "icon": "assets/icons/com.tencent.tmgp.sixrooms.png",
       "iconKind": "declared-bitmap",
-      "outcomes": {
-        "phone": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "10.3.4.1"
-        },
-        "tablet": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "10.3.4.1"
-        }
-      },
-      "alias": ""
+      "alias": "",
+      "versionCode": "793",
+      "sha256": "ff00b5ae60cdb058d38346236427604c15ef17051801fec8e236a5a6e9185da7",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "tv.danmaku.bili",
@@ -454,17 +385,14 @@
       "version": "9.13.0",
       "icon": "assets/icons/tv.danmaku.bili.png",
       "iconKind": "adaptive-foreground-bitmap",
-      "outcomes": {
-        "phone": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "9.13.0"
-        },
-        "tablet": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "9.13.0"
-        }
-      },
-      "alias": "Bilibili"
+      "alias": "Bilibili",
+      "versionCode": "9130500",
+      "sha256": "b98ffd777f7f32962721ff0cafd5198b99fd2ce7ffcfa6365eea3e20d426ea12",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "com.smile.gifmaker",
@@ -474,17 +402,14 @@
       "version": "14.8.30.50423",
       "icon": "assets/icons/com.smile.gifmaker.png",
       "iconKind": "adaptive-bitmap-fallback",
-      "outcomes": {
-        "phone": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "14.8.30.50423"
-        },
-        "tablet": {
-          "status": "INCONCLUSIVE",
-          "version": "14.8.30.50423"
-        }
-      },
-      "alias": "Kuaishou"
+      "alias": "Kuaishou",
+      "versionCode": "50423",
+      "sha256": "71f2e2524efaab5605a6411eda165ee69ce18bb154fd1301cec3a5ff17c42236",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "com.kuaishou.nebula",
@@ -494,17 +419,14 @@
       "version": "14.8.20.11879",
       "icon": "assets/icons/com.kuaishou.nebula.png",
       "iconKind": "adaptive-bitmap-fallback",
-      "outcomes": {
-        "phone": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "14.8.20.11879"
-        },
-        "tablet": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "14.8.20.11879"
-        }
-      },
-      "alias": "Kuaishou Lite"
+      "alias": "Kuaishou Lite",
+      "versionCode": "11879",
+      "sha256": "371971cf732c296649b7e1b3c3bdc8fa248dd696d8979201d858f32889261610",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "com.ss.android.ugc.aweme.lite",
@@ -514,17 +436,14 @@
       "version": "40.6.0",
       "icon": "assets/icons/com.ss.android.ugc.aweme.lite.svg",
       "iconKind": "adaptive-vector-derived",
-      "outcomes": {
-        "phone": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "40.6.0"
-        },
-        "tablet": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "40.6.0"
-        }
-      },
-      "alias": "Douyin Lite"
+      "alias": "Douyin Lite",
+      "versionCode": "400601",
+      "sha256": "dcac474346572095feb4d8bca7309b8201cbfe1f5d0f0d196addd7a76e75cd61",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "com.ss.android.ugc.live",
@@ -534,17 +453,14 @@
       "version": "40.5.0",
       "icon": "assets/icons/com.ss.android.ugc.live.svg",
       "iconKind": "adaptive-vector-derived",
-      "outcomes": {
-        "phone": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "40.5.0"
-        },
-        "tablet": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "40.5.0"
-        }
-      },
-      "alias": ""
+      "alias": "",
+      "versionCode": "400501",
+      "sha256": "d3ec0346443681fc40cae5d91d29b2de0fc3371b46d2ca8130405caffa0e27c0",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "com.sohu.sohuvideo",
@@ -554,17 +470,14 @@
       "version": "10.2.71",
       "icon": "assets/icons/com.sohu.sohuvideo.png",
       "iconKind": "adaptive-bitmap-fallback",
-      "outcomes": {
-        "phone": {
-          "status": "INCONCLUSIVE",
-          "version": "10.2.71"
-        },
-        "tablet": {
-          "status": "INCONCLUSIVE",
-          "version": "10.2.71"
-        }
-      },
-      "alias": ""
+      "alias": "",
+      "versionCode": "10002071",
+      "sha256": "66c6ad0cf879e437d80d0a696325bdab159d3497f4241101b76c52e8cea505f4",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "com.luna.music",
@@ -574,17 +487,14 @@
       "version": "21.1.0",
       "icon": "assets/icons/com.luna.music.png",
       "iconKind": "declared-bitmap",
-      "outcomes": {
-        "phone": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "21.1.0"
-        },
-        "tablet": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "21.1.0"
-        }
-      },
-      "alias": ""
+      "alias": "",
+      "versionCode": "100211030",
+      "sha256": "197fefa94025df5b5ebb129d99a18ca2be3b5d04fe8d16ea8bbf237744b1f1c8",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "com.xs.fm.lite",
@@ -594,17 +504,14 @@
       "version": "6.7.1.32",
       "icon": "assets/icons/com.xs.fm.lite.png",
       "iconKind": "declared-bitmap",
-      "outcomes": {
-        "phone": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "6.7.1.32"
-        },
-        "tablet": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "6.7.1.32"
-        }
-      },
-      "alias": ""
+      "alias": "",
+      "versionCode": "671",
+      "sha256": "6f1d0beaeb6bbd16ef1ce7c997fc29032b2679b51fa884be46b4998128a4fa59",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "com.baidu.video",
@@ -614,17 +521,14 @@
       "version": "8.15.27",
       "icon": "assets/icons/com.baidu.video.png",
       "iconKind": "declared-bitmap",
-      "outcomes": {
-        "phone": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "8.15.27"
-        },
-        "tablet": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "8.15.27"
-        }
-      },
-      "alias": ""
+      "alias": "",
+      "versionCode": "1081527002",
+      "sha256": "3a412153e9006cf680da9ab1bc4921500b602a01ecad48a8acfabffba061a2b1",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "com.kylin.read",
@@ -634,17 +538,14 @@
       "version": "7.3.7.32",
       "icon": "assets/icons/com.kylin.read.png",
       "iconKind": "declared-bitmap",
-      "outcomes": {
-        "phone": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "7.3.7.32"
-        },
-        "tablet": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "7.3.7.32"
-        }
-      },
-      "alias": ""
+      "alias": "",
+      "versionCode": "73732",
+      "sha256": "c28d15554f9c745941458331931f53347223871a16f04f1e4e0b07e7e59a7e09",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "com.phoenix.read",
@@ -654,17 +555,14 @@
       "version": "7.2.9.32",
       "icon": "assets/icons/com.phoenix.read.png",
       "iconKind": "declared-bitmap",
-      "outcomes": {
-        "phone": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "7.2.9.32"
-        },
-        "tablet": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "7.2.9.32"
-        }
-      },
-      "alias": "Hongguo"
+      "alias": "Hongguo",
+      "versionCode": "72932",
+      "sha256": "6957c303f25f6f49fb5d25a27e30edc6ebf3a24cefb03fe63a4e7b3cd4073192",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "com.funshion.video.mobile",
@@ -674,17 +572,14 @@
       "version": "4.7.3.12",
       "icon": "assets/icons/com.funshion.video.mobile.png",
       "iconKind": "declared-bitmap",
-      "outcomes": {
-        "phone": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "4.7.3.12"
-        },
-        "tablet": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "4.7.3.12"
-        }
-      },
-      "alias": ""
+      "alias": "",
+      "versionCode": "47312",
+      "sha256": "1a67c904f239cfe064563e2cf8dae2d5bdebc0d1e9471b181b605886a4dc3d33",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "com.kidsplus.bobo",
@@ -694,17 +589,14 @@
       "version": "4.0.7",
       "icon": "assets/icons/com.kidsplus.bobo.png",
       "iconKind": "declared-bitmap",
-      "outcomes": {
-        "phone": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "4.0.7"
-        },
-        "tablet": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "4.0.7"
-        }
-      },
-      "alias": ""
+      "alias": "",
+      "versionCode": "26022611",
+      "sha256": "a91bdff53513d0b773f64ba96a1c57d2cdec40764d15969ed1ecbc2b12019084",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "com.mampod.ergedd",
@@ -714,17 +606,14 @@
       "version": "4.9.0",
       "icon": "assets/icons/com.mampod.ergedd.png",
       "iconKind": "declared-bitmap",
-      "outcomes": {
-        "phone": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "4.9.0"
-        },
-        "tablet": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "4.9.0"
-        }
-      },
-      "alias": ""
+      "alias": "",
+      "versionCode": "40900",
+      "sha256": "218be596c6b7992566c168db627f0dc5904e19fd4eb6f732212484dd2142d790",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "com.rj.syslearning",
@@ -734,17 +623,14 @@
       "version": "7.3.7",
       "icon": "assets/icons/com.rj.syslearning.png",
       "iconKind": "declared-bitmap",
-      "outcomes": {
-        "phone": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "7.3.7"
-        },
-        "tablet": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "7.3.7"
-        }
-      },
-      "alias": ""
+      "alias": "",
+      "versionCode": "243",
+      "sha256": "c8ae7d816eeaae0b2747d4df8bd3db61a34307dc2ef2fbbe10094aae6ba5fdd9",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "com.sinyee.babybus.world",
@@ -754,17 +640,14 @@
       "version": "10.00.80.77",
       "icon": "assets/icons/com.sinyee.babybus.world.png",
       "iconKind": "declared-bitmap",
-      "outcomes": {
-        "phone": {
-          "status": "INCONCLUSIVE",
-          "version": "10.00.80.77"
-        },
-        "tablet": {
-          "status": "NO_RECORD",
-          "version": "10.00.80.77"
-        }
-      },
-      "alias": ""
+      "alias": "",
+      "versionCode": "10008077",
+      "sha256": "cd2e492707ada94140d4fd5c1709c32fa2539cf40606eb07c5f8810cb61a916d",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "com.xiaobanlong.main",
@@ -774,17 +657,14 @@
       "version": "10.5.3",
       "icon": "assets/icons/com.xiaobanlong.main.png",
       "iconKind": "declared-bitmap",
-      "outcomes": {
-        "phone": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "10.5.3"
-        },
-        "tablet": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "10.5.3"
-        }
-      },
-      "alias": ""
+      "alias": "",
+      "versionCode": "484",
+      "sha256": "cee108601d973340baf605147762465231049236d82d89840b0658752d80f9f5",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "com.fenbi.android.leo",
@@ -794,17 +674,14 @@
       "version": "3.142.2",
       "icon": "assets/icons/com.fenbi.android.leo.png",
       "iconKind": "declared-bitmap",
-      "outcomes": {
-        "phone": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "3.142.2"
-        },
-        "tablet": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "3.142.2"
-        }
-      },
-      "alias": ""
+      "alias": "",
+      "versionCode": "31420299",
+      "sha256": "ffaaa1286cbc8f5a9833ae97dd1e495413d21a7307bce41bc6830cd9398e6781",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "com.guliguli.youxiao",
@@ -814,37 +691,14 @@
       "version": "2.6.7",
       "icon": "assets/icons/com.guliguli.youxiao.png",
       "iconKind": "declared-bitmap",
-      "outcomes": {
-        "phone": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "2.6.7"
-        },
-        "tablet": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "2.6.7"
-        }
-      },
-      "alias": ""
-    },
-    {
-      "package": "air.com.gongfubb.wksz",
-      "name": "悟空识字",
-      "category": "学习教育",
-      "categoryEn": "Education",
-      "version": "3.16.70",
-      "icon": "assets/icons/air.com.gongfubb.wksz.png",
-      "iconKind": "declared-bitmap",
-      "outcomes": {
-        "phone": {
-          "status": "INCONCLUSIVE",
-          "version": "3.16.70"
-        },
-        "tablet": {
-          "status": "NO_RECORD",
-          "version": "3.16.70"
-        }
-      },
-      "alias": ""
+      "alias": "",
+      "versionCode": "62",
+      "sha256": "a954e2259c5363a10b940b2f07c4f9e2a434e038df633067be52cd25c065ef31",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "com.towords",
@@ -854,17 +708,14 @@
       "version": "15.80",
       "icon": "assets/icons/com.towords.png",
       "iconKind": "declared-bitmap",
-      "outcomes": {
-        "phone": {
-          "status": "OBSERVED_UNSTABLE",
-          "version": "15.80"
-        },
-        "tablet": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "15.80"
-        }
-      },
-      "alias": ""
+      "alias": "",
+      "versionCode": "158000",
+      "sha256": "85f0d6e08fafe663860745beee3366015f7eea620ba37431f26f252937c17f02",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "com.sieredu.freetiku",
@@ -874,17 +725,14 @@
       "version": "1.13.0",
       "icon": "assets/icons/com.sieredu.freetiku.png",
       "iconKind": "declared-bitmap",
-      "outcomes": {
-        "phone": {
-          "status": "INCONCLUSIVE",
-          "version": "1.13.0"
-        },
-        "tablet": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "1.13.0"
-        }
-      },
-      "alias": ""
+      "alias": "",
+      "versionCode": "278",
+      "sha256": "d478414fe51c3fb8d2cef9dd077d8d5e053f63ad6f29c02474094befdfd1372c",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "com.putao.KidReading.bookbook",
@@ -894,17 +742,14 @@
       "version": "2.6.3",
       "icon": "assets/icons/com.putao.KidReading.bookbook.png",
       "iconKind": "declared-bitmap",
-      "outcomes": {
-        "phone": {
-          "status": "NO_RECORD",
-          "version": "2.6.3"
-        },
-        "tablet": {
-          "status": "NO_RECORD",
-          "version": "2.6.3"
-        }
-      },
-      "alias": ""
+      "alias": "",
+      "versionCode": "20094",
+      "sha256": "1c23a4b8022c4a7d8a89380c75a7c95c75685467f2b90ad5703ced4a8f9c42d1",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "com.lutongnet.brainadventure.plugin",
@@ -914,17 +759,14 @@
       "version": "4.01.05",
       "icon": "assets/icons/com.lutongnet.brainadventure.plugin.png",
       "iconKind": "declared-bitmap",
-      "outcomes": {
-        "phone": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "4.01.05"
-        },
-        "tablet": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "4.01.05"
-        }
-      },
-      "alias": ""
+      "alias": "",
+      "versionCode": "40105",
+      "sha256": "c30f33f035873a54197094cb6812ef53087dbd614613eda35aef508a00d927f4",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "cn.com.langeasy.EasyListen",
@@ -934,17 +776,14 @@
       "version": "2.7.18",
       "icon": "assets/icons/cn.com.langeasy.EasyListen.png",
       "iconKind": "adaptive-foreground-bitmap",
-      "outcomes": {
-        "phone": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "2.7.18"
-        },
-        "tablet": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "2.7.18"
-        }
-      },
-      "alias": ""
+      "alias": "",
+      "versionCode": "211",
+      "sha256": "66db69081f75c0cdeea29e0c2387327bce916806a8abbf4fd0c1e4f6073989fc",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "com.xuexue.ai.english.android",
@@ -954,17 +793,14 @@
       "version": "4.9.0.330",
       "icon": "assets/icons/com.xuexue.ai.english.android.png",
       "iconKind": "declared-bitmap",
-      "outcomes": {
-        "phone": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "4.9.0.330"
-        },
-        "tablet": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "4.9.0.330"
-        }
-      },
-      "alias": ""
+      "alias": "",
+      "versionCode": "330",
+      "sha256": "6355d84f42629545e4fd05451f85c3c332d512cd393595fdfab3312b40c42182",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "com.jkydt.app",
@@ -974,17 +810,14 @@
       "version": "10.0.1",
       "icon": "assets/icons/com.jkydt.app.png",
       "iconKind": "declared-bitmap",
-      "outcomes": {
-        "phone": {
-          "status": "INCONCLUSIVE",
-          "version": "10.0.1"
-        },
-        "tablet": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "10.0.1"
-        }
-      },
-      "alias": ""
+      "alias": "",
+      "versionCode": "321",
+      "sha256": "9a4e8c64a1cfafd2e9922e0a84fdcd3a4375a210286d68d1904f4f14f56d9f89",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "com.mytian.appstore.rz",
@@ -994,17 +827,14 @@
       "version": "3.7.1.250822",
       "icon": "assets/icons/com.mytian.appstore.rz.png",
       "iconKind": "declared-bitmap",
-      "outcomes": {
-        "phone": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "3.7.1.250822"
-        },
-        "tablet": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "3.7.1.250822"
-        }
-      },
-      "alias": ""
+      "alias": "",
+      "versionCode": "133",
+      "sha256": "63862cb799af63c09506068d4ed8301ac2620005777453360f7d6f55ca67ea57",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "com.zszyysc.game",
@@ -1014,17 +844,14 @@
       "version": "1.0.8",
       "icon": "assets/icons/com.zszyysc.game.png",
       "iconKind": "declared-bitmap",
-      "outcomes": {
-        "phone": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "1.0.8"
-        },
-        "tablet": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "1.0.8"
-        }
-      },
-      "alias": ""
+      "alias": "",
+      "versionCode": "10850",
+      "sha256": "feffc73c65159407de511d2697c60f1a310cd461ef36dde5f72756141daf0375",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "com.haowan.yhzyxzs",
@@ -1034,17 +861,14 @@
       "version": "1.0.0",
       "icon": "assets/icons/com.haowan.yhzyxzs.png",
       "iconKind": "declared-bitmap",
-      "outcomes": {
-        "phone": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "1.0.0"
-        },
-        "tablet": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "1.0.0"
-        }
-      },
-      "alias": ""
+      "alias": "",
+      "versionCode": "10000",
+      "sha256": "aa911b8ce2e5cfdaad3694ae597eaa00c37960817c52d726673de2b0fc203ba7",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "com.zhezhesy.games",
@@ -1054,17 +878,14 @@
       "version": "2.5.9",
       "icon": "assets/icons/com.zhezhesy.games.png",
       "iconKind": "declared-bitmap",
-      "outcomes": {
-        "phone": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "2.5.9"
-        },
-        "tablet": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "2.5.9"
-        }
-      },
-      "alias": ""
+      "alias": "",
+      "versionCode": "25900",
+      "sha256": "cd9cb306b862418f0267699a14777813c2a96efc7505c0333810452f57d2e403",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "com.chaozh.iReaderFree",
@@ -1074,17 +895,14 @@
       "version": "8.8.1",
       "icon": "assets/icons/com.chaozh.iReaderFree.png",
       "iconKind": "adaptive-bitmap-fallback",
-      "outcomes": {
-        "phone": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "8.8.1"
-        },
-        "tablet": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "8.8.1"
-        }
-      },
-      "alias": ""
+      "alias": "",
+      "versionCode": "80810",
+      "sha256": "8ccdb77c17483141c38f183302e7e4e5f6e8d9fd7c847e2f08f125dc0f4b369f",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "cn.xiaochuankeji.zuiyouLite",
@@ -1094,17 +912,14 @@
       "version": "2.99.370",
       "icon": "assets/icons/cn.xiaochuankeji.zuiyouLite.png",
       "iconKind": "declared-bitmap",
-      "outcomes": {
-        "phone": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "2.99.370"
-        },
-        "tablet": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "2.99.370"
-        }
-      },
-      "alias": ""
+      "alias": "",
+      "versionCode": "29937000",
+      "sha256": "bcd8a331888ade689c09284f651c031e08029ab1827ff45da5204946720e2d3f",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "com.tipsoon.android",
@@ -1114,17 +929,14 @@
       "version": "5.0.73",
       "icon": "assets/icons/com.tipsoon.android.png",
       "iconKind": "declared-bitmap",
-      "outcomes": {
-        "phone": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "5.0.73"
-        },
-        "tablet": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "5.0.73"
-        }
-      },
-      "alias": ""
+      "alias": "",
+      "versionCode": "712",
+      "sha256": "6a6b0358c6cf79c03b23801522f7a0045791af19c9faef1b8ec3042e349d9e10",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "com.sfacg",
@@ -1134,17 +946,14 @@
       "version": "5.2.84",
       "icon": "assets/icons/com.sfacg.png",
       "iconKind": "declared-bitmap",
-      "outcomes": {
-        "phone": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "5.2.84"
-        },
-        "tablet": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "5.2.84"
-        }
-      },
-      "alias": ""
+      "alias": "",
+      "versionCode": "5284",
+      "sha256": "c2f376f6b1eb90e0b1b52a7678d6041c7182607ca94e760b3f003c854a33e4ad",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "com.faloo.BookReader4Android",
@@ -1154,17 +963,14 @@
       "version": "7.4.7",
       "icon": "assets/icons/com.faloo.BookReader4Android.png",
       "iconKind": "declared-bitmap",
-      "outcomes": {
-        "phone": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "7.4.7"
-        },
-        "tablet": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "7.4.7"
-        }
-      },
-      "alias": ""
+      "alias": "",
+      "versionCode": "347",
+      "sha256": "f016c50cae6017fd7ff1ede6c2fca17e8739307f985b83d9a2339a77cc39e637",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "com.fnzh.fnzhapp",
@@ -1174,17 +980,14 @@
       "version": "3.7.2",
       "icon": "assets/icons/com.fnzh.fnzhapp.png",
       "iconKind": "declared-bitmap",
-      "outcomes": {
-        "phone": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "3.7.2"
-        },
-        "tablet": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "3.7.2"
-        }
-      },
-      "alias": ""
+      "alias": "",
+      "versionCode": "133",
+      "sha256": "458a4fb34fa4c6659bf1b965e24c5918855eb7a2411745a3e04e3ce2462e0fde",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "com.eastmoney.app.qhsjkh",
@@ -1194,17 +997,14 @@
       "version": "7.0.1",
       "icon": "assets/icons/com.eastmoney.app.qhsjkh.png",
       "iconKind": "declared-bitmap",
-      "outcomes": {
-        "phone": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "7.0.1"
-        },
-        "tablet": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "7.0.1"
-        }
-      },
-      "alias": ""
+      "alias": "",
+      "versionCode": "7070010",
+      "sha256": "4f345863139b0b2b9179a5b9d33f46acc2a1f93682750955075cb3fe3047a0fb",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "com.bankcomm.Bankcomm",
@@ -1214,17 +1014,14 @@
       "version": "10.5.0",
       "icon": "assets/icons/com.bankcomm.Bankcomm.png",
       "iconKind": "declared-bitmap",
-      "outcomes": {
-        "phone": {
-          "status": "OBSERVED_UNSTABLE",
-          "version": "10.5.0"
-        },
-        "tablet": {
-          "status": "NO_RECORD",
-          "version": "10.5.0"
-        }
-      },
-      "alias": ""
+      "alias": "",
+      "versionCode": "40500018",
+      "sha256": "240808fb862eecbe25f337248e6370d118efcd960f32778c4fb209f53c363777",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "com.cib.cibmb",
@@ -1234,17 +1031,14 @@
       "version": "8.0.4",
       "icon": "assets/icons/com.cib.cibmb.png",
       "iconKind": "declared-bitmap",
-      "outcomes": {
-        "phone": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "8.0.4"
-        },
-        "tablet": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "8.0.4"
-        }
-      },
-      "alias": ""
+      "alias": "",
+      "versionCode": "202",
+      "sha256": "b4ef1ad088c8b70eb0e7d6bb77b1204afaaa2e083b6c92e666079eb6bb01d270",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "net.ffrj.pinkwallet",
@@ -1254,17 +1048,14 @@
       "version": "5.60",
       "icon": "assets/icons/net.ffrj.pinkwallet.png",
       "iconKind": "declared-bitmap",
-      "outcomes": {
-        "phone": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "5.60"
-        },
-        "tablet": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "5.60"
-        }
-      },
-      "alias": ""
+      "alias": "",
+      "versionCode": "5600",
+      "sha256": "4197c5209d699a27d636b94131ffd95749de3cec5fc58634176d2eb12dc51ef8",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "com.golday.miqi",
@@ -1274,19 +1065,14 @@
       "version": "4.7.0",
       "icon": "assets/icons/com.golday.miqi.png",
       "iconKind": "declared-bitmap",
-      "outcomes": {
-        "phone": {
-          "status": "INCONCLUSIVE",
-          "version": "4.7.0"
-        },
-        "tablet": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "4.7.0"
-        }
-      },
       "alias": "",
-      "laterNote": "后续反例：2026-10-15小米12/d384三次启动一过两退，关闭原生一致性仍可失败。平板旧批稳定不能外推全部设备。",
-      "laterNoteEn": "Later counterexample: on 2026-10-15, Xiaomi 12 / d384 had one successful start and two exits; native-consistency OFF still failed. The old tablet result does not apply to every device."
+      "versionCode": "77",
+      "sha256": "fad61d7738b817e02314b72585a59891b81dace17fec9d0bfff39b9b1e34f8a4",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "com.cgbchina.xpt",
@@ -1296,17 +1082,14 @@
       "version": "11.7.2",
       "icon": "assets/icons/com.cgbchina.xpt.png",
       "iconKind": "declared-bitmap",
-      "outcomes": {
-        "phone": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "11.7.2"
-        },
-        "tablet": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "11.7.2"
-        }
-      },
-      "alias": ""
+      "alias": "",
+      "versionCode": "20260911",
+      "sha256": "56c568d7964844a9cf30f79453adcb0959730e9c92635d28f603f271e3860e05",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "com.ez08.compass",
@@ -1316,17 +1099,14 @@
       "version": "8.26.11",
       "icon": "assets/icons/com.ez08.compass.png",
       "iconKind": "declared-bitmap",
-      "outcomes": {
-        "phone": {
-          "status": "INCONCLUSIVE",
-          "version": "8.26.11"
-        },
-        "tablet": {
-          "status": "OBSERVED_UNSTABLE",
-          "version": "8.26.11"
-        }
-      },
-      "alias": ""
+      "alias": "",
+      "versionCode": "2100012172",
+      "sha256": "1739bb79202a01fb73ddc21f25a6d4b210410725caf6dbd5cf5065d9c4d2bd88",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "com.bestrie.aa",
@@ -1336,17 +1116,14 @@
       "version": "5.3.2",
       "icon": "assets/icons/com.bestrie.aa.png",
       "iconKind": "declared-bitmap",
-      "outcomes": {
-        "phone": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "5.3.2"
-        },
-        "tablet": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "5.3.2"
-        }
-      },
-      "alias": ""
+      "alias": "",
+      "versionCode": "50035",
+      "sha256": "7f349640fea2da363ecfc58e88e396a57c857fb0c897acfafc50eac2513d1d98",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "com.lanjinger.choiassociatedpress",
@@ -1356,19 +1133,14 @@
       "version": "8.8.3",
       "icon": "assets/icons/com.lanjinger.choiassociatedpress.png",
       "iconKind": "declared-bitmap",
-      "outcomes": {
-        "phone": {
-          "status": "NO_RECORD",
-          "version": "8.8.3"
-        },
-        "tablet": {
-          "status": "NO_RECORD",
-          "version": "8.8.3"
-        }
-      },
       "alias": "",
-      "laterNote": "2026-10-29后续专项：小米12/de35受控崩溃后同Clone重建1/1；不是原始闪退或长期稳定性已解决。",
-      "laterNoteEn": "Later targeted test, 2026-10-29: same-clone reconstruction after a controlled crash passed 1/1 on Xiaomi 12 / de35. This does not resolve the original crashes or establish endurance."
+      "versionCode": "235",
+      "sha256": "2a6ce2fa8cf8580a808e9c7fb410c8548a4b6bdaf0ec27124a76d88bd8ebf7d3",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "com.imoblife.now",
@@ -1378,17 +1150,14 @@
       "version": "5.2.7",
       "icon": "assets/icons/com.imoblife.now.png",
       "iconKind": "declared-bitmap",
-      "outcomes": {
-        "phone": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "5.2.7"
-        },
-        "tablet": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "5.2.7"
-        }
-      },
-      "alias": ""
+      "alias": "",
+      "versionCode": "2026091301",
+      "sha256": "4950039429d12de8d5913b011f2316f77e09d6c66739d96b12f2d87158a373af",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "cn.dxy.android.aspirin",
@@ -1398,17 +1167,14 @@
       "version": "11.66.0",
       "icon": "assets/icons/cn.dxy.android.aspirin.svg",
       "iconKind": "adaptive-vector-derived",
-      "outcomes": {
-        "phone": {
-          "status": "INCONCLUSIVE",
-          "version": "11.66.0"
-        },
-        "tablet": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "11.66.0"
-        }
-      },
-      "alias": ""
+      "alias": "",
+      "versionCode": "20260910",
+      "sha256": "bf4d40c2f0107743118814c68e4af6fc0bcdfac5976698203c2b3331ed607d99",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "cn.medlive.guideline.android",
@@ -1418,17 +1184,14 @@
       "version": "9.15.0",
       "icon": "assets/icons/cn.medlive.guideline.android.png",
       "iconKind": "declared-bitmap",
-      "outcomes": {
-        "phone": {
-          "status": "OBSERVED_UNSTABLE",
-          "version": "9.15.0"
-        },
-        "tablet": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "9.15.0"
-        }
-      },
-      "alias": ""
+      "alias": "",
+      "versionCode": "450",
+      "sha256": "7a0a876e3fe63fb5be19a5e4a918704b395b918ef3b5b646fbfa55f367565080",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "com.dw.btime",
@@ -1438,17 +1201,14 @@
       "version": "11.15.5",
       "icon": "assets/icons/com.dw.btime.png",
       "iconKind": "declared-bitmap",
-      "outcomes": {
-        "phone": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "11.15.5"
-        },
-        "tablet": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "11.15.5"
-        }
-      },
-      "alias": ""
+      "alias": "",
+      "versionCode": "3800",
+      "sha256": "414ee1e1ed31ad1f6bbac8890ccd1e5c2301f826b231e5056718acc6bfb0748c",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "uni.UNI3F3F8C0",
@@ -1458,17 +1218,14 @@
       "version": "1.1.8",
       "icon": "assets/icons/uni.UNI3F3F8C0.png",
       "iconKind": "declared-bitmap",
-      "outcomes": {
-        "phone": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "1.1.8"
-        },
-        "tablet": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "1.1.8"
-        }
-      },
-      "alias": ""
+      "alias": "",
+      "versionCode": "125",
+      "sha256": "66f53718f8b21b9e84428c244e81dbd5432e7b00eced1203197d7087e1d959ba",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "com.xinli.yixinli",
@@ -1478,17 +1235,14 @@
       "version": "11.0.37",
       "icon": "assets/icons/com.xinli.yixinli.png",
       "iconKind": "declared-bitmap",
-      "outcomes": {
-        "phone": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "11.0.37"
-        },
-        "tablet": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "11.0.37"
-        }
-      },
-      "alias": ""
+      "alias": "",
+      "versionCode": "100110037",
+      "sha256": "4782feb07b760dfd2bd6c94087b7a2acf24062157f86b37e210b551e5eb78744",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "com.psyone.brainmusic",
@@ -1498,17 +1252,14 @@
       "version": "7.0.7",
       "icon": "assets/icons/com.psyone.brainmusic.png",
       "iconKind": "declared-bitmap",
-      "outcomes": {
-        "phone": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "7.0.7"
-        },
-        "tablet": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "7.0.7"
-        }
-      },
-      "alias": ""
+      "alias": "",
+      "versionCode": "257",
+      "sha256": "18012a1b554b4f7d244967800e1d3366ba12a9a760bbeb0701ae6d85662f4912",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "com.spa.magic_spa",
@@ -1518,17 +1269,14 @@
       "version": "3.0.5",
       "icon": "assets/icons/com.spa.magic_spa.png",
       "iconKind": "declared-bitmap",
-      "outcomes": {
-        "phone": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "3.0.5"
-        },
-        "tablet": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "3.0.5"
-        }
-      },
-      "alias": ""
+      "alias": "",
+      "versionCode": "20260720",
+      "sha256": "434d732e435a87e144ae09d0fe1386f2add73cd85594c44b1e654ada5660d28d",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "com.alihealth.llm.assistant",
@@ -1538,17 +1286,14 @@
       "version": "1.2.54",
       "icon": "assets/icons/com.alihealth.llm.assistant.png",
       "iconKind": "declared-bitmap",
-      "outcomes": {
-        "phone": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "1.2.54"
-        },
-        "tablet": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "1.2.54"
-        }
-      },
-      "alias": ""
+      "alias": "",
+      "versionCode": "1002031",
+      "sha256": "ddcf609065c471c455a011828c965f2a21dd6f17323d347685012dd718862cbb",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "com.yuesheng.taidaowei",
@@ -1558,17 +1303,14 @@
       "version": "3.2.20",
       "icon": "assets/icons/com.yuesheng.taidaowei.png",
       "iconKind": "declared-bitmap",
-      "outcomes": {
-        "phone": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "3.2.20"
-        },
-        "tablet": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "3.2.20"
-        }
-      },
-      "alias": ""
+      "alias": "",
+      "versionCode": "3220",
+      "sha256": "8488a6c588703a9c909f2ef5df83f4f416ea2071353cf5d17238e69b5fe36501",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "io.moreless.tide",
@@ -1578,17 +1320,14 @@
       "version": "5.6.7",
       "icon": "assets/icons/io.moreless.tide.png",
       "iconKind": "adaptive-foreground-bitmap",
-      "outcomes": {
-        "phone": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "5.6.7"
-        },
-        "tablet": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "5.6.7"
-        }
-      },
-      "alias": ""
+      "alias": "",
+      "versionCode": "1589",
+      "sha256": "eee2e1ff3a9da04916e124ee7e4a5a4a4d7162afbc5966c211f3587e20541ba6",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "com.ikang.official",
@@ -1598,17 +1337,14 @@
       "version": "9.2.0",
       "icon": "assets/icons/com.ikang.official.png",
       "iconKind": "declared-bitmap",
-      "outcomes": {
-        "phone": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "9.2.0"
-        },
-        "tablet": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "9.2.0"
-        }
-      },
-      "alias": ""
+      "alias": "",
+      "versionCode": "177",
+      "sha256": "f945325c443539ed2e3b4d9cd6cdbc90515052270bc60f02c98001c3eef58a61",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "com.boohee.one",
@@ -1618,17 +1354,14 @@
       "version": "15.8.2",
       "icon": "assets/icons/com.boohee.one.png",
       "iconKind": "declared-bitmap",
-      "outcomes": {
-        "phone": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "15.8.2"
-        },
-        "tablet": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "15.8.2"
-        }
-      },
-      "alias": ""
+      "alias": "",
+      "versionCode": "1383",
+      "sha256": "468a573cd9b884f15bf27d2e80019abf0e64c8cbb20453be33e3bad3818c7585",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "com.antgroup.aijk.android",
@@ -1638,17 +1371,14 @@
       "version": "1.1.63.8100",
       "icon": "assets/icons/com.antgroup.aijk.android.png",
       "iconKind": "adaptive-bitmap-fallback",
-      "outcomes": {
-        "phone": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "1.1.63.8100"
-        },
-        "tablet": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "1.1.63.8100"
-        }
-      },
-      "alias": ""
+      "alias": "",
+      "versionCode": "2631",
+      "sha256": "f5301a6a38b2c28968f8700d6f64179bd632b704ba922f147af681a888a7f216",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "com.xiachufang",
@@ -1658,17 +1388,14 @@
       "version": "8.8.93",
       "icon": "assets/icons/com.xiachufang.png",
       "iconKind": "adaptive-foreground-bitmap",
-      "outcomes": {
-        "phone": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "8.8.93"
-        },
-        "tablet": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "8.8.93"
-        }
-      },
-      "alias": ""
+      "alias": "",
+      "versionCode": "933",
+      "sha256": "2f532ef39b8d6b8760d3fa5f47a0db15910d576672e5d848d12d9c9b236ff7bf",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "cn.etouch.ecalendar",
@@ -1678,17 +1405,14 @@
       "version": "9.9.7",
       "icon": "assets/icons/cn.etouch.ecalendar.png",
       "iconKind": "declared-bitmap",
-      "outcomes": {
-        "phone": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "9.9.7"
-        },
-        "tablet": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "9.9.7"
-        }
-      },
-      "alias": ""
+      "alias": "",
+      "versionCode": "1035",
+      "sha256": "a8e8a82137d867599237203a511313eb0da59e1fa8727deece0c8b48a970279a",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "com.jingdong.pdj",
@@ -1698,17 +1422,14 @@
       "version": "15.10.50",
       "icon": "assets/icons/com.jingdong.pdj.png",
       "iconKind": "declared-bitmap",
-      "outcomes": {
-        "phone": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "15.10.50"
-        },
-        "tablet": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "15.10.50"
-        }
-      },
-      "alias": ""
+      "alias": "",
+      "versionCode": "8500030",
+      "sha256": "13857102a3da8bc57039eec01c832d545b002296521b6fdd2fff0171f11356b8",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "com.yaya.zone",
@@ -1718,17 +1439,14 @@
       "version": "13.11.1",
       "icon": "assets/icons/com.yaya.zone.png",
       "iconKind": "declared-bitmap",
-      "outcomes": {
-        "phone": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "13.11.1"
-        },
-        "tablet": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "13.11.1"
-        }
-      },
-      "alias": ""
+      "alias": "",
+      "versionCode": "131110007",
+      "sha256": "52e0bacbbf1ad5c7bc33f9b9d517de239c1144aa48d02512055358fb786f03b5",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "com.hll.phone_recycle",
@@ -1738,17 +1456,14 @@
       "version": "6.0.5.3",
       "icon": "assets/icons/com.hll.phone_recycle.png",
       "iconKind": "declared-bitmap",
-      "outcomes": {
-        "phone": {
-          "status": "INCONCLUSIVE",
-          "version": "6.0.5.3"
-        },
-        "tablet": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "6.0.5.3"
-        }
-      },
-      "alias": ""
+      "alias": "",
+      "versionCode": "200006053",
+      "sha256": "862a9e70893107b59f02ad243d0dd0d880c805edf88fb972dd87aea1caf80fc6",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "com.anjuke.android.app",
@@ -1758,17 +1473,14 @@
       "version": "17.42.0",
       "icon": "assets/icons/com.anjuke.android.app.png",
       "iconKind": "declared-bitmap",
-      "outcomes": {
-        "phone": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "17.42.0"
-        },
-        "tablet": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "17.42.0"
-        }
-      },
-      "alias": ""
+      "alias": "",
+      "versionCode": "322404",
+      "sha256": "ba608d5721c23b613687055e96349b0dda5cb11f6112ab303289373e87c017a3",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "com.realtech.xiaocan",
@@ -1778,17 +1490,14 @@
       "version": "3.20.9",
       "icon": "assets/icons/com.realtech.xiaocan.png",
       "iconKind": "adaptive-bitmap-fallback",
-      "outcomes": {
-        "phone": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "3.20.9"
-        },
-        "tablet": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "3.20.9"
-        }
-      },
-      "alias": ""
+      "alias": "",
+      "versionCode": "2970",
+      "sha256": "5e2a51450303c267c933af1aed9fd6995549aa0993665008b2ad4398cb6c2520",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "com.soufun.app",
@@ -1798,17 +1507,14 @@
       "version": "9.138",
       "icon": "assets/icons/com.soufun.app.png",
       "iconKind": "declared-bitmap",
-      "outcomes": {
-        "phone": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "9.138"
-        },
-        "tablet": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "9.138"
-        }
-      },
-      "alias": ""
+      "alias": "",
+      "versionCode": "340",
+      "sha256": "a9f49b9747c3b4f5d25ff9f60e283ebb7265bec0b686913aab8839268ef27262",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "com.sankuai.moviepro",
@@ -1818,17 +1524,14 @@
       "version": "8.13.1",
       "icon": "assets/icons/com.sankuai.moviepro.png",
       "iconKind": "declared-bitmap",
-      "outcomes": {
-        "phone": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "8.13.1"
-        },
-        "tablet": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "8.13.1"
-        }
-      },
-      "alias": ""
+      "alias": "",
+      "versionCode": "8013011",
+      "sha256": "68cf65f744d75cc8b8f2016c500734a26d3fe242598b4aad8e4423fab13b8fad",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "com.sankuai.meituan",
@@ -1838,17 +1541,14 @@
       "version": "12.66.202",
       "icon": "assets/icons/com.sankuai.meituan.png",
       "iconKind": "adaptive-bitmap-fallback",
-      "outcomes": {
-        "phone": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "12.66.202"
-        },
-        "tablet": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "12.66.202"
-        }
-      },
-      "alias": "Meituan"
+      "alias": "Meituan",
+      "versionCode": "1200660202",
+      "sha256": "0253d1ba875e157582ac040ae76f4709251ed55785ed18d238111f9cddae2945",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "com.ziroom.ziroomcustomer",
@@ -1858,17 +1558,14 @@
       "version": "7.21.7",
       "icon": "assets/icons/com.ziroom.ziroomcustomer.png",
       "iconKind": "declared-bitmap",
-      "outcomes": {
-        "phone": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "7.21.7"
-        },
-        "tablet": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "7.21.7"
-        }
-      },
-      "alias": ""
+      "alias": "",
+      "versionCode": "443",
+      "sha256": "3718b2916731f258869a2dd5acf81548dbbf5aee96f7bb7a9622bd2e15f18495",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "com.douguo.recipe",
@@ -1878,17 +1575,14 @@
       "version": "8.2.30.2",
       "icon": "assets/icons/com.douguo.recipe.png",
       "iconKind": "declared-bitmap",
-      "outcomes": {
-        "phone": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "8.2.30.2"
-        },
-        "tablet": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "8.2.30.2"
-        }
-      },
-      "alias": ""
+      "alias": "",
+      "versionCode": "672",
+      "sha256": "4ea1e55489b929c3c0745ed9181b0b3b17ca8d431b2ebd798707cafc31ecd53b",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "com.xiangha",
@@ -1898,17 +1592,14 @@
       "version": "10.3.3",
       "icon": "assets/icons/com.xiangha.png",
       "iconKind": "declared-bitmap",
-      "outcomes": {
-        "phone": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "10.3.3"
-        },
-        "tablet": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "10.3.3"
-        }
-      },
-      "alias": ""
+      "alias": "",
+      "versionCode": "673",
+      "sha256": "24d586b1b245071ea625d94e6e3180c797283089c199c57dafe955c3dc0c5f1b",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "cn.youth.news",
@@ -1918,17 +1609,14 @@
       "version": "6.4.6",
       "icon": "assets/icons/cn.youth.news.png",
       "iconKind": "declared-bitmap",
-      "outcomes": {
-        "phone": {
-          "status": "INCONCLUSIVE",
-          "version": "6.4.6"
-        },
-        "tablet": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "6.4.6"
-        }
-      },
-      "alias": ""
+      "alias": "",
+      "versionCode": "216",
+      "sha256": "60e9b319851d225177a4292849c6714a17d36cd1f023fb1d043f90fd58082fb6",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "com.ss.android.article.news",
@@ -1938,17 +1626,14 @@
       "version": "18.5.0",
       "icon": "assets/icons/com.ss.android.article.news.png",
       "iconKind": "declared-bitmap",
-      "outcomes": {
-        "phone": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "18.5.0"
-        },
-        "tablet": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "18.5.0"
-        }
-      },
-      "alias": "Toutiao"
+      "alias": "Toutiao",
+      "versionCode": "18500",
+      "sha256": "be1580a618163ec4b7e205fd0a796b729feaa539537ea4b76dfb9bc3c4b24394",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "com.syey.jinrikk",
@@ -1958,17 +1643,14 @@
       "version": "6.3.6",
       "icon": "assets/icons/com.syey.jinrikk.png",
       "iconKind": "declared-bitmap",
-      "outcomes": {
-        "phone": {
-          "status": "INCONCLUSIVE",
-          "version": "6.3.6"
-        },
-        "tablet": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "6.3.6"
-        }
-      },
-      "alias": ""
+      "alias": "",
+      "versionCode": "204",
+      "sha256": "ae752ebd1825e1de4a9cc7b90d49a23bfaa6cf59648a0a2e2365b4b79d1e41a9",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "com.funinput.digit",
@@ -1978,17 +1660,14 @@
       "version": "4.5.14",
       "icon": "assets/icons/com.funinput.digit.png",
       "iconKind": "adaptive-foreground-bitmap",
-      "outcomes": {
-        "phone": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "4.5.14"
-        },
-        "tablet": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "4.5.14"
-        }
-      },
-      "alias": ""
+      "alias": "",
+      "versionCode": "168",
+      "sha256": "2340fa05cdfe93efb1b39575c82a7c21b24fd99c27139fc827aaca291d5a6720",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "com.vistastory.news",
@@ -1998,17 +1677,14 @@
       "version": "3.7.4",
       "icon": "assets/icons/com.vistastory.news.png",
       "iconKind": "declared-bitmap",
-      "outcomes": {
-        "phone": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "3.7.4"
-        },
-        "tablet": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "3.7.4"
-        }
-      },
-      "alias": ""
+      "alias": "",
+      "versionCode": "122",
+      "sha256": "8e0964c5ff999659194b315db3ab1c1d0ba701d2182080db1652ed4f1e212ffc",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "com.touchtv.touchtv",
@@ -2018,17 +1694,14 @@
       "version": "6.9.2",
       "icon": "assets/icons/com.touchtv.touchtv.png",
       "iconKind": "declared-bitmap",
-      "outcomes": {
-        "phone": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "6.9.2"
-        },
-        "tablet": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "6.9.2"
-        }
-      },
-      "alias": ""
+      "alias": "",
+      "versionCode": "214",
+      "sha256": "d66c3cfba97479194d5b9dca4b6d597123f19d3474d9720cf7e51081bb7d6de2",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "com.huxiu",
@@ -2038,17 +1711,14 @@
       "version": "9.12.2",
       "icon": "assets/icons/com.huxiu.png",
       "iconKind": "declared-bitmap",
-      "outcomes": {
-        "phone": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "9.12.2"
-        },
-        "tablet": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "9.12.2"
-        }
-      },
-      "alias": ""
+      "alias": "",
+      "versionCode": "91202",
+      "sha256": "6b7defcf0afab8b21094e5742c741e6bc5646ff9f1479d8353e0fc27abe6aac3",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "com.faster.dsyd",
@@ -2058,17 +1728,14 @@
       "version": "1.7.9",
       "icon": "assets/icons/com.faster.dsyd.png",
       "iconKind": "declared-bitmap",
-      "outcomes": {
-        "phone": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "1.7.9"
-        },
-        "tablet": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "1.7.9"
-        }
-      },
-      "alias": ""
+      "alias": "",
+      "versionCode": "49",
+      "sha256": "366b358589064a669d4e6664ce139a625ab9d323a4bf40dd2377718f22cb0713",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "com.auramarker.zine",
@@ -2078,17 +1745,14 @@
       "version": "6.9.6",
       "icon": "assets/icons/com.auramarker.zine.png",
       "iconKind": "adaptive-bitmap-fallback",
-      "outcomes": {
-        "phone": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "6.9.6"
-        },
-        "tablet": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "6.9.6"
-        }
-      },
-      "alias": ""
+      "alias": "",
+      "versionCode": "494",
+      "sha256": "a568fe1bd9cc9ae67ac97ee81f238144a2563901e25ca2b91b2988a6ff36e703",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "com.adinnet.financialwaiter",
@@ -2098,17 +1762,14 @@
       "version": "6.0.2",
       "icon": "assets/icons/com.adinnet.financialwaiter.png",
       "iconKind": "declared-bitmap",
-      "outcomes": {
-        "phone": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "6.0.2"
-        },
-        "tablet": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "6.0.2"
-        }
-      },
-      "alias": ""
+      "alias": "",
+      "versionCode": "601",
+      "sha256": "6bb15a144cd8ab0b095dcdef7b2cf7b3ddde2e6379d7bc050bc909d618dd48e5",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "com.daowangtech.park",
@@ -2118,17 +1779,14 @@
       "version": "4.2.1",
       "icon": "assets/icons/com.daowangtech.park.png",
       "iconKind": "declared-bitmap",
-      "outcomes": {
-        "phone": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "4.2.1"
-        },
-        "tablet": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "4.2.1"
-        }
-      },
-      "alias": ""
+      "alias": "",
+      "versionCode": "70",
+      "sha256": "76c231dfa2eabf49c1cc8a9ceaae793a65db5eb9d975e9dee745edfced00980c",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "com.tianyancha.skyeye",
@@ -2138,17 +1796,14 @@
       "version": "16.9.10",
       "icon": "assets/icons/com.tianyancha.skyeye.png",
       "iconKind": "declared-bitmap",
-      "outcomes": {
-        "phone": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "16.9.10"
-        },
-        "tablet": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "16.9.10"
-        }
-      },
-      "alias": ""
+      "alias": "",
+      "versionCode": "160910",
+      "sha256": "afcb255c67a781066f2ea51b71aeb7eca7972cc46cca5be9d41b9921bdae45c2",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "com.pdswp.su.smartcalendar",
@@ -2158,17 +1813,14 @@
       "version": "4.9.3",
       "icon": "assets/icons/com.pdswp.su.smartcalendar.png",
       "iconKind": "declared-bitmap",
-      "outcomes": {
-        "phone": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "4.9.3"
-        },
-        "tablet": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "4.9.3"
-        }
-      },
-      "alias": ""
+      "alias": "",
+      "versionCode": "4930",
+      "sha256": "c43ffeb54bb64cc8a410fe010024e9ad59c60cdb16adc255c8a97136843afa52",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "zjdf.zhaogongzuo",
@@ -2178,17 +1830,14 @@
       "version": "6.7.14",
       "icon": "assets/icons/zjdf.zhaogongzuo.png",
       "iconKind": "declared-bitmap",
-      "outcomes": {
-        "phone": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "6.7.14"
-        },
-        "tablet": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "6.7.14"
-        }
-      },
-      "alias": ""
+      "alias": "",
+      "versionCode": "6071414",
+      "sha256": "fb2e211844eaa23937a552659bd5c931dbe83fe9a422da760762990ed44f1c23",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "com.luyun.diary",
@@ -2198,19 +1847,14 @@
       "version": "2.5.6",
       "icon": "assets/icons/com.luyun.diary.png",
       "iconKind": "declared-bitmap",
-      "outcomes": {
-        "phone": {
-          "status": "NO_RECORD",
-          "version": "2.5.6"
-        },
-        "tablet": {
-          "status": "NO_RECORD",
-          "version": "2.5.6"
-        }
-      },
       "alias": "",
-      "laterNote": "2026-10-15 后续专项：2.5.6在小米12/d384进入用户须知页；本表两批缺记录，不代表没有其他专项证据。",
-      "laterNoteEn": "Later targeted test, 2026-10-15: version 2.5.6 reached its notice page on Xiaomi 12 / d384. Missing records in these two batches do not exclude separate targeted evidence."
+      "versionCode": "256",
+      "sha256": "a47e6ebf98760b0df3d667ca28fb28df4bb64e03405f4ad624b832c53fc524f9",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "com.baidu.dumate",
@@ -2220,17 +1864,14 @@
       "version": "1.14.0.10",
       "icon": "assets/icons/com.baidu.dumate.png",
       "iconKind": "declared-bitmap",
-      "outcomes": {
-        "phone": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "1.14.0.10"
-        },
-        "tablet": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "1.14.0.10"
-        }
-      },
-      "alias": ""
+      "alias": "",
+      "versionCode": "114001",
+      "sha256": "32d1d748acbc2510c88e8b8197e3622f38e26686b7b516982fb94169f1ad9621",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "com.foxit.mobile.pdf.edit",
@@ -2240,17 +1881,14 @@
       "version": "4.8.33091",
       "icon": "assets/icons/com.foxit.mobile.pdf.edit.png",
       "iconKind": "declared-bitmap",
-      "outcomes": {
-        "phone": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "4.8.33091"
-        },
-        "tablet": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "4.8.33091"
-        }
-      },
-      "alias": ""
+      "alias": "",
+      "versionCode": "1948",
+      "sha256": "725a1e8fcaaa5c6b340b2b4bbc848ac4dd95a27650d5dbde2c4a1f79ee0631e6",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "com.dmooo.resumeone",
@@ -2260,17 +1898,14 @@
       "version": "3.4.7",
       "icon": "assets/icons/com.dmooo.resumeone.png",
       "iconKind": "declared-bitmap",
-      "outcomes": {
-        "phone": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "3.4.7"
-        },
-        "tablet": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "3.4.7"
-        }
-      },
-      "alias": ""
+      "alias": "",
+      "versionCode": "347",
+      "sha256": "64360933a165c4830b8dc6d681506208ba5ddf290de7f26a8dc9eb37a99a8b4a",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "com.iflytek.translateapp",
@@ -2280,17 +1915,14 @@
       "version": "1.0.3681",
       "icon": "assets/icons/com.iflytek.translateapp.png",
       "iconKind": "declared-bitmap",
-      "outcomes": {
-        "phone": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "1.0.3681"
-        },
-        "tablet": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "1.0.3681"
-        }
-      },
-      "alias": ""
+      "alias": "",
+      "versionCode": "3681",
+      "sha256": "dee31e1c359322e220ad45a7af60c9dadd3c93c60c553bc35fb6d5a6c34c7f44",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "net.cheoo.littleboy",
@@ -2300,17 +1932,14 @@
       "version": "0.90.048",
       "icon": "assets/icons/net.cheoo.littleboy.png",
       "iconKind": "declared-bitmap",
-      "outcomes": {
-        "phone": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "0.90.048"
-        },
-        "tablet": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "0.90.048"
-        }
-      },
-      "alias": ""
+      "alias": "",
+      "versionCode": "49",
+      "sha256": "07e9569cbfe17c44723badcfa600a83924c62bf7f8c61a7c2a12883484ec5f76",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "com.android36kr.investment",
@@ -2320,17 +1949,14 @@
       "version": "7.8.5",
       "icon": "assets/icons/com.android36kr.investment.png",
       "iconKind": "declared-bitmap",
-      "outcomes": {
-        "phone": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "7.8.5"
-        },
-        "tablet": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "7.8.5"
-        }
-      },
-      "alias": ""
+      "alias": "",
+      "versionCode": "25101016",
+      "sha256": "78da5eba0b7a7e2a1ba1a37999e51f0a99899d0b6f1a4c9a5cb73b30dd9ce102",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "com.dz.mfxsqj",
@@ -2340,17 +1966,14 @@
       "version": "7.22.0",
       "icon": "assets/icons/com.dz.mfxsqj.png",
       "iconKind": "declared-bitmap",
-      "outcomes": {
-        "phone": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "7.22.0"
-        },
-        "tablet": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "7.22.0"
-        }
-      },
-      "alias": ""
+      "alias": "",
+      "versionCode": "11072200",
+      "sha256": "e81ec01898dd80c46e72085910a4dcff9c5847a8e4d1c7ef6b52dcdc2d97fc88",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "com.sdiread.kt.ktandroid",
@@ -2360,17 +1983,14 @@
       "version": "6.15.1",
       "icon": "assets/icons/com.sdiread.kt.ktandroid.png",
       "iconKind": "declared-bitmap",
-      "outcomes": {
-        "phone": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "6.15.1"
-        },
-        "tablet": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "6.15.1"
-        }
-      },
-      "alias": ""
+      "alias": "",
+      "versionCode": "161",
+      "sha256": "a461b2ec2ddfb536478265213689ce71f0c63ec12620df57f5aedb559ea55c39",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "bubei.tingshu.pro",
@@ -2380,17 +2000,14 @@
       "version": "8.8.03",
       "icon": "assets/icons/bubei.tingshu.pro.png",
       "iconKind": "declared-bitmap",
-      "outcomes": {
-        "phone": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "8.8.03"
-        },
-        "tablet": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "8.8.03"
-        }
-      },
-      "alias": ""
+      "alias": "",
+      "versionCode": "248803",
+      "sha256": "5fb1ae5c3f0992e917955c2bc0a8c85fd00f959eaa6b8b31648d575fd14cd220",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "com.hm.hmysct",
@@ -2400,17 +2017,14 @@
       "version": "1.9.2",
       "icon": "assets/icons/com.hm.hmysct.png",
       "iconKind": "declared-bitmap",
-      "outcomes": {
-        "phone": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "1.9.2"
-        },
-        "tablet": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "1.9.2"
-        }
-      },
-      "alias": ""
+      "alias": "",
+      "versionCode": "192",
+      "sha256": "4785427252f3eafceaa567fafe56e4f07c3518bf23afe38ddcbebb0aa1f36117",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "com.chaozh.iReaderFree15",
@@ -2420,17 +2034,14 @@
       "version": "8.6.9.2",
       "icon": "assets/icons/com.chaozh.iReaderFree15.png",
       "iconKind": "adaptive-bitmap-fallback",
-      "outcomes": {
-        "phone": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "8.6.9.2"
-        },
-        "tablet": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "8.6.9.2"
-        }
-      },
-      "alias": ""
+      "alias": "",
+      "versionCode": "80692",
+      "sha256": "325990356093aa9126fddfd6754f3a474a7b7998861418321b7a668b26404c47",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "com.bikann.mfxssk",
@@ -2440,17 +2051,14 @@
       "version": "2.47.00",
       "icon": "assets/icons/com.bikann.mfxssk.png",
       "iconKind": "declared-bitmap",
-      "outcomes": {
-        "phone": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "2.47.00"
-        },
-        "tablet": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "2.47.00"
-        }
-      },
-      "alias": ""
+      "alias": "",
+      "versionCode": "20470",
+      "sha256": "8f90d6dbb2d0ce052fb37b278a03a3d877e43464e1dceeb4ffbda4dcb8f83bbb",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "com.duyao.poisonnovelgirl",
@@ -2460,17 +2068,14 @@
       "version": "2.7.7",
       "icon": "assets/icons/com.duyao.poisonnovelgirl.png",
       "iconKind": "declared-bitmap",
-      "outcomes": {
-        "phone": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "2.7.7"
-        },
-        "tablet": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "2.7.7"
-        }
-      },
-      "alias": ""
+      "alias": "",
+      "versionCode": "277",
+      "sha256": "13c549c850aefa4cd55b72b72afd08751965e091126890151796f97d3f56588d",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "com.duyao.poisonnovel",
@@ -2480,17 +2085,14 @@
       "version": "2.7.9",
       "icon": "assets/icons/com.duyao.poisonnovel.png",
       "iconKind": "declared-bitmap",
-      "outcomes": {
-        "phone": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "2.7.9"
-        },
-        "tablet": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "2.7.9"
-        }
-      },
-      "alias": ""
+      "alias": "",
+      "versionCode": "279",
+      "sha256": "48e86d91a5d77397bae084e80429bde1a77c1c7e7193541374d2ae665c038155",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "com.cyclotron.in",
@@ -2500,19 +2102,14 @@
       "version": "3.9.9.3",
       "icon": "assets/icons/com.cyclotron.in.png",
       "iconKind": "declared-bitmap",
-      "outcomes": {
-        "phone": {
-          "status": "NO_RECORD",
-          "version": "3.9.9.3"
-        },
-        "tablet": {
-          "status": "NO_RECORD",
-          "version": "3.9.9.3"
-        }
-      },
       "alias": "",
-      "laterNote": "后续专题仍保留设备相关退出问题，不能从其他应用或设备的通过结果推导本应用稳定。",
-      "laterNoteEn": "Later investigations retain device-dependent exit issues. Other app or device results do not establish stability for this app."
+      "versionCode": "20260916",
+      "sha256": "5bbcff89dc174ded62a445f24a6dc0c08c1e9e5a4d8af55dc90a4eb8bfe3e82e",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "com.xs.fm",
@@ -2522,17 +2119,14 @@
       "version": "6.7.1.32",
       "icon": "assets/icons/com.xs.fm.png",
       "iconKind": "declared-bitmap",
-      "outcomes": {
-        "phone": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "6.7.1.32"
-        },
-        "tablet": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "6.7.1.32"
-        }
-      },
-      "alias": ""
+      "alias": "",
+      "versionCode": "671",
+      "sha256": "72ed58011bef7ade4cf90252a390a16911cc69aa4a65c4e2698735c0338292aa",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "com.qq.ac.android",
@@ -2542,17 +2136,14 @@
       "version": "13.0.8",
       "icon": "assets/icons/com.qq.ac.android.png",
       "iconKind": "declared-bitmap",
-      "outcomes": {
-        "phone": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "13.0.8"
-        },
-        "tablet": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "13.0.8"
-        }
-      },
-      "alias": ""
+      "alias": "",
+      "versionCode": "247",
+      "sha256": "17ff93cf8ce4fbb26a61ea72b9bc1d60052c8e943ad7d064fc3646d1783aea8f",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "com.qidian.QDReader",
@@ -2562,17 +2153,14 @@
       "version": "7.9.476",
       "icon": "assets/icons/com.qidian.QDReader.png",
       "iconKind": "declared-bitmap",
-      "outcomes": {
-        "phone": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "7.9.476"
-        },
-        "tablet": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "7.9.476"
-        }
-      },
-      "alias": ""
+      "alias": "",
+      "versionCode": "1976",
+      "sha256": "514ead5f82d616494088f5c5ca58898f081e9544c8bb7463dc44bf97999179c8",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "com.immomo.momo",
@@ -2582,17 +2170,14 @@
       "version": "9.22.8",
       "icon": "assets/icons/com.immomo.momo.png",
       "iconKind": "adaptive-bitmap-fallback",
-      "outcomes": {
-        "phone": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "9.22.8"
-        },
-        "tablet": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "9.22.8"
-        }
-      },
-      "alias": ""
+      "alias": "",
+      "versionCode": "15054",
+      "sha256": "ccee97ab1d3ccfc9dfc9d235de9dcb423faeff16361fa87562f475a2176f8b7e",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "com.tencent.mobileqq",
@@ -2602,17 +2187,14 @@
       "version": "9.3.70",
       "icon": "assets/icons/com.tencent.mobileqq.png",
       "iconKind": "declared-bitmap",
-      "outcomes": {
-        "phone": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "9.3.70"
-        },
-        "tablet": {
-          "status": "NO_RECORD",
-          "version": "9.3.70"
-        }
-      },
-      "alias": "QQ"
+      "alias": "QQ",
+      "versionCode": "16410",
+      "sha256": "96c5a8c430c6a52417b0324df4642109cb7c20f9b0b507536cc279ccba3901fa",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "com.xingjiabi.shengsheng",
@@ -2622,17 +2204,14 @@
       "version": "8.7.0.1",
       "icon": "assets/icons/com.xingjiabi.shengsheng.png",
       "iconKind": "declared-bitmap",
-      "outcomes": {
-        "phone": {
-          "status": "INCONCLUSIVE",
-          "version": "8.7.0.1"
-        },
-        "tablet": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "8.7.0.1"
-        }
-      },
-      "alias": ""
+      "alias": "",
+      "versionCode": "8701",
+      "sha256": "3ef139551e7ff5184bf3a6c50eaf584867296582b4f0d7f4bd7d20f33afbe555",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "com.xiaoenai.app",
@@ -2642,17 +2221,14 @@
       "version": "9.6.28",
       "icon": "assets/icons/com.xiaoenai.app.png",
       "iconKind": "declared-bitmap",
-      "outcomes": {
-        "phone": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "9.6.28"
-        },
-        "tablet": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "9.6.28"
-        }
-      },
-      "alias": ""
+      "alias": "",
+      "versionCode": "6159",
+      "sha256": "1ce5b3c0d77a57678527ac248bcc5c4d90b2b57067a7c8532ff6678ceafcc799",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "com.netease.moyi",
@@ -2662,17 +2238,14 @@
       "version": "2.30.1",
       "icon": "assets/icons/com.netease.moyi.png",
       "iconKind": "adaptive-bitmap-fallback",
-      "outcomes": {
-        "phone": {
-          "status": "INCONCLUSIVE",
-          "version": "2.30.1"
-        },
-        "tablet": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "2.30.1"
-        }
-      },
-      "alias": ""
+      "alias": "",
+      "versionCode": "212",
+      "sha256": "3c3fd4d59820d62b927deb4a769439b005572cbf6415171200855c131f714e56",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "com.suanaiyanxishe.loveandroid",
@@ -2682,17 +2255,14 @@
       "version": "3.2.2",
       "icon": "assets/icons/com.suanaiyanxishe.loveandroid.png",
       "iconKind": "declared-bitmap",
-      "outcomes": {
-        "phone": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "3.2.2"
-        },
-        "tablet": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "3.2.2"
-        }
-      },
-      "alias": ""
+      "alias": "",
+      "versionCode": "20260417",
+      "sha256": "ecc356fe5ac00e3b7739324b24c956154437a6469170d607ede6bcdcceaa3141",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "me.ddkj.cp",
@@ -2702,17 +2272,14 @@
       "version": "8.46.0",
       "icon": "assets/icons/me.ddkj.cp.png",
       "iconKind": "declared-bitmap",
-      "outcomes": {
-        "phone": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "8.46.0"
-        },
-        "tablet": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "8.46.0"
-        }
-      },
-      "alias": ""
+      "alias": "",
+      "versionCode": "380",
+      "sha256": "6f62db6285dba5a55508d6bbebb62c02f3cfcbfeb90f3c35fb55abdda095719e",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "com.xunlianying.app",
@@ -2722,17 +2289,14 @@
       "version": "1.4.5",
       "icon": "assets/icons/com.xunlianying.app.png",
       "iconKind": "declared-bitmap",
-      "outcomes": {
-        "phone": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "1.4.5"
-        },
-        "tablet": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "1.4.5"
-        }
-      },
-      "alias": ""
+      "alias": "",
+      "versionCode": "55",
+      "sha256": "cb78c65de23d4b54391cb5242db788e473c13190873ef286d1150de6db54a75b",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "com.immomo.vchat",
@@ -2742,17 +2306,14 @@
       "version": "4.9.8",
       "icon": "assets/icons/com.immomo.vchat.png",
       "iconKind": "adaptive-bitmap-fallback",
-      "outcomes": {
-        "phone": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "4.9.8"
-        },
-        "tablet": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "4.9.8"
-        }
-      },
-      "alias": ""
+      "alias": "",
+      "versionCode": "2180",
+      "sha256": "9520423ac40338ce487b89b3aa6412cb3a7cdb727ef9fdd6518fcd976e3ca091",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "com.yougewang.aiyundong",
@@ -2762,17 +2323,14 @@
       "version": "9.9.2",
       "icon": "assets/icons/com.yougewang.aiyundong.png",
       "iconKind": "declared-bitmap",
-      "outcomes": {
-        "phone": {
-          "status": "INCONCLUSIVE",
-          "version": "9.9.2"
-        },
-        "tablet": {
-          "status": "INCONCLUSIVE",
-          "version": "9.9.2"
-        }
-      },
-      "alias": ""
+      "alias": "",
+      "versionCode": "299",
+      "sha256": "2de2f0fcf6721abfec783300c72eb012df66e7101baddec537b3f42526c8c7a4",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "com.zhuying.zq",
@@ -2782,17 +2340,14 @@
       "version": "2.1.0",
       "icon": "assets/icons/com.zhuying.zq.png",
       "iconKind": "declared-bitmap",
-      "outcomes": {
-        "phone": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "2.1.0"
-        },
-        "tablet": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "2.1.0"
-        }
-      },
-      "alias": ""
+      "alias": "",
+      "versionCode": "30",
+      "sha256": "86a3c0e906b64f87bf66ad1865f805a11100efe77c4806e46d73aed795985471",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "com.run.yoga",
@@ -2802,17 +2357,14 @@
       "version": "4.2.37",
       "icon": "assets/icons/com.run.yoga.png",
       "iconKind": "declared-bitmap",
-      "outcomes": {
-        "phone": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "4.2.37"
-        },
-        "tablet": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "4.2.37"
-        }
-      },
-      "alias": ""
+      "alias": "",
+      "versionCode": "63",
+      "sha256": "a324712a3aa323055b9064a70b95341d6abe959630c795fdbae47fecd0400603",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "com.codoon.gps",
@@ -2822,17 +2374,14 @@
       "version": "10.81.0",
       "icon": "assets/icons/com.codoon.gps.png",
       "iconKind": "declared-bitmap",
-      "outcomes": {
-        "phone": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "10.81.0"
-        },
-        "tablet": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "10.81.0"
-        }
-      },
-      "alias": ""
+      "alias": "",
+      "versionCode": "5680",
+      "sha256": "1b5e26c01d05c6b8e17ce4728cf8c4849617a3ac8cbf6c1d12372611ea401ee3",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "com.hnjc.dl",
@@ -2842,17 +2391,14 @@
       "version": "2.9.118",
       "icon": "assets/icons/com.hnjc.dl.png",
       "iconKind": "declared-bitmap",
-      "outcomes": {
-        "phone": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "2.9.118"
-        },
-        "tablet": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "2.9.118"
-        }
-      },
-      "alias": ""
+      "alias": "",
+      "versionCode": "232",
+      "sha256": "76f9cbe274105a681bad68314c40d072930a05b13abdd86f81de9a791f5a7c28",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "co.runner.app",
@@ -2862,17 +2408,14 @@
       "version": "5.47.13",
       "icon": "assets/icons/co.runner.app.png",
       "iconKind": "adaptive-bitmap-fallback",
-      "outcomes": {
-        "phone": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "5.47.13"
-        },
-        "tablet": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "5.47.13"
-        }
-      },
-      "alias": ""
+      "alias": "",
+      "versionCode": "54713",
+      "sha256": "5aa6ce151de6bd8865421df74a8bc302374a11e58ed948119fb0aa4af853d7bc",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "com.dailyyoga.cn",
@@ -2882,17 +2425,14 @@
       "version": "9.89.1.0",
       "icon": "assets/icons/com.dailyyoga.cn.png",
       "iconKind": "declared-bitmap",
-      "outcomes": {
-        "phone": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "9.89.1.0"
-        },
-        "tablet": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "9.89.1.0"
-        }
-      },
-      "alias": ""
+      "alias": "",
+      "versionCode": "591",
+      "sha256": "79152f9bb6f23f598439e39cf9e0b9aafabc062dae791a3a71630efa9b778f39",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "android.zhibo8",
@@ -2902,17 +2442,14 @@
       "version": "7.2.8",
       "icon": "assets/icons/android.zhibo8.png",
       "iconKind": "declared-bitmap",
-      "outcomes": {
-        "phone": {
-          "status": "INCONCLUSIVE",
-          "version": "7.2.8"
-        },
-        "tablet": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "7.2.8"
-        }
-      },
-      "alias": ""
+      "alias": "",
+      "versionCode": "353",
+      "sha256": "dfbe4669189dea048a44a1f120958fd07173c91586442b0023cbe4e1e91449ad",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "com.sutitong.jingtu",
@@ -2922,17 +2459,14 @@
       "version": "2.1.0",
       "icon": "assets/icons/com.sutitong.jingtu.png",
       "iconKind": "declared-bitmap",
-      "outcomes": {
-        "phone": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "2.1.0"
-        },
-        "tablet": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "2.1.0"
-        }
-      },
-      "alias": ""
+      "alias": "",
+      "versionCode": "20",
+      "sha256": "1271f2b08488ce9e82a21a074b10dc1477b1ef21975b34a0b1fc5e3a04ecc17e",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "im.xingzhe",
@@ -2942,17 +2476,14 @@
       "version": "3.27.6",
       "icon": "assets/icons/im.xingzhe.png",
       "iconKind": "declared-bitmap",
-      "outcomes": {
-        "phone": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "3.27.6"
-        },
-        "tablet": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "3.27.6"
-        }
-      },
-      "alias": ""
+      "alias": "",
+      "versionCode": "2026081701",
+      "sha256": "2890cbff44fb380a91bb1292afdbb3a56183db6d4ba6eca82ea570a9f11ce8b8",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "com.gszc.yuqiu",
@@ -2962,17 +2493,14 @@
       "version": "1.0.6",
       "icon": "assets/icons/com.gszc.yuqiu.png",
       "iconKind": "declared-bitmap",
-      "outcomes": {
-        "phone": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "1.0.6"
-        },
-        "tablet": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "1.0.6"
-        }
-      },
-      "alias": ""
+      "alias": "",
+      "versionCode": "106",
+      "sha256": "78ca65f9b6b9b466d0e57a6609ecea05b25c6495c18abbd28437cc5a1a504e81",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "com.leisu.sports",
@@ -2982,17 +2510,14 @@
       "version": "11.1.0",
       "icon": "assets/icons/com.leisu.sports.png",
       "iconKind": "declared-bitmap",
-      "outcomes": {
-        "phone": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "11.1.0"
-        },
-        "tablet": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "11.1.0"
-        }
-      },
-      "alias": ""
+      "alias": "",
+      "versionCode": "2026070110",
+      "sha256": "3f6b8e4f96a5b101694b065c50782df7733fcc41e44d1ad0e6258df7bef2ec82",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "com.xiaolachuxing.user",
@@ -3002,17 +2527,14 @@
       "version": "2.4.14",
       "icon": "assets/icons/com.xiaolachuxing.user.png",
       "iconKind": "declared-bitmap",
-      "outcomes": {
-        "phone": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "2.4.14"
-        },
-        "tablet": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "2.4.14"
-        }
-      },
-      "alias": ""
+      "alias": "",
+      "versionCode": "20414",
+      "sha256": "307f0b270d21ffe85c40e3391cbb3c75347d6755e51b38ea73399ceaa75067bd",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "ctrip.android.view",
@@ -3022,17 +2544,14 @@
       "version": "8.96.2",
       "icon": "assets/icons/ctrip.android.view.png",
       "iconKind": "adaptive-bitmap-fallback",
-      "outcomes": {
-        "phone": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "8.96.2"
-        },
-        "tablet": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "8.96.2"
-        }
-      },
-      "alias": "Ctrip"
+      "alias": "Ctrip",
+      "versionCode": "2118",
+      "sha256": "06a7b38eceea83bf27e428d24185ca875197976666cb0519352b1b41797cbbb6",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "com.china3s.strip",
@@ -3042,17 +2561,14 @@
       "version": "17.3.2",
       "icon": "assets/icons/com.china3s.strip.png",
       "iconKind": "declared-bitmap",
-      "outcomes": {
-        "phone": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "17.3.2"
-        },
-        "tablet": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "17.3.2"
-        }
-      },
-      "alias": ""
+      "alias": "",
+      "versionCode": "1732",
+      "sha256": "5f2f056900bf43697cc3904a7e900019928e982629f8251a3801fa479052ab02",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "com.pandavisa",
@@ -3062,17 +2578,14 @@
       "version": "3.22.5",
       "icon": "assets/icons/com.pandavisa.png",
       "iconKind": "declared-bitmap",
-      "outcomes": {
-        "phone": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "3.22.5"
-        },
-        "tablet": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "3.22.5"
-        }
-      },
-      "alias": ""
+      "alias": "",
+      "versionCode": "912",
+      "sha256": "682cac3d2c30543eca0a3ea5c84133c81d66f4665909325ba70a3baffc746282",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "com.airbnb.android",
@@ -3082,17 +2595,14 @@
       "version": "26.36.china",
       "icon": "assets/icons/com.airbnb.android.png",
       "iconKind": "adaptive-bitmap-fallback",
-      "outcomes": {
-        "phone": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "26.36.china"
-        },
-        "tablet": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "26.36.china"
-        }
-      },
-      "alias": ""
+      "alias": "",
+      "versionCode": "28025573",
+      "sha256": "9c54e7878659f4eab3b93bda531d743bfb065d591ffe9ff7af0fbd24bea060cc",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "com.baidu.carlife",
@@ -3102,17 +2612,14 @@
       "version": "8.9.0",
       "icon": "assets/icons/com.baidu.carlife.png",
       "iconKind": "declared-bitmap",
-      "outcomes": {
-        "phone": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "8.9.0"
-        },
-        "tablet": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "8.9.0"
-        }
-      },
-      "alias": ""
+      "alias": "",
+      "versionCode": "278",
+      "sha256": "17c5f858e4f28b91cde1e9dfc0ca26c8d15868e2ad4f8fa366f9a74a35956082",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "com.tommy.mjtt_an_pro",
@@ -3122,17 +2629,14 @@
       "version": "8.0.5",
       "icon": "assets/icons/com.tommy.mjtt_an_pro.png",
       "iconKind": "declared-bitmap",
-      "outcomes": {
-        "phone": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "8.0.5"
-        },
-        "tablet": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "8.0.5"
-        }
-      },
-      "alias": ""
+      "alias": "",
+      "versionCode": "473",
+      "sha256": "37befe5fe93b461d4af89be5a305c9521978adf7b412769b7603da39370e601c",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "com.tencent.map",
@@ -3142,17 +2646,14 @@
       "version": "11.6.0",
       "icon": "assets/icons/com.tencent.map.png",
       "iconKind": "declared-bitmap",
-      "outcomes": {
-        "phone": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "11.6.0"
-        },
-        "tablet": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "11.6.0"
-        }
-      },
-      "alias": ""
+      "alias": "",
+      "versionCode": "5994",
+      "sha256": "c6cf20e98640a20b6f61a1336193cd2c90eba2b76380e7dceb1b13d255bdaf6f",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "com.ygkj.chelaile.standard",
@@ -3162,17 +2663,14 @@
       "version": "7.6.3",
       "icon": "assets/icons/com.ygkj.chelaile.standard.png",
       "iconKind": "declared-bitmap",
-      "outcomes": {
-        "phone": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "7.6.3"
-        },
-        "tablet": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "7.6.3"
-        }
-      },
-      "alias": ""
+      "alias": "",
+      "versionCode": "432",
+      "sha256": "2ff1b997f13becadd5249043f0f91bed8b6015545401ca4a6285ef716224fa26",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "com.mxzfly.haluo",
@@ -3182,17 +2680,14 @@
       "version": "5.37.1",
       "icon": "assets/icons/com.mxzfly.haluo.png",
       "iconKind": "declared-bitmap",
-      "outcomes": {
-        "phone": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "5.37.1"
-        },
-        "tablet": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "5.37.1"
-        }
-      },
-      "alias": ""
+      "alias": "",
+      "versionCode": "199",
+      "sha256": "b36636752d8882e3d0752fa57091dddffae1af82d052f42dd40fe9fc2c6708a7",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "com.miu360.feidi.passenger",
@@ -3202,17 +2697,14 @@
       "version": "3.14.7",
       "icon": "assets/icons/com.miu360.feidi.passenger.png",
       "iconKind": "declared-bitmap",
-      "outcomes": {
-        "phone": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "3.14.7"
-        },
-        "tablet": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "3.14.7"
-        }
-      },
-      "alias": ""
+      "alias": "",
+      "versionCode": "20260730",
+      "sha256": "cd60bf3963d39af11b9b15d637d66cf832bbcb1dbaf667ec2067146e42a3ff5f",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "com.gtgj.view",
@@ -3222,17 +2714,14 @@
       "version": "8.9.8.4",
       "icon": "assets/icons/com.gtgj.view.png",
       "iconKind": "declared-bitmap",
-      "outcomes": {
-        "phone": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "8.9.8.4"
-        },
-        "tablet": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "8.9.8.4"
-        }
-      },
-      "alias": ""
+      "alias": "",
+      "versionCode": "488",
+      "sha256": "13aa161d2a375357bebe416c8bc2a94a8ef1ee8cb7d64cbdbc0f57e4b1d05f40",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "com.UCMobile",
@@ -3242,17 +2731,14 @@
       "version": "12.5.5.1035",
       "icon": "assets/icons/com.UCMobile.png",
       "iconKind": "declared-bitmap",
-      "outcomes": {
-        "phone": {
-          "status": "NOT_SUPPORTED",
-          "version": "12.5.5.1035"
-        },
-        "tablet": {
-          "status": "NOT_SUPPORTED",
-          "version": "12.5.5.1035"
-        }
-      },
-      "alias": "UC Browser"
+      "alias": "UC Browser",
+      "versionCode": "1035",
+      "sha256": "68591f1d081bad4dd6ada5d2028efb40624d4c6e85db571fbc482f3237fbeb01",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "com.geekapp.scanner",
@@ -3262,17 +2748,14 @@
       "version": "5.3.21",
       "icon": "assets/icons/com.geekapp.scanner.png",
       "iconKind": "declared-bitmap",
-      "outcomes": {
-        "phone": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "5.3.21"
-        },
-        "tablet": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "5.3.21"
-        }
-      },
-      "alias": ""
+      "alias": "",
+      "versionCode": "301520",
+      "sha256": "651ae8ed1f406ee7325ae7e1ec61666257a0aab94368d3d902fd420e0c90ad4b",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "com.ketech.thunderfire",
@@ -3282,17 +2765,14 @@
       "version": "2.0.203",
       "icon": "assets/icons/com.ketech.thunderfire.png",
       "iconKind": "adaptive-bitmap-fallback",
-      "outcomes": {
-        "phone": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "2.0.203"
-        },
-        "tablet": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "2.0.203"
-        }
-      },
-      "alias": ""
+      "alias": "",
+      "versionCode": "203",
+      "sha256": "d0b079f09a090e2f1331570e2902c5acbf76cd960ccd0d5eefee3038c7849c4b",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "com.jiaming.qiming",
@@ -3302,17 +2782,14 @@
       "version": "5.5.4",
       "icon": "assets/icons/com.jiaming.qiming.png",
       "iconKind": "declared-bitmap",
-      "outcomes": {
-        "phone": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "5.5.4"
-        },
-        "tablet": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "5.5.4"
-        }
-      },
-      "alias": ""
+      "alias": "",
+      "versionCode": "5540",
+      "sha256": "eabe2a5428dca0f175b6c5a96342cbe0d5320422022dc537fd365c2641be63ca",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "com.quark.browser",
@@ -3322,17 +2799,14 @@
       "version": "10.18.5.1160",
       "icon": "assets/icons/com.quark.browser.png",
       "iconKind": "declared-bitmap",
-      "outcomes": {
-        "phone": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "10.18.5.1160"
-        },
-        "tablet": {
-          "status": "NO_RECORD",
-          "version": "10.18.5.1160"
-        }
-      },
-      "alias": ""
+      "alias": "",
+      "versionCode": "1160",
+      "sha256": "04ecefef5aa4ae37a708c84d179ec4cd21315567ec626216e6f7df72b84f32cc",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "com.android.lysq",
@@ -3342,17 +2816,14 @@
       "version": "2.1.16",
       "icon": "assets/icons/com.android.lysq.png",
       "iconKind": "declared-bitmap",
-      "outcomes": {
-        "phone": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "2.1.16"
-        },
-        "tablet": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "2.1.16"
-        }
-      },
-      "alias": ""
+      "alias": "",
+      "versionCode": "99",
+      "sha256": "33bac5ec82d3276c8a1c1821285efe3dfeb95f2f0f2411a7ac312212bd5f902d",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "wei.com.kai.wei.kaikai.wei",
@@ -3362,17 +2833,14 @@
       "version": "V1.0",
       "icon": "assets/icons/wei.com.kai.wei.kaikai.wei.png",
       "iconKind": "declared-bitmap",
-      "outcomes": {
-        "phone": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "V1.0"
-        },
-        "tablet": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "V1.0"
-        }
-      },
-      "alias": ""
+      "alias": "",
+      "versionCode": "1",
+      "sha256": "e9eadf0070e6410837191a4d3f61edbce315e6aa03e0db167f4739a76bb20e36",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "com.yz.studio.tts",
@@ -3382,17 +2850,14 @@
       "version": "2.2.28",
       "icon": "assets/icons/com.yz.studio.tts.png",
       "iconKind": "declared-bitmap",
-      "outcomes": {
-        "phone": {
-          "status": "INCONCLUSIVE",
-          "version": "2.2.28"
-        },
-        "tablet": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "2.2.28"
-        }
-      },
-      "alias": ""
+      "alias": "",
+      "versionCode": "99",
+      "sha256": "1c3bdda1bc6508cd594d66d92d37596e93ef1b8845fe321ead03754d868301f8",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "com.jeejen.family",
@@ -3402,17 +2867,14 @@
       "version": "3.1.34.20231022",
       "icon": "assets/icons/com.jeejen.family.png",
       "iconKind": "declared-bitmap",
-      "outcomes": {
-        "phone": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "3.1.34.20231022"
-        },
-        "tablet": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "3.1.34.20231022"
-        }
-      },
-      "alias": ""
+      "alias": "",
+      "versionCode": "31034",
+      "sha256": "640eb63334f928090b97b5a10ecc5789b5a54c396f68f75be8ac851d347d4f34",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "cn.fjnu.edu.paint",
@@ -3422,17 +2884,14 @@
       "version": "9.3.4",
       "icon": "assets/icons/cn.fjnu.edu.paint.png",
       "iconKind": "declared-bitmap",
-      "outcomes": {
-        "phone": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "9.3.4"
-        },
-        "tablet": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "9.3.4"
-        }
-      },
-      "alias": ""
+      "alias": "",
+      "versionCode": "1169",
+      "sha256": "7d26747fffe1f65942509660824b031d43ee43a2d4f0a2585029b79a96533fb8",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "com.baidu.searchbox.lite",
@@ -3442,17 +2901,14 @@
       "version": "7.20.0.10",
       "icon": "assets/icons/com.baidu.searchbox.lite.png",
       "iconKind": "declared-bitmap",
-      "outcomes": {
-        "phone": {
-          "status": "INCONCLUSIVE",
-          "version": "7.20.0.10"
-        },
-        "tablet": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "7.20.0.10"
-        }
-      },
-      "alias": ""
+      "alias": "",
+      "versionCode": "127141120",
+      "sha256": "4cb4d5cd36bc48c67604edb93437518a23cc4476976814890ca9f4a1f9d20001",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "com.pzds.pzds",
@@ -3462,17 +2918,14 @@
       "version": "5.3.7",
       "icon": "assets/icons/com.pzds.pzds.png",
       "iconKind": "declared-bitmap",
-      "outcomes": {
-        "phone": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "5.3.7"
-        },
-        "tablet": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "5.3.7"
-        }
-      },
-      "alias": ""
+      "alias": "",
+      "versionCode": "537",
+      "sha256": "f1df6b453726847ccefd4dd2841d7958aa922d9499276ff17ecba0f9920b26ef",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "com.xlzg.sign",
@@ -3482,17 +2935,14 @@
       "version": "2026.02.15",
       "icon": "assets/icons/com.xlzg.sign.png",
       "iconKind": "adaptive-foreground-bitmap",
-      "outcomes": {
-        "phone": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "2026.02.15"
-        },
-        "tablet": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "2026.02.15"
-        }
-      },
-      "alias": ""
+      "alias": "",
+      "versionCode": "20260215",
+      "sha256": "b7384d71a5b3006020ef5a6cd38c5c4c687aa263192cdbd878c33ebf9ead9f8e",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "com.clipzz.media",
@@ -3502,17 +2952,14 @@
       "version": "4.2.7",
       "icon": "assets/icons/com.clipzz.media.png",
       "iconKind": "declared-bitmap",
-      "outcomes": {
-        "phone": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "4.2.7"
-        },
-        "tablet": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "4.2.7"
-        }
-      },
-      "alias": ""
+      "alias": "",
+      "versionCode": "427",
+      "sha256": "af518a319a9fd60454094a38fa14a484807ff2549c3ca7a0cc20c7e5cad3a608",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "com.qihakeji.videoparsemusic",
@@ -3522,17 +2969,14 @@
       "version": "3.0.6",
       "icon": "assets/icons/com.qihakeji.videoparsemusic.png",
       "iconKind": "declared-bitmap",
-      "outcomes": {
-        "phone": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "3.0.6"
-        },
-        "tablet": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "3.0.6"
-        }
-      },
-      "alias": ""
+      "alias": "",
+      "versionCode": "36",
+      "sha256": "1d7a6422af523e569e06e79f9f3589e14799964dd2eaaf35410330940af134ea",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "com.iflytek.inputmethod",
@@ -3542,17 +2986,14 @@
       "version": "15.0.26",
       "icon": "assets/icons/com.iflytek.inputmethod.png",
       "iconKind": "declared-bitmap",
-      "outcomes": {
-        "phone": {
-          "status": "INCONCLUSIVE",
-          "version": "15.0.26"
-        },
-        "tablet": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "15.0.26"
-        }
-      },
-      "alias": "iFly Keyboard"
+      "alias": "iFly Keyboard",
+      "versionCode": "15912",
+      "sha256": "3f9083e4cd8fccaf1a86444a422b8fdd73c30324d996925c7347d71aaab290de",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "com.android.peiyin.mfpyzs",
@@ -3562,17 +3003,14 @@
       "version": "2.1.8",
       "icon": "assets/icons/com.android.peiyin.mfpyzs.png",
       "iconKind": "declared-bitmap",
-      "outcomes": {
-        "phone": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "2.1.8"
-        },
-        "tablet": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "2.1.8"
-        }
-      },
-      "alias": ""
+      "alias": "",
+      "versionCode": "218",
+      "sha256": "99251078b8e3b621e3d2e74c6920cdd4a9dcbaf93b5bdcd949549dd26a9ca88f",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     },
     {
       "package": "com.yz.studio.pysq",
@@ -3582,17 +3020,35 @@
       "version": "2.2.41",
       "icon": "assets/icons/com.yz.studio.pysq.png",
       "iconKind": "declared-bitmap",
-      "outcomes": {
-        "phone": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "2.2.41"
-        },
-        "tablet": {
-          "status": "STARTUP_WINDOW_STABLE",
-          "version": "2.2.41"
-        }
-      },
-      "alias": ""
+      "alias": "",
+      "versionCode": "441",
+      "sha256": "ba899525315c36bcad501ecdc4b1cfdc380b21c59a9e4e122ec7f8dedf6f7e55",
+      "results": {
+        "mi17": "PENDING",
+        "pad": "PENDING",
+        "mi12": "PENDING"
+      }
     }
-  ]
+  ],
+  "date": "2026-12-05",
+  "corpusCount": 178,
+  "hostVersion": "4.0.0",
+  "hostVersionCode": 400,
+  "devices": {
+    "mi17": {
+      "model": "Xiaomi 17 Pro Max",
+      "api": 37,
+      "hostSha256": "b1db5e27d2e3c732877d3a68b8000ada45376687e55954865a26473f3cc3d477"
+    },
+    "pad": {
+      "model": "Xiaomi Pad 6S Pro 12.4",
+      "api": 36,
+      "hostSha256": "b1db5e27d2e3c732877d3a68b8000ada45376687e55954865a26473f3cc3d477"
+    },
+    "mi12": {
+      "model": "Xiaomi 12 Pro",
+      "api": 35,
+      "hostSha256": "b1db5e27d2e3c732877d3a68b8000ada45376687e55954865a26473f3cc3d477"
+    }
+  }
 }
