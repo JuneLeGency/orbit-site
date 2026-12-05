@@ -21,6 +21,25 @@
       "mainScreenEn": "Chapter 1 learning map, Group 1"
     },
     {
+      "package": "android.zhibo8",
+      "name": "直播吧",
+      "category": "体育运动",
+      "categoryEn": "Sports & fitness",
+      "version": "7.2.8",
+      "icon": "assets/icons/android.zhibo8.png",
+      "iconKind": "declared-bitmap",
+      "alias": "",
+      "versionCode": "353",
+      "sha256": "dfbe4669189dea048a44a1f120958fd07173c91586442b0023cbe4e1e91449ad",
+      "results": {
+        "mi17": "RELAUNCH_REQUIRED",
+        "pad": "PASS",
+        "mi12": "PASS"
+      },
+      "mainScreen": "主页 · 推荐资讯和赛事赛程。小米 17 同意后返回宿主，再次打开进入首页。",
+      "mainScreenEn": "Home feed and match schedule. On Xiaomi 17 the app returned to Orbit after consent and reached Home on relaunch."
+    },
+    {
       "package": "com.tencent.mm",
       "name": "微信",
       "category": "聊天社交",
@@ -2428,23 +2447,6 @@
       "alias": "",
       "versionCode": "591",
       "sha256": "79152f9bb6f23f598439e39cf9e0b9aafabc062dae791a3a71630efa9b778f39",
-      "results": {
-        "mi17": "PENDING",
-        "pad": "PENDING",
-        "mi12": "PENDING"
-      }
-    },
-    {
-      "package": "android.zhibo8",
-      "name": "直播吧",
-      "category": "体育运动",
-      "categoryEn": "Sports & fitness",
-      "version": "7.2.8",
-      "icon": "assets/icons/android.zhibo8.png",
-      "iconKind": "declared-bitmap",
-      "alias": "",
-      "versionCode": "353",
-      "sha256": "dfbe4669189dea048a44a1f120958fd07173c91586442b0023cbe4e1e91449ad",
       "results": {
         "mi17": "PENDING",
         "pad": "PENDING",
