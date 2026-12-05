@@ -1769,6 +1769,25 @@
       "mainScreenEn": "All three reached Ride Home with destination and navigation after consent. Both phones displayed map tiles; the tablet did not load tiles."
     },
     {
+      "package": "com.mxzfly.haluo",
+      "name": "顺风车主",
+      "category": "旅行交通",
+      "categoryEn": "Travel",
+      "version": "5.37.1",
+      "icon": "assets/icons/com.mxzfly.haluo.png",
+      "iconKind": "declared-bitmap",
+      "alias": "",
+      "versionCode": "199",
+      "sha256": "b36636752d8882e3d0752fa57091dddffae1af82d052f42dd40fe9fc2c6708a7",
+      "results": {
+        "mi17": "PASS",
+        "pad": "PASS",
+        "mi12": "PASS"
+      },
+      "mainScreen": "三机同意协议后进入顺风车主首页，可见注册和模拟接单入口。平板协议右侧裁切，点击同意控件可见部分后生效",
+      "mainScreenEn": "All three reached the driver home after consent. The tablet's clipped consent control responded in its visible area."
+    },
+    {
       "package": "com.tencent.mm",
       "name": "微信",
       "category": "聊天社交",
@@ -3054,23 +3073,6 @@
       "alias": "",
       "versionCode": "432",
       "sha256": "2ff1b997f13becadd5249043f0f91bed8b6015545401ca4a6285ef716224fa26",
-      "results": {
-        "mi17": "PENDING",
-        "pad": "PENDING",
-        "mi12": "PENDING"
-      }
-    },
-    {
-      "package": "com.mxzfly.haluo",
-      "name": "顺风车主",
-      "category": "旅行交通",
-      "categoryEn": "Travel",
-      "version": "5.37.1",
-      "icon": "assets/icons/com.mxzfly.haluo.png",
-      "iconKind": "declared-bitmap",
-      "alias": "",
-      "versionCode": "199",
-      "sha256": "b36636752d8882e3d0752fa57091dddffae1af82d052f42dd40fe9fc2c6708a7",
       "results": {
         "mi17": "PENDING",
         "pad": "PENDING",
