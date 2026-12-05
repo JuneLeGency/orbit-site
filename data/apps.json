@@ -1142,6 +1142,25 @@
       "mainScreenEn": "All three accepted the notice and reached Home with search, categories and the community feed."
     },
     {
+      "package": "com.funshion.video.mobile",
+      "name": "风行视频",
+      "category": "影音视听",
+      "categoryEn": "Audio & video",
+      "version": "4.7.3.12",
+      "icon": "assets/icons/com.funshion.video.mobile.png",
+      "iconKind": "declared-bitmap",
+      "alias": "",
+      "versionCode": "47312",
+      "sha256": "1a67c904f239cfe064563e2cf8dae2d5bdebc0d1e9471b181b605886a4dc3d33",
+      "results": {
+        "mi17": "PASS",
+        "pad": "PASS",
+        "mi12": "PASS"
+      },
+      "mainScreen": "三机点击同意后跳过登录，进入显示搜索栏、精选分类和热播内容的首页",
+      "mainScreenEn": "All three accepted consent, skipped sign-in and reached Home with search and featured content."
+    },
+    {
       "package": "com.tencent.mm",
       "name": "微信",
       "category": "聊天社交",
@@ -1526,23 +1545,6 @@
       "alias": "Hongguo",
       "versionCode": "72932",
       "sha256": "6957c303f25f6f49fb5d25a27e30edc6ebf3a24cefb03fe63a4e7b3cd4073192",
-      "results": {
-        "mi17": "PENDING",
-        "pad": "PENDING",
-        "mi12": "PENDING"
-      }
-    },
-    {
-      "package": "com.funshion.video.mobile",
-      "name": "风行视频",
-      "category": "影音视听",
-      "categoryEn": "Audio & video",
-      "version": "4.7.3.12",
-      "icon": "assets/icons/com.funshion.video.mobile.png",
-      "iconKind": "declared-bitmap",
-      "alias": "",
-      "versionCode": "47312",
-      "sha256": "1a67c904f239cfe064563e2cf8dae2d5bdebc0d1e9471b181b605886a4dc3d33",
       "results": {
         "mi17": "PENDING",
         "pad": "PENDING",
