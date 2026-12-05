@@ -781,6 +781,25 @@
       "mainScreenEn": "All three reached the sports dashboard after consent, onboarding and closing sign-in."
     },
     {
+      "package": "com.cyclotron.in",
+      "name": "点点穿书",
+      "category": "图书阅读",
+      "categoryEn": "Reading",
+      "version": "3.9.9.3",
+      "icon": "assets/icons/com.cyclotron.in.png",
+      "iconKind": "declared-bitmap",
+      "alias": "",
+      "versionCode": "20260916",
+      "sha256": "5bbcff89dc174ded62a445f24a6dc0c08c1e9e5a4d8af55dc90a4eb8bfe3e82e",
+      "results": {
+        "mi17": "PASS",
+        "pad": "LAUNCH_FAILED",
+        "mi12": "LAUNCH_FAILED"
+      },
+      "mainScreen": "小米 17 点击同意并继续，选暂不登录并关闭引导后进入书城，显示推荐榜。平板和小米 12 启动观察结束时无就绪主进程，未能点击协议。保留 APK",
+      "mainScreenEn": "Xiaomi 17 accepted consent and reached the bookstore as a guest. Pad and Xiaomi 12 had no ready primary process at the end of launch and could not reach consent."
+    },
+    {
       "package": "com.tencent.mm",
       "name": "微信",
       "category": "聊天社交",
@@ -2355,23 +2374,6 @@
       "alias": "",
       "versionCode": "279",
       "sha256": "48e86d91a5d77397bae084e80429bde1a77c1c7e7193541374d2ae665c038155",
-      "results": {
-        "mi17": "PENDING",
-        "pad": "PENDING",
-        "mi12": "PENDING"
-      }
-    },
-    {
-      "package": "com.cyclotron.in",
-      "name": "点点穿书",
-      "category": "图书阅读",
-      "categoryEn": "Reading",
-      "version": "3.9.9.3",
-      "icon": "assets/icons/com.cyclotron.in.png",
-      "iconKind": "declared-bitmap",
-      "alias": "",
-      "versionCode": "20260916",
-      "sha256": "5bbcff89dc174ded62a445f24a6dc0c08c1e9e5a4d8af55dc90a4eb8bfe3e82e",
       "results": {
         "mi17": "PENDING",
         "pad": "PENDING",
