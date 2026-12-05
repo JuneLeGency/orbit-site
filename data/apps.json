@@ -971,6 +971,25 @@
       "mainScreenEn": "All three accepted the privacy notice and reached the bookstore with rankings and listings."
     },
     {
+      "package": "com.eastmoney.app.qhsjkh",
+      "name": "东方财富期货",
+      "category": "金融理财",
+      "categoryEn": "Finance",
+      "version": "7.0.1",
+      "icon": "assets/icons/com.eastmoney.app.qhsjkh.png",
+      "iconKind": "declared-bitmap",
+      "alias": "",
+      "versionCode": "7070010",
+      "sha256": "4f345863139b0b2b9179a5b9d33f46acc2a1f93682750955075cb3fe3047a0fb",
+      "results": {
+        "mi17": "PASS",
+        "pad": "PASS",
+        "mi12": "PASS"
+      },
+      "mainScreen": "三机点击同意并继续后进入期货首页，显示期货头条及行情导航。平板拒绝电话权限后仍能显示首页",
+      "mainScreenEn": "All three reached Home after consent, with news and market navigation. The tablet displayed Home after phone permission was declined."
+    },
+    {
       "package": "com.tencent.mm",
       "name": "微信",
       "category": "聊天社交",
@@ -1746,23 +1765,6 @@
       "alias": "",
       "versionCode": "133",
       "sha256": "458a4fb34fa4c6659bf1b965e24c5918855eb7a2411745a3e04e3ce2462e0fde",
-      "results": {
-        "mi17": "PENDING",
-        "pad": "PENDING",
-        "mi12": "PENDING"
-      }
-    },
-    {
-      "package": "com.eastmoney.app.qhsjkh",
-      "name": "东方财富期货",
-      "category": "金融理财",
-      "categoryEn": "Finance",
-      "version": "7.0.1",
-      "icon": "assets/icons/com.eastmoney.app.qhsjkh.png",
-      "iconKind": "declared-bitmap",
-      "alias": "",
-      "versionCode": "7070010",
-      "sha256": "4f345863139b0b2b9179a5b9d33f46acc2a1f93682750955075cb3fe3047a0fb",
       "results": {
         "mi17": "PENDING",
         "pad": "PENDING",
