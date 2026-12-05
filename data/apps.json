@@ -78,6 +78,25 @@
       "mainScreenEn": "All three devices reached the age declaration after consent. No test age was supplied. Main screen unverified."
     },
     {
+      "package": "cn.dxy.android.aspirin",
+      "name": "丁香医生",
+      "category": "医疗健康",
+      "categoryEn": "Health",
+      "version": "11.66.0",
+      "icon": "assets/icons/cn.dxy.android.aspirin.svg",
+      "iconKind": "adaptive-vector-derived",
+      "alias": "",
+      "versionCode": "20260910",
+      "sha256": "bf4d40c2f0107743118814c68e4af6fc0bcdfac5976698203c2b3331ed607d99",
+      "results": {
+        "mi17": "PASS",
+        "pad": "PASS",
+        "mi12": "PASS"
+      },
+      "mainScreen": "同意协议、跳过更新及推广并拒绝读取剪贴板后，三机首页均显示“问医生”“查病查药”“处方解读”",
+      "mainScreenEn": "All three devices displayed the doctor, drug lookup and prescription sections on Home after consent. The update and promotion were dismissed and clipboard access was declined."
+    },
+    {
       "package": "com.tencent.mm",
       "name": "微信",
       "category": "聊天社交",
@@ -1193,23 +1212,6 @@
       "alias": "",
       "versionCode": "2026091301",
       "sha256": "4950039429d12de8d5913b011f2316f77e09d6c66739d96b12f2d87158a373af",
-      "results": {
-        "mi17": "PENDING",
-        "pad": "PENDING",
-        "mi12": "PENDING"
-      }
-    },
-    {
-      "package": "cn.dxy.android.aspirin",
-      "name": "丁香医生",
-      "category": "医疗健康",
-      "categoryEn": "Health",
-      "version": "11.66.0",
-      "icon": "assets/icons/cn.dxy.android.aspirin.svg",
-      "iconKind": "adaptive-vector-derived",
-      "alias": "",
-      "versionCode": "20260910",
-      "sha256": "bf4d40c2f0107743118814c68e4af6fc0bcdfac5976698203c2b3331ed607d99",
       "results": {
         "mi17": "PENDING",
         "pad": "PENDING",
