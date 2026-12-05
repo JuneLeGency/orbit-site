@@ -1788,6 +1788,25 @@
       "mainScreenEn": "All three reached the driver home after consent. The tablet's clipped consent control responded in its visible area."
     },
     {
+      "package": "com.mytian.appstore.rz",
+      "name": "麦田认字",
+      "category": "学习教育",
+      "categoryEn": "Education",
+      "version": "3.7.1.250822",
+      "icon": "assets/icons/com.mytian.appstore.rz.png",
+      "iconKind": "declared-bitmap",
+      "alias": "",
+      "versionCode": "133",
+      "sha256": "63862cb799af63c09506068d4ed8301ac2620005777453360f7d6f55ca67ea57",
+      "results": {
+        "mi17": "LOGIN_REQUIRED",
+        "pad": "LOGIN_REQUIRED",
+        "mi12": "LOGIN_REQUIRED"
+      },
+      "mainScreen": "三台均手动点击同意，再点击开始按钮，应用要求登录才能建立学习档案，未见游客入口。保留 APK",
+      "mainScreenEn": "All three accepted consent and tapped Start. The app required sign-in to create a learning profile, with no visible guest entry."
+    },
+    {
       "package": "com.tencent.mm",
       "name": "微信",
       "category": "聊天社交",
@@ -2223,23 +2242,6 @@
       "alias": "",
       "versionCode": "330",
       "sha256": "6355d84f42629545e4fd05451f85c3c332d512cd393595fdfab3312b40c42182",
-      "results": {
-        "mi17": "PENDING",
-        "pad": "PENDING",
-        "mi12": "PENDING"
-      }
-    },
-    {
-      "package": "com.mytian.appstore.rz",
-      "name": "麦田认字",
-      "category": "学习教育",
-      "categoryEn": "Education",
-      "version": "3.7.1.250822",
-      "icon": "assets/icons/com.mytian.appstore.rz.png",
-      "iconKind": "declared-bitmap",
-      "alias": "",
-      "versionCode": "133",
-      "sha256": "63862cb799af63c09506068d4ed8301ac2620005777453360f7d6f55ca67ea57",
       "results": {
         "mi17": "PENDING",
         "pad": "PENDING",
