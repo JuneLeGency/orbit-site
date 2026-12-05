@@ -40,6 +40,25 @@
       "mainScreenEn": "Home feed and match schedule. On Xiaomi 17 the app returned to Orbit after consent and reached Home on relaunch."
     },
     {
+      "package": "bubei.tingshu.pro",
+      "name": "懒人听书高级版",
+      "category": "图书阅读",
+      "categoryEn": "Reading",
+      "version": "8.8.03",
+      "icon": "assets/icons/bubei.tingshu.pro.png",
+      "iconKind": "declared-bitmap",
+      "alias": "",
+      "versionCode": "248803",
+      "sha256": "5fb1ae5c3f0992e917955c2bc0a8c85fd00f959eaa6b8b31648d575fd14cd220",
+      "results": {
+        "mi17": "PASS",
+        "pad": "PASS",
+        "mi12": "PASS"
+      },
+      "mainScreen": "三机同意协议后进入听书推荐首页，可见书目卡片、分类及底部播放器",
+      "mainScreenEn": "All three devices reached the audiobook recommendation feed with book cards, categories and the player."
+    },
+    {
       "package": "com.tencent.mm",
       "name": "微信",
       "category": "聊天社交",
@@ -2005,23 +2024,6 @@
       "alias": "",
       "versionCode": "161",
       "sha256": "a461b2ec2ddfb536478265213689ce71f0c63ec12620df57f5aedb559ea55c39",
-      "results": {
-        "mi17": "PENDING",
-        "pad": "PENDING",
-        "mi12": "PENDING"
-      }
-    },
-    {
-      "package": "bubei.tingshu.pro",
-      "name": "懒人听书高级版",
-      "category": "图书阅读",
-      "categoryEn": "Reading",
-      "version": "8.8.03",
-      "icon": "assets/icons/bubei.tingshu.pro.png",
-      "iconKind": "declared-bitmap",
-      "alias": "",
-      "versionCode": "248803",
-      "sha256": "5fb1ae5c3f0992e917955c2bc0a8c85fd00f959eaa6b8b31648d575fd14cd220",
       "results": {
         "mi17": "PENDING",
         "pad": "PENDING",
