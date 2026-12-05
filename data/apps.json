@@ -477,6 +477,25 @@
       "mainScreenEn": "All three accepted the initial privacy notice and reached the New Task workspace with a task description field. No task was submitted."
     },
     {
+      "package": "com.baidu.searchbox",
+      "name": "百度",
+      "category": "新闻资讯",
+      "categoryEn": "News",
+      "version": "15.76.0.10",
+      "icon": "assets/icons/com.baidu.searchbox.png",
+      "iconKind": "declared-bitmap",
+      "alias": "Baidu",
+      "versionCode": "513279232",
+      "sha256": "6df05f6c67298f01bbbccefa6c01e00bf5701bd19f2ee49a9f207532332bda83",
+      "results": {
+        "mi17": "PASS",
+        "pad": "PASS",
+        "mi12": "LAUNCH_FAILED"
+      },
+      "mainScreen": "平板同意后进入带搜索栏和“推荐”信息流的首页。小米 17 同意后显示空内容页，刷新仍为空，返回后进入搜索首页。小米 12 导入成功但启动未就绪，主进程已停止，未完成协议点击。保留 APK",
+      "mainScreenEn": "After consent the Pad reached Search and Recommendations directly. Xiaomi 17 showed an empty page; Back opened the search home feed. Xiaomi 12 installed successfully but no primary process remained ready for consent."
+    },
+    {
       "package": "com.tencent.mm",
       "name": "微信",
       "category": "聊天社交",
@@ -555,23 +574,6 @@
       "alias": "Xiaohongshu",
       "versionCode": "9401803",
       "sha256": "00dc9120c7a8792c23140a34b14f1bcfdf894e1d92dbea85df05b68b2f57b5a0",
-      "results": {
-        "mi17": "PENDING",
-        "pad": "PENDING",
-        "mi12": "PENDING"
-      }
-    },
-    {
-      "package": "com.baidu.searchbox",
-      "name": "百度",
-      "category": "新闻资讯",
-      "categoryEn": "News",
-      "version": "15.76.0.10",
-      "icon": "assets/icons/com.baidu.searchbox.png",
-      "iconKind": "declared-bitmap",
-      "alias": "Baidu",
-      "versionCode": "513279232",
-      "sha256": "6df05f6c67298f01bbbccefa6c01e00bf5701bd19f2ee49a9f207532332bda83",
       "results": {
         "mi17": "PENDING",
         "pad": "PENDING",
