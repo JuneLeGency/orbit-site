@@ -2453,6 +2453,25 @@
       "mainScreenEn": "All three displayed the V7.0.0 update prompt after checking and accepting the privacy agreement. Closing the prompt returned all three to the host, and an interactive home was not verified"
     },
     {
+      "package": "com.towords",
+      "name": "拓词",
+      "category": "学习教育",
+      "categoryEn": "Education",
+      "version": "15.80",
+      "icon": "assets/icons/com.towords.png",
+      "iconKind": "declared-bitmap",
+      "alias": "",
+      "versionCode": "158000",
+      "sha256": "85f0d6e08fafe663860745beee3366015f7eea620ba37431f26f252937c17f02",
+      "results": {
+        "mi17": "LOGIN_REQUIRED",
+        "pad": "LOGIN_REQUIRED",
+        "mi12": "LOGIN_REQUIRED"
+      },
+      "mainScreen": "三台完成引导并点击同意并使用后，均停在手机号登录或注册页，可切换密码登录，未见游客入口",
+      "mainScreenEn": "All three completed onboarding and accepted the privacy policy. They remained on phone login or registration, with a password login option and no visible guest entry"
+    },
+    {
       "package": "com.tencent.mm",
       "name": "微信",
       "category": "聊天社交",
@@ -2701,23 +2720,6 @@
       "alias": "",
       "versionCode": "484",
       "sha256": "cee108601d973340baf605147762465231049236d82d89840b0658752d80f9f5",
-      "results": {
-        "mi17": "PENDING",
-        "pad": "PENDING",
-        "mi12": "PENDING"
-      }
-    },
-    {
-      "package": "com.towords",
-      "name": "拓词",
-      "category": "学习教育",
-      "categoryEn": "Education",
-      "version": "15.80",
-      "icon": "assets/icons/com.towords.png",
-      "iconKind": "declared-bitmap",
-      "alias": "",
-      "versionCode": "158000",
-      "sha256": "85f0d6e08fafe663860745beee3366015f7eea620ba37431f26f252937c17f02",
       "results": {
         "mi17": "PENDING",
         "pad": "PENDING",
