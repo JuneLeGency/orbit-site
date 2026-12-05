@@ -2472,6 +2472,25 @@
       "mainScreenEn": "All three completed onboarding and accepted the privacy policy. They remained on phone login or registration, with a password login option and no visible guest entry"
     },
     {
+      "package": "com.vistastory.news",
+      "name": "看天下",
+      "category": "新闻资讯",
+      "categoryEn": "News",
+      "version": "3.7.4",
+      "icon": "assets/icons/com.vistastory.news.png",
+      "iconKind": "declared-bitmap",
+      "alias": "",
+      "versionCode": "122",
+      "sha256": "8e0964c5ff999659194b315db3ab1c1d0ba701d2182080db1652ed4f1e212ffc",
+      "results": {
+        "mi17": "PASS",
+        "pad": "PASS",
+        "mi12": "PASS"
+      },
+      "mainScreen": "Vista 看天下推荐首页，显示资讯列表、频道和底部导航",
+      "mainScreenEn": "Vista home with recommended articles, channels, and bottom navigation"
+    },
+    {
       "package": "com.tencent.mm",
       "name": "微信",
       "category": "聊天社交",
@@ -2924,23 +2943,6 @@
       "alias": "",
       "versionCode": "673",
       "sha256": "24d586b1b245071ea625d94e6e3180c797283089c199c57dafe955c3dc0c5f1b",
-      "results": {
-        "mi17": "PENDING",
-        "pad": "PENDING",
-        "mi12": "PENDING"
-      }
-    },
-    {
-      "package": "com.vistastory.news",
-      "name": "看天下",
-      "category": "新闻资讯",
-      "categoryEn": "News",
-      "version": "3.7.4",
-      "icon": "assets/icons/com.vistastory.news.png",
-      "iconKind": "declared-bitmap",
-      "alias": "",
-      "versionCode": "122",
-      "sha256": "8e0964c5ff999659194b315db3ab1c1d0ba701d2182080db1652ed4f1e212ffc",
       "results": {
         "mi17": "PENDING",
         "pad": "PENDING",
