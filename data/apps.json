@@ -268,6 +268,25 @@
       "mainScreenEn": "All three devices accepted the terms and displayed a blank page. A second capture and the guest UI tree showed no identifiable home controls."
     },
     {
+      "package": "com.airbnb.android",
+      "name": "爱彼迎",
+      "category": "旅行交通",
+      "categoryEn": "Travel",
+      "version": "26.36.china",
+      "icon": "assets/icons/com.airbnb.android.png",
+      "iconKind": "adaptive-bitmap-fallback",
+      "alias": "",
+      "versionCode": "28025573",
+      "sha256": "9c54e7878659f4eab3b93bda531d743bfb065d591ffe9ff7af0fbd24bea060cc",
+      "results": {
+        "mi17": "RELAUNCH_REQUIRED",
+        "pad": "RELAUNCH_REQUIRED",
+        "mi12": "RELAUNCH_REQUIRED"
+      },
+      "mainScreen": "三机同意隐私政策后首次只观察到空白画面。再次打开、关闭登录与首次提示后，三机均进入“探索”房源首页，显示搜索框及房源卡片。保留 APK",
+      "mainScreenEn": "Only a blank screen was observed on the first post-consent visit. After reopening and closing sign-in and introductory prompts, all three devices reached Explore with search and property listings."
+    },
+    {
       "package": "com.tencent.mm",
       "name": "微信",
       "category": "聊天社交",
@@ -2624,23 +2643,6 @@
       "alias": "",
       "versionCode": "912",
       "sha256": "682cac3d2c30543eca0a3ea5c84133c81d66f4665909325ba70a3baffc746282",
-      "results": {
-        "mi17": "PENDING",
-        "pad": "PENDING",
-        "mi12": "PENDING"
-      }
-    },
-    {
-      "package": "com.airbnb.android",
-      "name": "爱彼迎",
-      "category": "旅行交通",
-      "categoryEn": "Travel",
-      "version": "26.36.china",
-      "icon": "assets/icons/com.airbnb.android.png",
-      "iconKind": "adaptive-bitmap-fallback",
-      "alias": "",
-      "versionCode": "28025573",
-      "sha256": "9c54e7878659f4eab3b93bda531d743bfb065d591ffe9ff7af0fbd24bea060cc",
       "results": {
         "mi17": "PENDING",
         "pad": "PENDING",
