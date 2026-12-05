@@ -2225,6 +2225,25 @@
       "mainScreenEn": "All three accepted the privacy agreement and then showed a blank screen. Home was not verified and no matching system ANR was found"
     },
     {
+      "package": "com.ss.android.article.news",
+      "name": "今日头条",
+      "category": "新闻资讯",
+      "categoryEn": "News",
+      "version": "18.5.0",
+      "icon": "assets/icons/com.ss.android.article.news.png",
+      "iconKind": "declared-bitmap",
+      "alias": "Toutiao",
+      "versionCode": "18500",
+      "sha256": "be1580a618163ec4b7e205fd0a796b729feaa539537ea4b76dfb9bc3c4b24394",
+      "results": {
+        "mi17": "PASS",
+        "pad": "PASS",
+        "mi12": "PASS"
+      },
+      "mainScreen": "今日头条推荐首页，显示新闻流、频道和底部导航",
+      "mainScreenEn": "Toutiao home with the recommended news feed, channel navigation, and bottom tabs"
+    },
+    {
       "package": "com.tencent.mm",
       "name": "微信",
       "category": "聊天社交",
@@ -2762,23 +2781,6 @@
       "alias": "",
       "versionCode": "673",
       "sha256": "24d586b1b245071ea625d94e6e3180c797283089c199c57dafe955c3dc0c5f1b",
-      "results": {
-        "mi17": "PENDING",
-        "pad": "PENDING",
-        "mi12": "PENDING"
-      }
-    },
-    {
-      "package": "com.ss.android.article.news",
-      "name": "今日头条",
-      "category": "新闻资讯",
-      "categoryEn": "News",
-      "version": "18.5.0",
-      "icon": "assets/icons/com.ss.android.article.news.png",
-      "iconKind": "declared-bitmap",
-      "alias": "Toutiao",
-      "versionCode": "18500",
-      "sha256": "be1580a618163ec4b7e205fd0a796b729feaa539537ea4b76dfb9bc3c4b24394",
       "results": {
         "mi17": "PENDING",
         "pad": "PENDING",
