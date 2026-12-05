@@ -2301,6 +2301,25 @@
       "mainScreenEn": "After accepting the privacy agreement, all three reached a login screen offering WeChat and phone login, with no visible guest entry. The Pad login layout was partially cropped in landscape"
     },
     {
+      "package": "com.sutitong.jingtu",
+      "name": "竞途体育",
+      "category": "体育运动",
+      "categoryEn": "Sports & fitness",
+      "version": "2.1.0",
+      "icon": "assets/icons/com.sutitong.jingtu.png",
+      "iconKind": "declared-bitmap",
+      "alias": "",
+      "versionCode": "20",
+      "sha256": "1271f2b08488ce9e82a21a074b10dc1477b1ef21975b34a0b1fc5e3a04ecc17e",
+      "results": {
+        "mi17": "HOME_UNVERIFIED",
+        "pad": "HOME_UNVERIFIED",
+        "mi12": "HOME_UNVERIFIED"
+      },
+      "mainScreen": "三台同意后均渲染首页内容，但被 V2.4.0 更新弹窗遮挡。弹窗只显示立即更新，本次样本的可操作首页未核实",
+      "mainScreenEn": "All three rendered home content after consent, but a V2.4.0 update dialog covered it and offered only Update Now. An interactive home screen was not verified for this sample"
+    },
+    {
       "package": "com.tencent.mm",
       "name": "微信",
       "category": "聊天社交",
@@ -3042,23 +3061,6 @@
       "alias": "",
       "versionCode": "30",
       "sha256": "86a3c0e906b64f87bf66ad1865f805a11100efe77c4806e46d73aed795985471",
-      "results": {
-        "mi17": "PENDING",
-        "pad": "PENDING",
-        "mi12": "PENDING"
-      }
-    },
-    {
-      "package": "com.sutitong.jingtu",
-      "name": "竞途体育",
-      "category": "体育运动",
-      "categoryEn": "Sports & fitness",
-      "version": "2.1.0",
-      "icon": "assets/icons/com.sutitong.jingtu.png",
-      "iconKind": "declared-bitmap",
-      "alias": "",
-      "versionCode": "20",
-      "sha256": "1271f2b08488ce9e82a21a074b10dc1477b1ef21975b34a0b1fc5e3a04ecc17e",
       "results": {
         "mi17": "PENDING",
         "pad": "PENDING",
