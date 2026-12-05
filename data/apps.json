@@ -2282,6 +2282,25 @@
       "mainScreenEn": "All three reached the login and registration welcome page after accepting the privacy agreement. No guest entry was visible and home was not verified"
     },
     {
+      "package": "com.suanaiyanxishe.loveandroid",
+      "name": "算爱社",
+      "category": "聊天社交",
+      "categoryEn": "Social",
+      "version": "3.2.2",
+      "icon": "assets/icons/com.suanaiyanxishe.loveandroid.png",
+      "iconKind": "declared-bitmap",
+      "alias": "",
+      "versionCode": "20260417",
+      "sha256": "ecc356fe5ac00e3b7739324b24c956154437a6469170d607ede6bcdcceaa3141",
+      "results": {
+        "mi17": "LOGIN_REQUIRED",
+        "pad": "LOGIN_REQUIRED",
+        "mi12": "LOGIN_REQUIRED"
+      },
+      "mainScreen": "三台同意隐私协议后停在微信或手机登录页，未见游客入口。小米平板横屏下登录页面局部裁切",
+      "mainScreenEn": "After accepting the privacy agreement, all three reached a login screen offering WeChat and phone login, with no visible guest entry. The Pad login layout was partially cropped in landscape"
+    },
+    {
       "package": "com.tencent.mm",
       "name": "微信",
       "category": "聊天社交",
@@ -2955,23 +2974,6 @@
       "alias": "",
       "versionCode": "6159",
       "sha256": "1ce5b3c0d77a57678527ac248bcc5c4d90b2b57067a7c8532ff6678ceafcc799",
-      "results": {
-        "mi17": "PENDING",
-        "pad": "PENDING",
-        "mi12": "PENDING"
-      }
-    },
-    {
-      "package": "com.suanaiyanxishe.loveandroid",
-      "name": "算爱社",
-      "category": "聊天社交",
-      "categoryEn": "Social",
-      "version": "3.2.2",
-      "icon": "assets/icons/com.suanaiyanxishe.loveandroid.png",
-      "iconKind": "declared-bitmap",
-      "alias": "",
-      "versionCode": "20260417",
-      "sha256": "ecc356fe5ac00e3b7739324b24c956154437a6469170d607ede6bcdcceaa3141",
       "results": {
         "mi17": "PENDING",
         "pad": "PENDING",
