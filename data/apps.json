@@ -1883,6 +1883,25 @@
       "mainScreenEn": "Consent taps were recorded on all three devices, but subsequent captures showed other screens. Home was not observed."
     },
     {
+      "package": "com.putao.KidReading.bookbook",
+      "name": "步步阅读",
+      "category": "学习教育",
+      "categoryEn": "Education",
+      "version": "2.6.3",
+      "icon": "assets/icons/com.putao.KidReading.bookbook.png",
+      "iconKind": "declared-bitmap",
+      "alias": "",
+      "versionCode": "20094",
+      "sha256": "1c23a4b8022c4a7d8a89380c75a7c95c75685467f2b90ad5703ced4a8f9c42d1",
+      "results": {
+        "mi17": "LAUNCH_FAILED",
+        "pad": "LAUNCH_FAILED",
+        "mi12": "LAUNCH_FAILED"
+      },
+      "mainScreen": "三机均已导入，启动观察结束时没有就绪主进程，未完成协议点击和首页验收。小米 17记录为启动未就绪，平板记录为目标进程 Java 异常，小米 12记录为目标进程 Java 异常",
+      "mainScreenEn": "All three installations succeeded, but no primary process remained ready at the end of launch. Consent and Home were unverified."
+    },
+    {
       "package": "com.tencent.mm",
       "name": "微信",
       "category": "聊天社交",
@@ -2284,23 +2303,6 @@
       "alias": "",
       "versionCode": "278",
       "sha256": "d478414fe51c3fb8d2cef9dd077d8d5e053f63ad6f29c02474094befdfd1372c",
-      "results": {
-        "mi17": "PENDING",
-        "pad": "PENDING",
-        "mi12": "PENDING"
-      }
-    },
-    {
-      "package": "com.putao.KidReading.bookbook",
-      "name": "步步阅读",
-      "category": "学习教育",
-      "categoryEn": "Education",
-      "version": "2.6.3",
-      "icon": "assets/icons/com.putao.KidReading.bookbook.png",
-      "iconKind": "declared-bitmap",
-      "alias": "",
-      "versionCode": "20094",
-      "sha256": "1c23a4b8022c4a7d8a89380c75a7c95c75685467f2b90ad5703ced4a8f9c42d1",
       "results": {
         "mi17": "PENDING",
         "pad": "PENDING",
