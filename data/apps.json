@@ -1617,6 +1617,25 @@
       "mainScreenEn": "All three accepted the privacy notice and reached a guardian-consent confirmation. The test stopped at that prompt and Home was unverified."
     },
     {
+      "package": "com.kuaishou.nebula",
+      "name": "快手极速版",
+      "category": "影音视听",
+      "categoryEn": "Audio & video",
+      "version": "14.8.20.11879",
+      "icon": "assets/icons/com.kuaishou.nebula.png",
+      "iconKind": "adaptive-bitmap-fallback",
+      "alias": "Kuaishou Lite",
+      "versionCode": "11879",
+      "sha256": "371971cf732c296649b7e1b3c3bdc8fa248dd696d8979201d858f32889261610",
+      "results": {
+        "mi17": "LAUNCH_FAILED",
+        "pad": "HOME_UNVERIFIED",
+        "mi12": "HOME_UNVERIFIED"
+      },
+      "mainScreen": "小米 17 启动后无运行进程，画面停在 Orbit 设置；平板和小米 12 截图内容区为黑色。三机均未取得协议点击或首页证据，保留 APK",
+      "mainScreenEn": "Xiaomi 17 had no running guest process and showed Orbit settings. Pad and Xiaomi 12 showed black content. Consent and Home were unverified."
+    },
+    {
       "package": "com.tencent.mm",
       "name": "微信",
       "category": "聊天社交",
@@ -1831,23 +1850,6 @@
       "alias": "Kuaishou",
       "versionCode": "50423",
       "sha256": "71f2e2524efaab5605a6411eda165ee69ce18bb154fd1301cec3a5ff17c42236",
-      "results": {
-        "mi17": "PENDING",
-        "pad": "PENDING",
-        "mi12": "PENDING"
-      }
-    },
-    {
-      "package": "com.kuaishou.nebula",
-      "name": "快手极速版",
-      "category": "影音视听",
-      "categoryEn": "Audio & video",
-      "version": "14.8.20.11879",
-      "icon": "assets/icons/com.kuaishou.nebula.png",
-      "iconKind": "adaptive-bitmap-fallback",
-      "alias": "Kuaishou Lite",
-      "versionCode": "11879",
-      "sha256": "371971cf732c296649b7e1b3c3bdc8fa248dd696d8979201d858f32889261610",
       "results": {
         "mi17": "PENDING",
         "pad": "PENDING",
