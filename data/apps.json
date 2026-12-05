@@ -2529,6 +2529,25 @@
       "mainScreenEn": "Xiangha Discover home with recipe cards, search, and categories"
     },
     {
+      "package": "com.xiaobanlong.main",
+      "name": "小伴龙",
+      "category": "学习教育",
+      "categoryEn": "Education",
+      "version": "10.5.3",
+      "icon": "assets/icons/com.xiaobanlong.main.png",
+      "iconKind": "declared-bitmap",
+      "alias": "",
+      "versionCode": "484",
+      "sha256": "cee108601d973340baf605147762465231049236d82d89840b0658752d80f9f5",
+      "results": {
+        "mi17": "PASS",
+        "pad": "PASS",
+        "mi12": "PASS"
+      },
+      "mainScreen": "小伴龙主界面，使用引导跳过按钮后显示精选、去哪、儿歌、学堂和宝箱",
+      "mainScreenEn": "Xiaobanlong home with Featured, Explore, Songs, Learning, and Treasure tabs after using the onboarding skip button"
+    },
+    {
       "package": "com.tencent.mm",
       "name": "微信",
       "category": "聊天社交",
@@ -2760,23 +2779,6 @@
       "alias": "Hongguo",
       "versionCode": "72932",
       "sha256": "6957c303f25f6f49fb5d25a27e30edc6ebf3a24cefb03fe63a4e7b3cd4073192",
-      "results": {
-        "mi17": "PENDING",
-        "pad": "PENDING",
-        "mi12": "PENDING"
-      }
-    },
-    {
-      "package": "com.xiaobanlong.main",
-      "name": "小伴龙",
-      "category": "学习教育",
-      "categoryEn": "Education",
-      "version": "10.5.3",
-      "icon": "assets/icons/com.xiaobanlong.main.png",
-      "iconKind": "declared-bitmap",
-      "alias": "",
-      "versionCode": "484",
-      "sha256": "cee108601d973340baf605147762465231049236d82d89840b0658752d80f9f5",
       "results": {
         "mi17": "PENDING",
         "pad": "PENDING",
