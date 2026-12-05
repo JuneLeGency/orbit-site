@@ -154,6 +154,25 @@
       "mainScreenEn": "After checking the agreement and tapping consent, all three devices reached the recommended guideline list, search field and guideline interpretation entry."
     },
     {
+      "package": "cn.wps.moffice_eng",
+      "name": "WPS Office",
+      "category": "效率办公",
+      "categoryEn": "Productivity",
+      "version": "26.9.0",
+      "icon": "assets/icons/cn.wps.moffice_eng.png",
+      "iconKind": "adaptive-foreground-bitmap",
+      "alias": "WPS Office",
+      "versionCode": "1990",
+      "sha256": "8600af4a7a413912a373f92ba00bb77ec221f62143fa4912e7a2436fae02a235",
+      "results": {
+        "mi17": "PASS",
+        "pad": "PASS",
+        "mi12": "PASS"
+      },
+      "mainScreen": "三机同意首次协议后关闭登录页，进入“本机”文档主界面。手机显示首页标签与新建按钮，平板显示侧栏及本地导入入口",
+      "mainScreenEn": "After consent, closing the sign-in screen opened the local documents view on all three devices, with phone navigation and the tablet sidebar."
+    },
+    {
       "package": "com.tencent.mm",
       "name": "微信",
       "category": "聊天社交",
@@ -232,23 +251,6 @@
       "alias": "Xiaohongshu",
       "versionCode": "9401803",
       "sha256": "00dc9120c7a8792c23140a34b14f1bcfdf894e1d92dbea85df05b68b2f57b5a0",
-      "results": {
-        "mi17": "PENDING",
-        "pad": "PENDING",
-        "mi12": "PENDING"
-      }
-    },
-    {
-      "package": "cn.wps.moffice_eng",
-      "name": "WPS Office",
-      "category": "效率办公",
-      "categoryEn": "Productivity",
-      "version": "26.9.0",
-      "icon": "assets/icons/cn.wps.moffice_eng.png",
-      "iconKind": "adaptive-foreground-bitmap",
-      "alias": "WPS Office",
-      "versionCode": "1990",
-      "sha256": "8600af4a7a413912a373f92ba00bb77ec221f62143fa4912e7a2436fae02a235",
       "results": {
         "mi17": "PENDING",
         "pad": "PENDING",
