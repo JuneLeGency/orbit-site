@@ -2434,6 +2434,25 @@
       "mainScreenEn": "Attraction guide home with popular cities, regional categories, and bottom navigation"
     },
     {
+      "package": "com.touchtv.touchtv",
+      "name": "粤TV",
+      "category": "新闻资讯",
+      "categoryEn": "News",
+      "version": "6.9.2",
+      "icon": "assets/icons/com.touchtv.touchtv.png",
+      "iconKind": "declared-bitmap",
+      "alias": "",
+      "versionCode": "214",
+      "sha256": "d66c3cfba97479194d5b9dca4b6d597123f19d3474d9720cf7e51081bb7d6de2",
+      "results": {
+        "mi17": "HOME_NOT_REACHED",
+        "pad": "HOME_NOT_REACHED",
+        "mi12": "HOME_NOT_REACHED"
+      },
+      "mainScreen": "三台勾选并同意协议后显示 V7.0.0 更新提示，点击关闭后均返回宿主，未确认可操作首页",
+      "mainScreenEn": "All three displayed the V7.0.0 update prompt after checking and accepting the privacy agreement. Closing the prompt returned all three to the host, and an interactive home was not verified"
+    },
+    {
       "package": "com.tencent.mm",
       "name": "微信",
       "category": "聊天社交",
@@ -2920,23 +2939,6 @@
       "alias": "",
       "versionCode": "122",
       "sha256": "8e0964c5ff999659194b315db3ab1c1d0ba701d2182080db1652ed4f1e212ffc",
-      "results": {
-        "mi17": "PENDING",
-        "pad": "PENDING",
-        "mi12": "PENDING"
-      }
-    },
-    {
-      "package": "com.touchtv.touchtv",
-      "name": "粤TV",
-      "category": "新闻资讯",
-      "categoryEn": "News",
-      "version": "6.9.2",
-      "icon": "assets/icons/com.touchtv.touchtv.png",
-      "iconKind": "declared-bitmap",
-      "alias": "",
-      "versionCode": "214",
-      "sha256": "d66c3cfba97479194d5b9dca4b6d597123f19d3474d9720cf7e51081bb7d6de2",
       "results": {
         "mi17": "PENDING",
         "pad": "PENDING",
