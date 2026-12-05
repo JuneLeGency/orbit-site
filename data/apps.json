@@ -496,6 +496,25 @@
       "mainScreenEn": "After consent the Pad reached Search and Recommendations directly. Xiaomi 17 showed an empty page; Back opened the search home feed. Xiaomi 12 installed successfully but no primary process remained ready for consent."
     },
     {
+      "package": "com.baidu.searchbox.lite",
+      "name": "百度极速版",
+      "category": "实用工具",
+      "categoryEn": "Utilities",
+      "version": "7.20.0.10",
+      "icon": "assets/icons/com.baidu.searchbox.lite.png",
+      "iconKind": "declared-bitmap",
+      "alias": "",
+      "versionCode": "127141120",
+      "sha256": "4cb4d5cd36bc48c67604edb93437518a23cc4476976814890ca9f4a1f9d20001",
+      "results": {
+        "mi17": "PASS",
+        "pad": "PASS",
+        "mi12": "PASS"
+      },
+      "mainScreen": "三机均点过协议，关闭两层奖励推广后进入视频推荐，再点击“百度”标签进入有搜索栏和推荐资讯的首页，全程未登录",
+      "mainScreenEn": "All three accepted consent, dismissed the reward overlays and navigated from the video feed to the Baidu tab with search and recommended articles, without signing in."
+    },
+    {
       "package": "com.tencent.mm",
       "name": "微信",
       "category": "聊天社交",
@@ -2954,23 +2973,6 @@
       "alias": "",
       "versionCode": "31034",
       "sha256": "640eb63334f928090b97b5a10ecc5789b5a54c396f68f75be8ac851d347d4f34",
-      "results": {
-        "mi17": "PENDING",
-        "pad": "PENDING",
-        "mi12": "PENDING"
-      }
-    },
-    {
-      "package": "com.baidu.searchbox.lite",
-      "name": "百度极速版",
-      "category": "实用工具",
-      "categoryEn": "Utilities",
-      "version": "7.20.0.10",
-      "icon": "assets/icons/com.baidu.searchbox.lite.png",
-      "iconKind": "declared-bitmap",
-      "alias": "",
-      "versionCode": "127141120",
-      "sha256": "4cb4d5cd36bc48c67604edb93437518a23cc4476976814890ca9f4a1f9d20001",
       "results": {
         "mi17": "PENDING",
         "pad": "PENDING",
