@@ -591,6 +591,25 @@
       "mainScreenEn": "All three reached the bookstore after consent and dismissal of the optional preference prompt."
     },
     {
+      "package": "com.boohee.one",
+      "name": "薄荷健康",
+      "category": "医疗健康",
+      "categoryEn": "Health",
+      "version": "15.8.2",
+      "icon": "assets/icons/com.boohee.one.png",
+      "iconKind": "declared-bitmap",
+      "alias": "",
+      "versionCode": "1383",
+      "sha256": "468a573cd9b884f15bf27d2e80019abf0e64c8cbb20453be33e3bad3818c7585",
+      "results": {
+        "mi17": "PASS",
+        "pad": "PASS",
+        "mi12": "PASS"
+      },
+      "mainScreen": "三机同意协议并关闭短信登录页后进入记录首页，显示饮食计划、体重和运动记录入口",
+      "mainScreenEn": "After consent and closing sign-in all three reached the tracking dashboard."
+    },
+    {
       "package": "com.tencent.mm",
       "name": "微信",
       "category": "聊天社交",
@@ -1706,23 +1725,6 @@
       "alias": "",
       "versionCode": "177",
       "sha256": "f945325c443539ed2e3b4d9cd6cdbc90515052270bc60f02c98001c3eef58a61",
-      "results": {
-        "mi17": "PENDING",
-        "pad": "PENDING",
-        "mi12": "PENDING"
-      }
-    },
-    {
-      "package": "com.boohee.one",
-      "name": "薄荷健康",
-      "category": "医疗健康",
-      "categoryEn": "Health",
-      "version": "15.8.2",
-      "icon": "assets/icons/com.boohee.one.png",
-      "iconKind": "declared-bitmap",
-      "alias": "",
-      "versionCode": "1383",
-      "sha256": "468a573cd9b884f15bf27d2e80019abf0e64c8cbb20453be33e3bad3818c7585",
       "results": {
         "mi17": "PENDING",
         "pad": "PENDING",
