@@ -2263,6 +2263,25 @@
       "mainScreenEn": "The Pad reached the short-video home after consent. Xiaomi 17 hit a SplashActivity focus dispatch ANR at 23:07:47.571 and returned to the host. Xiaomi 12 returned to the host after consent, without a verified home screen"
     },
     {
+      "package": "com.ss.readpoem",
+      "name": "为你诵读",
+      "category": "影音视听",
+      "categoryEn": "Audio & video",
+      "version": "6.1.56",
+      "icon": "assets/icons/com.ss.readpoem.png",
+      "iconKind": "declared-bitmap",
+      "alias": "",
+      "versionCode": "246",
+      "sha256": "80466e6f4be44a1508893a15339b05aa488ff9d78a5184005f69feb9d2950c64",
+      "results": {
+        "mi17": "LOGIN_REQUIRED",
+        "pad": "LOGIN_REQUIRED",
+        "mi12": "LOGIN_REQUIRED"
+      },
+      "mainScreen": "三台同意隐私协议后均停在登录和注册欢迎页，未见游客入口，未确认首页",
+      "mainScreenEn": "All three reached the login and registration welcome page after accepting the privacy agreement. No guest entry was visible and home was not verified"
+    },
+    {
       "package": "com.tencent.mm",
       "name": "微信",
       "category": "聊天社交",
@@ -2409,23 +2428,6 @@
       "alias": "QQ Browser",
       "versionCode": "9615190",
       "sha256": "69e8a5cb32a3085a4d41c3b0173b0c15a35fecdf2f328cc8adedea212d2edf9b",
-      "results": {
-        "mi17": "PENDING",
-        "pad": "PENDING",
-        "mi12": "PENDING"
-      }
-    },
-    {
-      "package": "com.ss.readpoem",
-      "name": "为你诵读",
-      "category": "影音视听",
-      "categoryEn": "Audio & video",
-      "version": "6.1.56",
-      "icon": "assets/icons/com.ss.readpoem.png",
-      "iconKind": "declared-bitmap",
-      "alias": "",
-      "versionCode": "246",
-      "sha256": "80466e6f4be44a1508893a15339b05aa488ff9d78a5184005f69feb9d2950c64",
       "results": {
         "mi17": "PENDING",
         "pad": "PENDING",
