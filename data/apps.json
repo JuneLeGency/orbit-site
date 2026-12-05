@@ -1028,6 +1028,25 @@
       "mainScreenEn": "All three installations succeeded, but no primary process remained ready at the end of launch. Consent and Home were unverified."
     },
     {
+      "package": "com.faloo.BookReader4Android",
+      "name": "飞卢小说",
+      "category": "娱乐消遣",
+      "categoryEn": "Entertainment",
+      "version": "7.4.7",
+      "icon": "assets/icons/com.faloo.BookReader4Android.png",
+      "iconKind": "declared-bitmap",
+      "alias": "",
+      "versionCode": "347",
+      "sha256": "f016c50cae6017fd7ff1ede6c2fca17e8739307f985b83d9a2339a77cc39e637",
+      "results": {
+        "mi17": "LAUNCH_FAILED",
+        "pad": "HOME_NOT_REACHED",
+        "mi12": "HOME_NOT_REACHED"
+      },
+      "mainScreen": "小米 17 启动结束时无就绪主进程。平板和小米 12 曾报告就绪，随后截图均为 Orbit 设置页。三机均未取得协议点击或飞卢首页证据，保留 APK",
+      "mainScreenEn": "Xiaomi 17 had no ready primary process at the end of launch. Pad and Xiaomi 12 initially reported ready, but subsequent captures showed Orbit settings. Consent and Home were unverified."
+    },
+    {
       "package": "com.tencent.mm",
       "name": "微信",
       "category": "聊天社交",
@@ -1752,23 +1771,6 @@
       "alias": "",
       "versionCode": "5284",
       "sha256": "c2f376f6b1eb90e0b1b52a7678d6041c7182607ca94e760b3f003c854a33e4ad",
-      "results": {
-        "mi17": "PENDING",
-        "pad": "PENDING",
-        "mi12": "PENDING"
-      }
-    },
-    {
-      "package": "com.faloo.BookReader4Android",
-      "name": "飞卢小说",
-      "category": "娱乐消遣",
-      "categoryEn": "Entertainment",
-      "version": "7.4.7",
-      "icon": "assets/icons/com.faloo.BookReader4Android.png",
-      "iconKind": "declared-bitmap",
-      "alias": "",
-      "versionCode": "347",
-      "sha256": "f016c50cae6017fd7ff1ede6c2fca17e8739307f985b83d9a2339a77cc39e637",
       "results": {
         "mi17": "PENDING",
         "pad": "PENDING",
