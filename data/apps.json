@@ -1484,6 +1484,25 @@
       "mainScreenEn": "All three accepted consent and reached the sign-in screen without a visible guest entry."
     },
     {
+      "package": "com.imoblife.now",
+      "name": "Now冥想",
+      "category": "医疗健康",
+      "categoryEn": "Health",
+      "version": "5.2.7",
+      "icon": "assets/icons/com.imoblife.now.png",
+      "iconKind": "declared-bitmap",
+      "alias": "",
+      "versionCode": "2026091301",
+      "sha256": "4950039429d12de8d5913b011f2316f77e09d6c66739d96b12f2d87158a373af",
+      "results": {
+        "mi17": "LAUNCH_FAILED",
+        "pad": "LAUNCH_FAILED",
+        "mi12": "LAUNCH_FAILED"
+      },
+      "mainScreen": "三机均已导入，启动观察结束时没有就绪主进程，未完成协议点击和首页验收。小米 17记录为目标进程 Java 异常，平板记录为启动未就绪，小米 12记录为启动未就绪",
+      "mainScreenEn": "All three installations succeeded, but no primary process remained ready at the end of launch. Consent and Home were unverified."
+    },
+    {
       "package": "com.tencent.mm",
       "name": "微信",
       "category": "聊天社交",
@@ -2140,23 +2159,6 @@
       "alias": "",
       "versionCode": "235",
       "sha256": "2a6ce2fa8cf8580a808e9c7fb410c8548a4b6bdaf0ec27124a76d88bd8ebf7d3",
-      "results": {
-        "mi17": "PENDING",
-        "pad": "PENDING",
-        "mi12": "PENDING"
-      }
-    },
-    {
-      "package": "com.imoblife.now",
-      "name": "Now冥想",
-      "category": "医疗健康",
-      "categoryEn": "Health",
-      "version": "5.2.7",
-      "icon": "assets/icons/com.imoblife.now.png",
-      "iconKind": "declared-bitmap",
-      "alias": "",
-      "versionCode": "2026091301",
-      "sha256": "4950039429d12de8d5913b011f2316f77e09d6c66739d96b12f2d87158a373af",
       "results": {
         "mi17": "PENDING",
         "pad": "PENDING",
