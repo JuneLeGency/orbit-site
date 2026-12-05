@@ -1085,6 +1085,25 @@
       "mainScreenEn": "All three accepted the privacy notice and reached the age confirmation screen. No age was selected and Home was unverified."
     },
     {
+      "package": "com.fnzh.fnzhapp",
+      "name": "飞鸟租号",
+      "category": "娱乐消遣",
+      "categoryEn": "Entertainment",
+      "version": "3.7.2",
+      "icon": "assets/icons/com.fnzh.fnzhapp.png",
+      "iconKind": "declared-bitmap",
+      "alias": "",
+      "versionCode": "133",
+      "sha256": "458a4fb34fa4c6659bf1b965e24c5918855eb7a2411745a3e04e3ce2462e0fde",
+      "results": {
+        "mi17": "HOME_UNVERIFIED",
+        "pad": "HOME_UNVERIFIED",
+        "mi12": "HOME_UNVERIFIED"
+      },
+      "mainScreen": "三机均同意协议，显示底部导航且可切换至大厅，首页和大厅的内容区都为空白。保留 APK",
+      "mainScreenEn": "All three accepted consent and could switch to the Hall tab, but both Home and Hall content were blank."
+    },
+    {
       "package": "com.tencent.mm",
       "name": "微信",
       "category": "聊天社交",
@@ -1792,23 +1811,6 @@
       "alias": "",
       "versionCode": "5284",
       "sha256": "c2f376f6b1eb90e0b1b52a7678d6041c7182607ca94e760b3f003c854a33e4ad",
-      "results": {
-        "mi17": "PENDING",
-        "pad": "PENDING",
-        "mi12": "PENDING"
-      }
-    },
-    {
-      "package": "com.fnzh.fnzhapp",
-      "name": "飞鸟租号",
-      "category": "娱乐消遣",
-      "categoryEn": "Entertainment",
-      "version": "3.7.2",
-      "icon": "assets/icons/com.fnzh.fnzhapp.png",
-      "iconKind": "declared-bitmap",
-      "alias": "",
-      "versionCode": "133",
-      "sha256": "458a4fb34fa4c6659bf1b965e24c5918855eb7a2411745a3e04e3ce2462e0fde",
       "results": {
         "mi17": "PENDING",
         "pad": "PENDING",
