@@ -1446,6 +1446,25 @@
       "mainScreenEn": "All three accepted consent and reached Home with appointment and report entries after onboarding."
     },
     {
+      "package": "com.immomo.momo",
+      "name": "MOMO陌陌",
+      "category": "聊天社交",
+      "categoryEn": "Social",
+      "version": "9.22.8",
+      "icon": "assets/icons/com.immomo.momo.png",
+      "iconKind": "adaptive-bitmap-fallback",
+      "alias": "",
+      "versionCode": "15054",
+      "sha256": "ccee97ab1d3ccfc9dfc9d235de9dcb423faeff16361fa87562f475a2176f8b7e",
+      "results": {
+        "mi17": "HOME_NOT_REACHED",
+        "pad": "PASS",
+        "mi12": "PASS"
+      },
+      "mainScreen": "三机均同意隐私协议。平板和小米 12 关闭登录页后进入动态首页；小米 17 关闭登录页后返回 Orbit 设置，未见动态首页。保留 APK",
+      "mainScreenEn": "All three accepted the privacy notice. Closing sign-in led to the feed on Pad and Xiaomi 12, but returned to Orbit settings on Xiaomi 17."
+    },
+    {
       "package": "com.tencent.mm",
       "name": "微信",
       "category": "聊天社交",
@@ -2595,23 +2614,6 @@
       "alias": "",
       "versionCode": "1976",
       "sha256": "514ead5f82d616494088f5c5ca58898f081e9544c8bb7463dc44bf97999179c8",
-      "results": {
-        "mi17": "PENDING",
-        "pad": "PENDING",
-        "mi12": "PENDING"
-      }
-    },
-    {
-      "package": "com.immomo.momo",
-      "name": "MOMO陌陌",
-      "category": "聊天社交",
-      "categoryEn": "Social",
-      "version": "9.22.8",
-      "icon": "assets/icons/com.immomo.momo.png",
-      "iconKind": "adaptive-bitmap-fallback",
-      "alias": "",
-      "versionCode": "15054",
-      "sha256": "ccee97ab1d3ccfc9dfc9d235de9dcb423faeff16361fa87562f475a2176f8b7e",
       "results": {
         "mi17": "PENDING",
         "pad": "PENDING",
