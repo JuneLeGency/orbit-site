@@ -819,6 +819,25 @@
       "mainScreenEn": "All three reached required personalization questions. Both phones advanced from gender to exercise goal. Home was not verified."
     },
     {
+      "package": "com.daowangtech.park",
+      "name": "华丰租",
+      "category": "效率办公",
+      "categoryEn": "Productivity",
+      "version": "4.2.1",
+      "icon": "assets/icons/com.daowangtech.park.png",
+      "iconKind": "declared-bitmap",
+      "alias": "",
+      "versionCode": "70",
+      "sha256": "76c231dfa2eabf49c1cc8a9ceaae793a65db5eb9d975e9dee745edfced00980c",
+      "results": {
+        "mi17": "PASS",
+        "pad": "PASS",
+        "mi12": "PASS"
+      },
+      "mainScreen": "三机点同意、跳过引导并选择宝安光电子器件产业园后进入园区首页，可见服务、资讯和活动",
+      "mainScreenEn": "All three accepted the privacy notice and reached the park home with services, news and events after selecting the same park."
+    },
+    {
       "package": "com.tencent.mm",
       "name": "微信",
       "category": "聊天社交",
@@ -2155,23 +2174,6 @@
       "alias": "",
       "versionCode": "49",
       "sha256": "366b358589064a669d4e6664ce139a625ab9d323a4bf40dd2377718f22cb0713",
-      "results": {
-        "mi17": "PENDING",
-        "pad": "PENDING",
-        "mi12": "PENDING"
-      }
-    },
-    {
-      "package": "com.daowangtech.park",
-      "name": "华丰租",
-      "category": "效率办公",
-      "categoryEn": "Productivity",
-      "version": "4.2.1",
-      "icon": "assets/icons/com.daowangtech.park.png",
-      "iconKind": "declared-bitmap",
-      "alias": "",
-      "versionCode": "70",
-      "sha256": "76c231dfa2eabf49c1cc8a9ceaae793a65db5eb9d975e9dee745edfced00980c",
       "results": {
         "mi17": "PENDING",
         "pad": "PENDING",
