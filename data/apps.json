@@ -363,6 +363,25 @@
       "mainScreenEn": "All three installations succeeded, but no primary process remained ready at the end of launch. Consent and Home were unverified."
     },
     {
+      "package": "com.android36kr.investment",
+      "name": "鲸准",
+      "category": "效率办公",
+      "categoryEn": "Productivity",
+      "version": "7.8.5",
+      "icon": "assets/icons/com.android36kr.investment.png",
+      "iconKind": "declared-bitmap",
+      "alias": "",
+      "versionCode": "25101016",
+      "sha256": "78da5eba0b7a7e2a1ba1a37999e51f0a99899d0b6f1a4c9a5cb73b30dd9ce102",
+      "results": {
+        "mi17": "HOME_NOT_REACHED",
+        "pad": "PASS",
+        "mi12": "RELAUNCH_REQUIRED"
+      },
+      "mainScreen": "三机均已点击协议。平板选择可切换的“创业者”模式后进入投融资首页；小米 12 首次退出，重开后同一模式显示投资人列表；小米 17 再次打开仍停在品牌启动页。保留 APK",
+      "mainScreenEn": "All devices accepted the policy. The Pad reached the investment dashboard in the switchable entrepreneur view. Xiaomi 12 reached the same view after relaunch. Xiaomi 17 remained on the branded splash screen even after reopening."
+    },
+    {
       "package": "com.tencent.mm",
       "name": "微信",
       "category": "聊天社交",
@@ -2090,23 +2109,6 @@
       "alias": "",
       "versionCode": "49",
       "sha256": "07e9569cbfe17c44723badcfa600a83924c62bf7f8c61a7c2a12883484ec5f76",
-      "results": {
-        "mi17": "PENDING",
-        "pad": "PENDING",
-        "mi12": "PENDING"
-      }
-    },
-    {
-      "package": "com.android36kr.investment",
-      "name": "鲸准",
-      "category": "效率办公",
-      "categoryEn": "Productivity",
-      "version": "7.8.5",
-      "icon": "assets/icons/com.android36kr.investment.png",
-      "iconKind": "declared-bitmap",
-      "alias": "",
-      "versionCode": "25101016",
-      "sha256": "78da5eba0b7a7e2a1ba1a37999e51f0a99899d0b6f1a4c9a5cb73b30dd9ce102",
       "results": {
         "mi17": "PENDING",
         "pad": "PENDING",
