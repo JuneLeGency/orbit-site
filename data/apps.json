@@ -705,6 +705,25 @@
       "mainScreenEn": "All three installations succeeded, but no primary process remained ready at the end of launch. Consent and Home were unverified."
     },
     {
+      "package": "com.cib.cibmb",
+      "name": "兴业银行",
+      "category": "金融理财",
+      "categoryEn": "Finance",
+      "version": "8.0.4",
+      "icon": "assets/icons/com.cib.cibmb.png",
+      "iconKind": "declared-bitmap",
+      "alias": "",
+      "versionCode": "202",
+      "sha256": "b4ef1ad088c8b70eb0e7d6bb77b1204afaaa2e083b6c92e666079eb6bb01d270",
+      "results": {
+        "mi17": "PASS",
+        "pad": "PASS",
+        "mi12": "PASS"
+      },
+      "mainScreen": "三机点击同意后进入兴业银行首页，可见账户查询、信用卡和城市服务。平板首页显示于屏幕左半部，右半部为黑色",
+      "mainScreenEn": "All three reached Home after consent, with account, credit card and city service entries. On the tablet, Home occupied the left half of the display."
+    },
+    {
       "package": "com.tencent.mm",
       "name": "微信",
       "category": "聊天社交",
@@ -1531,23 +1550,6 @@
       "alias": "",
       "versionCode": "7070010",
       "sha256": "4f345863139b0b2b9179a5b9d33f46acc2a1f93682750955075cb3fe3047a0fb",
-      "results": {
-        "mi17": "PENDING",
-        "pad": "PENDING",
-        "mi12": "PENDING"
-      }
-    },
-    {
-      "package": "com.cib.cibmb",
-      "name": "兴业银行",
-      "category": "金融理财",
-      "categoryEn": "Finance",
-      "version": "8.0.4",
-      "icon": "assets/icons/com.cib.cibmb.png",
-      "iconKind": "declared-bitmap",
-      "alias": "",
-      "versionCode": "202",
-      "sha256": "b4ef1ad088c8b70eb0e7d6bb77b1204afaaa2e083b6c92e666079eb6bb01d270",
       "results": {
         "mi17": "PENDING",
         "pad": "PENDING",
