@@ -230,6 +230,25 @@
       "mainScreenEn": "All three devices reached the running dashboard through guest sign-in after consent, with cumulative distance, weekly distance and the Run control visible."
     },
     {
+      "package": "com.Qunar",
+      "name": "去哪儿旅行",
+      "category": "旅行交通",
+      "categoryEn": "Travel",
+      "version": "10.4.23",
+      "icon": "assets/icons/com.Qunar.png",
+      "iconKind": "adaptive-foreground-bitmap",
+      "alias": "Qunar",
+      "versionCode": "345",
+      "sha256": "6834433914f2ad469fc63b64b0bbd6ff4bc1f072377b3509be96e2cf046a3c2b",
+      "results": {
+        "mi17": "LOGIN_REQUIRED",
+        "pad": "LOGIN_REQUIRED",
+        "mi12": "LOGIN_REQUIRED"
+      },
+      "mainScreen": "三机同意协议后均出现手机号验证码登录面板。返回键和点击面板外未关闭，未验证可操作的旅行首页；保留 APK",
+      "mainScreenEn": "All three devices displayed a phone verification sign-in sheet after consent. Back and tapping outside did not dismiss it; the travel home screen was not verified."
+    },
+    {
       "package": "com.tencent.mm",
       "name": "微信",
       "category": "聊天社交",
@@ -359,23 +378,6 @@
       "alias": "",
       "versionCode": "73932",
       "sha256": "2329fd4c56bfb340478e6e077d309e870710f24234ec71402b7c76d833c061a9",
-      "results": {
-        "mi17": "PENDING",
-        "pad": "PENDING",
-        "mi12": "PENDING"
-      }
-    },
-    {
-      "package": "com.Qunar",
-      "name": "去哪儿旅行",
-      "category": "旅行交通",
-      "categoryEn": "Travel",
-      "version": "10.4.23",
-      "icon": "assets/icons/com.Qunar.png",
-      "iconKind": "adaptive-foreground-bitmap",
-      "alias": "Qunar",
-      "versionCode": "345",
-      "sha256": "6834433914f2ad469fc63b64b0bbd6ff4bc1f072377b3509be96e2cf046a3c2b",
       "results": {
         "mi17": "PENDING",
         "pad": "PENDING",
