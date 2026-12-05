@@ -1921,6 +1921,25 @@
       "mainScreenEn": "All three accepted consent and reached Home with search and game categories. The tablet consent control worked in its visible area."
     },
     {
+      "package": "com.qidian.QDReader",
+      "name": "起点读书",
+      "category": "图书阅读",
+      "categoryEn": "Reading",
+      "version": "7.9.476",
+      "icon": "assets/icons/com.qidian.QDReader.png",
+      "iconKind": "declared-bitmap",
+      "alias": "",
+      "versionCode": "1976",
+      "sha256": "514ead5f82d616494088f5c5ca58898f081e9544c8bb7463dc44bf97999179c8",
+      "results": {
+        "mi17": "PASS",
+        "pad": "PASS",
+        "mi12": "HOME_NOT_REACHED"
+      },
+      "mainScreen": "三台均点击同意并继续。小米 17 和平板关闭登录及推广后进入书架或精选主界面，小米 12 复查时前台已为其他应用，未核实首页。保留 APK",
+      "mainScreenEn": "All three accepted consent. Xiaomi 17 and Pad reached the bookshelf or featured home. Xiaomi 12 showed another app on recheck and Home was unverified."
+    },
+    {
       "package": "com.tencent.mm",
       "name": "微信",
       "category": "聊天社交",
@@ -2815,23 +2834,6 @@
       "alias": "",
       "versionCode": "247",
       "sha256": "17ff93cf8ce4fbb26a61ea72b9bc1d60052c8e943ad7d064fc3646d1783aea8f",
-      "results": {
-        "mi17": "PENDING",
-        "pad": "PENDING",
-        "mi12": "PENDING"
-      }
-    },
-    {
-      "package": "com.qidian.QDReader",
-      "name": "起点读书",
-      "category": "图书阅读",
-      "categoryEn": "Reading",
-      "version": "7.9.476",
-      "icon": "assets/icons/com.qidian.QDReader.png",
-      "iconKind": "declared-bitmap",
-      "alias": "",
-      "versionCode": "1976",
-      "sha256": "514ead5f82d616494088f5c5ca58898f081e9544c8bb7463dc44bf97999179c8",
       "results": {
         "mi17": "PENDING",
         "pad": "PENDING",
