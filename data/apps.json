@@ -1940,6 +1940,25 @@
       "mainScreenEn": "All three accepted consent. Xiaomi 17 and Pad reached the bookshelf or featured home. Xiaomi 12 showed another app on recheck and Home was unverified."
     },
     {
+      "package": "com.qihakeji.videoparsemusic",
+      "name": "视频音频提取器",
+      "category": "实用工具",
+      "categoryEn": "Utilities",
+      "version": "3.0.6",
+      "icon": "assets/icons/com.qihakeji.videoparsemusic.png",
+      "iconKind": "declared-bitmap",
+      "alias": "",
+      "versionCode": "36",
+      "sha256": "1d7a6422af523e569e06e79f9f3589e14799964dd2eaaf35410330940af134ea",
+      "results": {
+        "mi17": "PASS",
+        "pad": "HOME_UNVERIFIED",
+        "mi12": "PASS"
+      },
+      "mainScreen": "小米 17 和小米 12 同意协议后进入音频工具首页，可见提取、合并和剪辑。平板横屏协议底部裁切，滚动后仍未见同意按钮，未完成首页验收。保留 APK",
+      "mainScreenEn": "Both phones accepted consent and reached the audio tools home. The tablet's consent control remained clipped after scrolling."
+    },
+    {
       "package": "com.tencent.mm",
       "name": "微信",
       "category": "聊天社交",
@@ -3191,23 +3210,6 @@
       "alias": "",
       "versionCode": "20260215",
       "sha256": "b7384d71a5b3006020ef5a6cd38c5c4c687aa263192cdbd878c33ebf9ead9f8e",
-      "results": {
-        "mi17": "PENDING",
-        "pad": "PENDING",
-        "mi12": "PENDING"
-      }
-    },
-    {
-      "package": "com.qihakeji.videoparsemusic",
-      "name": "视频音频提取器",
-      "category": "实用工具",
-      "categoryEn": "Utilities",
-      "version": "3.0.6",
-      "icon": "assets/icons/com.qihakeji.videoparsemusic.png",
-      "iconKind": "declared-bitmap",
-      "alias": "",
-      "versionCode": "36",
-      "sha256": "1d7a6422af523e569e06e79f9f3589e14799964dd2eaaf35410330940af134ea",
       "results": {
         "mi17": "PENDING",
         "pad": "PENDING",
