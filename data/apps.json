@@ -1408,6 +1408,25 @@
       "mainScreenEn": "All three reached the system keyboard setup prompt. No device keyboard settings were changed; consent and Home were unverified."
     },
     {
+      "package": "com.iflytek.translateapp",
+      "name": "讯飞翻译",
+      "category": "效率办公",
+      "categoryEn": "Productivity",
+      "version": "1.0.3681",
+      "icon": "assets/icons/com.iflytek.translateapp.png",
+      "iconKind": "declared-bitmap",
+      "alias": "",
+      "versionCode": "3681",
+      "sha256": "dee31e1c359322e220ad45a7af60c9dadd3c93c60c553bc35fb6d5a6c34c7f44",
+      "results": {
+        "mi17": "HOME_UNVERIFIED",
+        "pad": "HOME_UNVERIFIED",
+        "mi12": "HOME_UNVERIFIED"
+      },
+      "mainScreen": "三机均同意初始协议及更新后的隐私政策。翻译首页被强制升级弹窗遮挡，仅提供现在升级或退出应用，本轮固定版本未验收可操作首页。保留 APK",
+      "mainScreenEn": "All three accepted the initial and updated notices. A mandatory update blocked interaction with the translation screen, so the fixed sample did not pass."
+    },
+    {
       "package": "com.tencent.mm",
       "name": "微信",
       "category": "聊天社交",
@@ -2489,23 +2508,6 @@
       "alias": "",
       "versionCode": "256",
       "sha256": "a47e6ebf98760b0df3d667ca28fb28df4bb64e03405f4ad624b832c53fc524f9",
-      "results": {
-        "mi17": "PENDING",
-        "pad": "PENDING",
-        "mi12": "PENDING"
-      }
-    },
-    {
-      "package": "com.iflytek.translateapp",
-      "name": "讯飞翻译",
-      "category": "效率办公",
-      "categoryEn": "Productivity",
-      "version": "1.0.3681",
-      "icon": "assets/icons/com.iflytek.translateapp.png",
-      "iconKind": "declared-bitmap",
-      "alias": "",
-      "versionCode": "3681",
-      "sha256": "dee31e1c359322e220ad45a7af60c9dadd3c93c60c553bc35fb6d5a6c34c7f44",
       "results": {
         "mi17": "PENDING",
         "pad": "PENDING",
