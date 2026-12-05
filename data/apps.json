@@ -534,6 +534,25 @@
       "mainScreenEn": "All three accepted the notice and skipped the optional youth-mode prompt. Two captures showed a black content area while primary processes remained ready. Home was unverified."
     },
     {
+      "package": "com.bankcomm.Bankcomm",
+      "name": "交通银行",
+      "category": "金融理财",
+      "categoryEn": "Finance",
+      "version": "10.5.0",
+      "icon": "assets/icons/com.bankcomm.Bankcomm.png",
+      "iconKind": "declared-bitmap",
+      "alias": "",
+      "versionCode": "40500018",
+      "sha256": "240808fb862eecbe25f337248e6370d118efcd960f32778c4fb209f53c363777",
+      "results": {
+        "mi17": "PASS",
+        "pad": "HOME_UNVERIFIED",
+        "mi12": "HOME_UNVERIFIED"
+      },
+      "mainScreen": "三机选标准版并点击隐私政策同意。小米 17 显示含账户、信用卡和资讯入口的首页及引导浮层；平板和小米 12 显示部分首页控件与加载占位，随后返回宿主，完整首页未核实。保留 APK",
+      "mainScreenEn": "All devices chose Standard and accepted the policy. Xiaomi 17 displayed Home with account, card and news entries under an onboarding overlay. Pad and Xiaomi 12 briefly showed partially loaded Home before returning to Orbit."
+    },
+    {
       "package": "com.tencent.mm",
       "name": "微信",
       "category": "聊天社交",
@@ -1394,23 +1413,6 @@
       "alias": "",
       "versionCode": "7070010",
       "sha256": "4f345863139b0b2b9179a5b9d33f46acc2a1f93682750955075cb3fe3047a0fb",
-      "results": {
-        "mi17": "PENDING",
-        "pad": "PENDING",
-        "mi12": "PENDING"
-      }
-    },
-    {
-      "package": "com.bankcomm.Bankcomm",
-      "name": "交通银行",
-      "category": "金融理财",
-      "categoryEn": "Finance",
-      "version": "10.5.0",
-      "icon": "assets/icons/com.bankcomm.Bankcomm.png",
-      "iconKind": "declared-bitmap",
-      "alias": "",
-      "versionCode": "40500018",
-      "sha256": "240808fb862eecbe25f337248e6370d118efcd960f32778c4fb209f53c363777",
       "results": {
         "mi17": "PENDING",
         "pad": "PENDING",
