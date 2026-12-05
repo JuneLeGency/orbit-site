@@ -648,6 +648,25 @@
       "mainScreenEn": "All three accepted the privacy notice, skipped reading preferences and reached the bookstore with categories, rankings and recommendations."
     },
     {
+      "package": "com.chaozh.iReaderFree15",
+      "name": "油梨",
+      "category": "图书阅读",
+      "categoryEn": "Reading",
+      "version": "8.6.9.2",
+      "icon": "assets/icons/com.chaozh.iReaderFree15.png",
+      "iconKind": "adaptive-bitmap-fallback",
+      "alias": "",
+      "versionCode": "80692",
+      "sha256": "325990356093aa9126fddfd6754f3a474a7b7998861418321b7a668b26404c47",
+      "results": {
+        "mi17": "PASS",
+        "pad": "PASS",
+        "mi12": "PASS"
+      },
+      "mainScreen": "三机点击“同意并继续”，跳过阅读偏好后进入书城出版首页，可见分类、排行榜和推荐书目",
+      "mainScreenEn": "All three accepted the notice and reached the bookstore with rankings and recommendations after skipping preferences."
+    },
+    {
       "package": "com.tencent.mm",
       "name": "微信",
       "category": "聊天社交",
@@ -2239,23 +2258,6 @@
       "alias": "",
       "versionCode": "192",
       "sha256": "4785427252f3eafceaa567fafe56e4f07c3518bf23afe38ddcbebb0aa1f36117",
-      "results": {
-        "mi17": "PENDING",
-        "pad": "PENDING",
-        "mi12": "PENDING"
-      }
-    },
-    {
-      "package": "com.chaozh.iReaderFree15",
-      "name": "油梨",
-      "category": "图书阅读",
-      "categoryEn": "Reading",
-      "version": "8.6.9.2",
-      "icon": "assets/icons/com.chaozh.iReaderFree15.png",
-      "iconKind": "adaptive-bitmap-fallback",
-      "alias": "",
-      "versionCode": "80692",
-      "sha256": "325990356093aa9126fddfd6754f3a474a7b7998861418321b7a668b26404c47",
       "results": {
         "mi17": "PENDING",
         "pad": "PENDING",
