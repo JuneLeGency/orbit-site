@@ -344,6 +344,25 @@
       "mainScreenEn": "Installed on all three devices. No primary process remained ready at the end of launch, so consent and Home were unverified. Xiaomi 17 reported a Java exception; the other two devices timed out without a confirmed cause."
     },
     {
+      "package": "com.android.peiyin.mfpyzs",
+      "name": "配音助手",
+      "category": "实用工具",
+      "categoryEn": "Utilities",
+      "version": "2.1.8",
+      "icon": "assets/icons/com.android.peiyin.mfpyzs.png",
+      "iconKind": "declared-bitmap",
+      "alias": "",
+      "versionCode": "218",
+      "sha256": "99251078b8e3b621e3d2e74c6920cdd4a9dcbaf93b5bdcd949549dd26a9ca88f",
+      "results": {
+        "mi17": "LAUNCH_FAILED",
+        "pad": "LAUNCH_FAILED",
+        "mi12": "LAUNCH_FAILED"
+      },
+      "mainScreen": "三机均已导入，启动观察结束时没有就绪主进程，未完成协议点击和首页验收。小米 17记录为目标进程 Java 异常，平板记录为启动未就绪，小米 12记录为启动未就绪",
+      "mainScreenEn": "All three installations succeeded, but no primary process remained ready at the end of launch. Consent and Home were unverified."
+    },
+    {
       "package": "com.tencent.mm",
       "name": "微信",
       "category": "聊天社交",
@@ -3023,23 +3042,6 @@
       "alias": "iFly Keyboard",
       "versionCode": "15912",
       "sha256": "3f9083e4cd8fccaf1a86444a422b8fdd73c30324d996925c7347d71aaab290de",
-      "results": {
-        "mi17": "PENDING",
-        "pad": "PENDING",
-        "mi12": "PENDING"
-      }
-    },
-    {
-      "package": "com.android.peiyin.mfpyzs",
-      "name": "配音助手",
-      "category": "实用工具",
-      "categoryEn": "Utilities",
-      "version": "2.1.8",
-      "icon": "assets/icons/com.android.peiyin.mfpyzs.png",
-      "iconKind": "declared-bitmap",
-      "alias": "",
-      "versionCode": "218",
-      "sha256": "99251078b8e3b621e3d2e74c6920cdd4a9dcbaf93b5bdcd949549dd26a9ca88f",
       "results": {
         "mi17": "PENDING",
         "pad": "PENDING",
