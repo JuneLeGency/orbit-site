@@ -2206,6 +2206,25 @@
       "mainScreenEn": "All three left the app screen after consent. After relaunch, Xiaomi 17 and Xiaomi 12 completed onboarding and selected Beijing to reach home. The Pad onboarding page did not display the Start button in landscape, so home was not verified"
     },
     {
+      "package": "com.spa.magic_spa",
+      "name": "月亮到家",
+      "category": "医疗健康",
+      "categoryEn": "Health",
+      "version": "3.0.5",
+      "icon": "assets/icons/com.spa.magic_spa.png",
+      "iconKind": "declared-bitmap",
+      "alias": "",
+      "versionCode": "20260720",
+      "sha256": "434d732e435a87e144ae09d0fe1386f2add73cd85594c44b1e654ada5660d28d",
+      "results": {
+        "mi17": "HOME_NOT_REACHED",
+        "pad": "HOME_NOT_REACHED",
+        "mi12": "HOME_NOT_REACHED"
+      },
+      "mainScreen": "三台均点击同意并继续，随后停在空白页，未确认首页。系统事件中未找到与本次测试匹配的 ANR",
+      "mainScreenEn": "All three accepted the privacy agreement and then showed a blank screen. Home was not verified and no matching system ANR was found"
+    },
+    {
       "package": "com.tencent.mm",
       "name": "微信",
       "category": "聊天社交",
@@ -2641,23 +2660,6 @@
       "alias": "",
       "versionCode": "100110037",
       "sha256": "4782feb07b760dfd2bd6c94087b7a2acf24062157f86b37e210b551e5eb78744",
-      "results": {
-        "mi17": "PENDING",
-        "pad": "PENDING",
-        "mi12": "PENDING"
-      }
-    },
-    {
-      "package": "com.spa.magic_spa",
-      "name": "月亮到家",
-      "category": "医疗健康",
-      "categoryEn": "Health",
-      "version": "3.0.5",
-      "icon": "assets/icons/com.spa.magic_spa.png",
-      "iconKind": "declared-bitmap",
-      "alias": "",
-      "versionCode": "20260720",
-      "sha256": "434d732e435a87e144ae09d0fe1386f2add73cd85594c44b1e654ada5660d28d",
       "results": {
         "mi17": "PENDING",
         "pad": "PENDING",
