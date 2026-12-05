@@ -287,6 +287,25 @@
       "mainScreenEn": "Only a blank screen was observed on the first post-consent visit. After reopening and closing sign-in and introductory prompts, all three devices reached Explore with search and property listings."
     },
     {
+      "package": "com.alihealth.llm.assistant",
+      "name": "氢离子",
+      "category": "医疗健康",
+      "categoryEn": "Health",
+      "version": "1.2.54",
+      "icon": "assets/icons/com.alihealth.llm.assistant.png",
+      "iconKind": "declared-bitmap",
+      "alias": "",
+      "versionCode": "1002031",
+      "sha256": "ddcf609065c471c455a011828c965f2a21dd6f17323d347685012dd718862cbb",
+      "results": {
+        "mi17": "HOME_NOT_REACHED",
+        "pad": "HOME_NOT_REACHED",
+        "mi12": "HOME_NOT_REACHED"
+      },
+      "mainScreen": "三机点击同意后均返回上一应用。再次打开时，小米 12 和平板未到就绪状态；小米 17 再次出现协议，点击后回读进程已停止。三机均未见首页",
+      "mainScreenEn": "After consent all three devices returned to the previous app. Relaunch did not reach ready on Xiaomi 12 or Pad. Xiaomi 17 showed consent again and the process stopped after the second tap."
+    },
+    {
       "package": "com.tencent.mm",
       "name": "微信",
       "category": "聊天社交",
@@ -1436,23 +1455,6 @@
       "alias": "",
       "versionCode": "20260720",
       "sha256": "434d732e435a87e144ae09d0fe1386f2add73cd85594c44b1e654ada5660d28d",
-      "results": {
-        "mi17": "PENDING",
-        "pad": "PENDING",
-        "mi12": "PENDING"
-      }
-    },
-    {
-      "package": "com.alihealth.llm.assistant",
-      "name": "氢离子",
-      "category": "医疗健康",
-      "categoryEn": "Health",
-      "version": "1.2.54",
-      "icon": "assets/icons/com.alihealth.llm.assistant.png",
-      "iconKind": "declared-bitmap",
-      "alias": "",
-      "versionCode": "1002031",
-      "sha256": "ddcf609065c471c455a011828c965f2a21dd6f17323d347685012dd718862cbb",
       "results": {
         "mi17": "PENDING",
         "pad": "PENDING",
