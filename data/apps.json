@@ -1237,6 +1237,25 @@
       "mainScreenEn": "All three accepted consent. The primary processes were ready on recheck, but all captures showed a blank content area and Home was unverified."
     },
     {
+      "package": "com.gtgj.view",
+      "name": "高铁管家",
+      "category": "旅行交通",
+      "categoryEn": "Travel",
+      "version": "8.9.8.4",
+      "icon": "assets/icons/com.gtgj.view.png",
+      "iconKind": "declared-bitmap",
+      "alias": "",
+      "versionCode": "488",
+      "sha256": "13aa161d2a375357bebe416c8bc2a94a8ef1ee8cb7d64cbdbc0f57e4b1d05f40",
+      "results": {
+        "mi17": "PASS",
+        "pad": "LAUNCH_FAILED",
+        "mi12": "PASS"
+      },
+      "mainScreen": "两台手机同意隐私协议并关闭登录推广后进入出行首页，可见火车票、机票和酒店入口。平板启动结束时无就绪主进程，未完成协议点击。保留 APK",
+      "mainScreenEn": "Both phones accepted consent, closed sign-in and reached the travel home. The tablet had no ready primary process at the end of launch."
+    },
+    {
       "package": "com.tencent.mm",
       "name": "微信",
       "category": "聊天社交",
@@ -2930,23 +2949,6 @@
       "alias": "",
       "versionCode": "20260730",
       "sha256": "cd60bf3963d39af11b9b15d637d66cf832bbcb1dbaf667ec2067146e42a3ff5f",
-      "results": {
-        "mi17": "PENDING",
-        "pad": "PENDING",
-        "mi12": "PENDING"
-      }
-    },
-    {
-      "package": "com.gtgj.view",
-      "name": "高铁管家",
-      "category": "旅行交通",
-      "categoryEn": "Travel",
-      "version": "8.9.8.4",
-      "icon": "assets/icons/com.gtgj.view.png",
-      "iconKind": "declared-bitmap",
-      "alias": "",
-      "versionCode": "488",
-      "sha256": "13aa161d2a375357bebe416c8bc2a94a8ef1ee8cb7d64cbdbc0f57e4b1d05f40",
       "results": {
         "mi17": "PENDING",
         "pad": "PENDING",
