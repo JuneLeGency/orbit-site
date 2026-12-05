@@ -1655,6 +1655,25 @@
       "mainScreenEn": "All three reached the short-drama recommendation home after consent."
     },
     {
+      "package": "com.lanjinger.choiassociatedpress",
+      "name": "财联社",
+      "category": "金融理财",
+      "categoryEn": "Finance",
+      "version": "8.8.3",
+      "icon": "assets/icons/com.lanjinger.choiassociatedpress.png",
+      "iconKind": "declared-bitmap",
+      "alias": "",
+      "versionCode": "235",
+      "sha256": "2a6ce2fa8cf8580a808e9c7fb410c8548a4b6bdaf0ec27124a76d88bd8ebf7d3",
+      "results": {
+        "mi17": "PASS",
+        "pad": "PASS",
+        "mi12": "PASS"
+      },
+      "mainScreen": "三机同意协议，跳过订阅并结束引导后进入资讯首页，可见头条或电报列表。平板协议弹窗横向裁切，点击同意控件可见区域后生效",
+      "mainScreenEn": "All three reached the news home after consent and dismissing onboarding. The tablet consent prompt was clipped, and its visible consent area worked."
+    },
+    {
       "package": "com.tencent.mm",
       "name": "微信",
       "category": "聊天社交",
@@ -2226,23 +2245,6 @@
       "alias": "",
       "versionCode": "5600",
       "sha256": "4197c5209d699a27d636b94131ffd95749de3cec5fc58634176d2eb12dc51ef8",
-      "results": {
-        "mi17": "PENDING",
-        "pad": "PENDING",
-        "mi12": "PENDING"
-      }
-    },
-    {
-      "package": "com.lanjinger.choiassociatedpress",
-      "name": "财联社",
-      "category": "金融理财",
-      "categoryEn": "Finance",
-      "version": "8.8.3",
-      "icon": "assets/icons/com.lanjinger.choiassociatedpress.png",
-      "iconKind": "declared-bitmap",
-      "alias": "",
-      "versionCode": "235",
-      "sha256": "2a6ce2fa8cf8580a808e9c7fb410c8548a4b6bdaf0ec27124a76d88bd8ebf7d3",
       "results": {
         "mi17": "PENDING",
         "pad": "PENDING",
