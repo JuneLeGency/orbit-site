@@ -629,6 +629,25 @@
       "mainScreenEn": "All three returned to Orbit settings after consent without reaching Home. No ready primary process was reported."
     },
     {
+      "package": "com.chaozh.iReaderFree",
+      "name": "掌阅",
+      "category": "娱乐消遣",
+      "categoryEn": "Entertainment",
+      "version": "8.8.1",
+      "icon": "assets/icons/com.chaozh.iReaderFree.png",
+      "iconKind": "adaptive-bitmap-fallback",
+      "alias": "",
+      "versionCode": "80810",
+      "sha256": "8ccdb77c17483141c38f183302e7e4e5f6e8d9fd7c847e2f08f125dc0f4b369f",
+      "results": {
+        "mi17": "PASS",
+        "pad": "PASS",
+        "mi12": "PASS"
+      },
+      "mainScreen": "三机均点击“同意并继续”，跳过阅读偏好后进入书城出版首页，可见分类、排行榜和推荐书目",
+      "mainScreenEn": "All three accepted the privacy notice, skipped reading preferences and reached the bookstore with categories, rankings and recommendations."
+    },
+    {
       "package": "com.tencent.mm",
       "name": "微信",
       "category": "聊天社交",
@@ -1387,23 +1406,6 @@
       "alias": "",
       "versionCode": "25900",
       "sha256": "cd9cb306b862418f0267699a14777813c2a96efc7505c0333810452f57d2e403",
-      "results": {
-        "mi17": "PENDING",
-        "pad": "PENDING",
-        "mi12": "PENDING"
-      }
-    },
-    {
-      "package": "com.chaozh.iReaderFree",
-      "name": "掌阅",
-      "category": "娱乐消遣",
-      "categoryEn": "Entertainment",
-      "version": "8.8.1",
-      "icon": "assets/icons/com.chaozh.iReaderFree.png",
-      "iconKind": "adaptive-bitmap-fallback",
-      "alias": "",
-      "versionCode": "80810",
-      "sha256": "8ccdb77c17483141c38f183302e7e4e5f6e8d9fd7c847e2f08f125dc0f4b369f",
       "results": {
         "mi17": "PENDING",
         "pad": "PENDING",
