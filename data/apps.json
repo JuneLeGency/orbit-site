@@ -211,6 +211,25 @@
       "mainScreenEn": "On all devices consent and dismissal of sign-in led to a full-screen reward prompt. Back did not dismiss it. An interactive home screen was not verified."
     },
     {
+      "package": "co.runner.app",
+      "name": "悦跑圈",
+      "category": "体育运动",
+      "categoryEn": "Sports & fitness",
+      "version": "5.47.13",
+      "icon": "assets/icons/co.runner.app.png",
+      "iconKind": "adaptive-bitmap-fallback",
+      "alias": "",
+      "versionCode": "54713",
+      "sha256": "5aa6ce151de6bd8865421df74a8bc302374a11e58ed948119fb0aa4af853d7bc",
+      "results": {
+        "mi17": "PASS",
+        "pad": "PASS",
+        "mi12": "PASS"
+      },
+      "mainScreen": "三机点击“同意，进入悦跑圈”，选择游客登录，均进入显示累计跑量、本周跑量及 Run 按钮的运动主界面",
+      "mainScreenEn": "All three devices reached the running dashboard through guest sign-in after consent, with cumulative distance, weekly distance and the Run control visible."
+    },
+    {
       "package": "com.tencent.mm",
       "name": "微信",
       "category": "聊天社交",
@@ -2448,23 +2467,6 @@
       "alias": "",
       "versionCode": "232",
       "sha256": "76f9cbe274105a681bad68314c40d072930a05b13abdd86f81de9a791f5a7c28",
-      "results": {
-        "mi17": "PENDING",
-        "pad": "PENDING",
-        "mi12": "PENDING"
-      }
-    },
-    {
-      "package": "co.runner.app",
-      "name": "悦跑圈",
-      "category": "体育运动",
-      "categoryEn": "Sports & fitness",
-      "version": "5.47.13",
-      "icon": "assets/icons/co.runner.app.png",
-      "iconKind": "adaptive-bitmap-fallback",
-      "alias": "",
-      "versionCode": "54713",
-      "sha256": "5aa6ce151de6bd8865421df74a8bc302374a11e58ed948119fb0aa4af853d7bc",
       "results": {
         "mi17": "PENDING",
         "pad": "PENDING",
