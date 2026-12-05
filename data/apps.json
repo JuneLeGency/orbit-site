@@ -420,6 +420,25 @@
       "mainScreenEn": "After consent, Xiaomi 17 and Pad showed sign-in without a visible guest entry. Xiaomi 12 offered a guest trial, but two attempts returned to sign-in after accepting the service agreement."
     },
     {
+      "package": "com.auramarker.zine",
+      "name": "Zine 精美图文笔记",
+      "category": "效率办公",
+      "categoryEn": "Productivity",
+      "version": "6.9.6",
+      "icon": "assets/icons/com.auramarker.zine.png",
+      "iconKind": "adaptive-bitmap-fallback",
+      "alias": "",
+      "versionCode": "494",
+      "sha256": "a568fe1bd9cc9ae67ac97ee81f238144a2563901e25ca2b91b2988a6ff36e703",
+      "results": {
+        "mi17": "LOGIN_REQUIRED",
+        "pad": "LOGIN_REQUIRED",
+        "mi12": "LOGIN_REQUIRED"
+      },
+      "mainScreen": "三机同意隐私政策后均完成三页教程，点“立即体验”进入账号密码登录页，未见游客入口。平板协议右侧被裁切，点击同意控件的可见部分后生效。保留 APK",
+      "mainScreenEn": "All three devices accepted consent and completed onboarding. Start opened account sign-in without a visible guest option. The tablet consent control was partially clipped."
+    },
+    {
       "package": "com.tencent.mm",
       "name": "微信",
       "category": "聊天社交",
@@ -1926,23 +1945,6 @@
       "alias": "",
       "versionCode": "49",
       "sha256": "366b358589064a669d4e6664ce139a625ab9d323a4bf40dd2377718f22cb0713",
-      "results": {
-        "mi17": "PENDING",
-        "pad": "PENDING",
-        "mi12": "PENDING"
-      }
-    },
-    {
-      "package": "com.auramarker.zine",
-      "name": "Zine 精美图文笔记",
-      "category": "效率办公",
-      "categoryEn": "Productivity",
-      "version": "6.9.6",
-      "icon": "assets/icons/com.auramarker.zine.png",
-      "iconKind": "adaptive-bitmap-fallback",
-      "alias": "",
-      "versionCode": "494",
-      "sha256": "a568fe1bd9cc9ae67ac97ee81f238144a2563901e25ca2b91b2988a6ff36e703",
       "results": {
         "mi17": "PENDING",
         "pad": "PENDING",
