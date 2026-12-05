@@ -736,11 +736,11 @@
       "sha256": "af518a319a9fd60454094a38fa14a484807ff2549c3ca7a0cc20c7e5cad3a608",
       "results": {
         "mi17": "PASS",
-        "pad": "HOME_UNVERIFIED",
+        "pad": "COMPANION_PASS",
         "mi12": "PASS"
       },
-      "mainScreen": "小米 17 和小米 12 同意后关闭促销，进入可见“开始剪辑”和“音频裁剪”的首页。平板横屏协议右侧及底部被裁切，滚动后仍未见同意按钮，未完成协议和首页验收。保留 APK",
-      "mainScreenEn": "Both phones reached the editing home after consent and closing a promotion. The tablet's privacy dialog was clipped and no consent button became visible after scrolling."
+      "mainScreen": "两台手机进入剪辑首页。平板前台横屏协议按钮裁切；ADB 启动内置 Shizuku 后，900 × 1600 伴随模式中完成同意并进入首页，显示开始剪辑和音频裁剪。",
+      "mainScreenEn": "Both phones reached home. The Pad landscape view clipped the consent button; the 900 × 1600 companion canvas enabled consent and displayed the editing home."
     },
     {
       "package": "com.cmcc.cmvideo",
@@ -907,11 +907,11 @@
       "sha256": "48e86d91a5d77397bae084e80429bde1a77c1c7e7193541374d2ae665c038155",
       "results": {
         "mi17": "PASS",
-        "pad": "HOME_UNVERIFIED",
+        "pad": "UI_LAYOUT_ONLY",
         "mi12": "PASS"
       },
-      "mainScreen": "三机均点击隐私协议。小米 17 和小米 12 选择暂不登录并关闭引导后看到书城首页。平板横屏促销弹窗被裁切，未发现可操作的暂不登录入口，首页未核实。保留 APK",
-      "mainScreenEn": "All three accepted consent. Both phones reached the bookstore without signing in. The tablet promotion was clipped and no guest control was visible."
+      "mainScreen": "三机均点击隐私协议。小米 17 和小米 12 选择暂不登录并关闭引导后看到书城首页。平板横屏促销弹窗被裁切，未发现可操作的暂不登录入口，首页未核实。保留 APK 布局受限单独记录，未据此认定闪退。",
+      "mainScreenEn": "All three accepted consent. Both phones reached the bookstore without signing in. The tablet promotion was clipped and no guest control was visible. Layout limitation recorded separately from crashes."
     },
     {
       "package": "com.duyao.poisonnovelgirl",
@@ -1306,11 +1306,11 @@
       "sha256": "862a9e70893107b59f02ad243d0dd0d880c805edf88fb972dd87aea1caf80fc6",
       "results": {
         "mi17": "HOME_UNVERIFIED",
-        "pad": "HOME_UNVERIFIED",
+        "pad": "UI_LAYOUT_ONLY",
         "mi12": "HOME_UNVERIFIED"
       },
-      "mainScreen": "两台手机同意协议后进入含品类和估价入口的首页，但没有原生一致性开启回执，产品对该包有关闭规则。平板横屏协议被裁切，滚动后未见同意按钮。保留 APK",
-      "mainScreenEn": "Both phones reached Home after consent, but native consistency was not verified and the product has an OFF rule for this app. The tablet notice was clipped and its consent control was not visible."
+      "mainScreen": "两台手机同意协议后进入含品类和估价入口的首页，但没有原生一致性开启回执，产品对该包有关闭规则。平板横屏协议被裁切，滚动后未见同意按钮。保留 APK 布局受限单独记录，未据此认定闪退。",
+      "mainScreenEn": "Both phones reached Home after consent, but native consistency was not verified and the product has an OFF rule for this app. The tablet notice was clipped and its consent control was not visible. Layout limitation recorded separately from crashes."
     },
     {
       "package": "com.hm.hmysct",
@@ -1933,11 +1933,11 @@
       "sha256": "1d7a6422af523e569e06e79f9f3589e14799964dd2eaaf35410330940af134ea",
       "results": {
         "mi17": "PASS",
-        "pad": "HOME_UNVERIFIED",
+        "pad": "UI_LAYOUT_ONLY",
         "mi12": "PASS"
       },
-      "mainScreen": "小米 17 和小米 12 同意协议后进入音频工具首页，可见提取、合并和剪辑。平板横屏协议底部裁切，滚动后仍未见同意按钮，未完成首页验收。保留 APK",
-      "mainScreenEn": "Both phones accepted consent and reached the audio tools home. The tablet's consent control remained clipped after scrolling."
+      "mainScreen": "小米 17 和小米 12 同意协议后进入音频工具首页，可见提取、合并和剪辑。平板横屏协议底部裁切，滚动后仍未见同意按钮，未完成首页验收。保留 APK 布局受限单独记录，未据此认定闪退。",
+      "mainScreenEn": "Both phones accepted consent and reached the audio tools home. The tablet's consent control remained clipped after scrolling. Layout limitation recorded separately from crashes."
     },
     {
       "package": "com.qq.ac.android",
@@ -2180,11 +2180,11 @@
       "sha256": "a9f49b9747c3b4f5d25ff9f60e283ebb7265bec0b686913aab8839268ef27262",
       "results": {
         "mi17": "RELAUNCH_REQUIRED",
-        "pad": "HOME_NOT_REACHED",
+        "pad": "UI_LAYOUT_ONLY",
         "mi12": "RELAUNCH_REQUIRED"
       },
-      "mainScreen": "三机同意协议后退出应用界面。重开后小米 17 与小米 12 完成引导并选择北京进入首页。小米平板横屏引导页未显示立即体验按钮，未确认首页",
-      "mainScreenEn": "All three left the app screen after consent. After relaunch, Xiaomi 17 and Xiaomi 12 completed onboarding and selected Beijing to reach home. The Pad onboarding page did not display the Start button in landscape, so home was not verified"
+      "mainScreen": "三机同意协议后退出应用界面。重开后小米 17 与小米 12 完成引导并选择北京进入首页。小米平板横屏引导页未显示立即体验按钮，未确认首页 布局受限单独记录，未据此认定闪退。",
+      "mainScreenEn": "All three left the app screen after consent. After relaunch, Xiaomi 17 and Xiaomi 12 completed onboarding and selected Beijing to reach home. The Pad onboarding page did not display the Start button in landscape, so home was not verified Layout limitation recorded separately from crashes."
     },
     {
       "package": "com.spa.magic_spa",
@@ -3073,11 +3073,11 @@
       "sha256": "fb2e211844eaa23937a552659bd5c931dbe83fe9a422da760762990ed44f1c23",
       "results": {
         "mi17": "PASS",
-        "pad": "HOME_NOT_REACHED",
+        "pad": "UI_LAYOUT_ONLY",
         "mi12": "PASS"
       },
-      "mainScreen": "小米 17 与小米 12 同意协议并完成求职引导，关闭登录页后进入职位首页。小米平板横屏隐私弹窗右侧裁切，未观察到同意按钮",
-      "mainScreenEn": "Xiaomi 17 and Xiaomi 12 reached the jobs home after privacy consent, onboarding and dismissing login. The Pad landscape privacy dialog was cropped on the right and did not show the accept button"
+      "mainScreen": "小米 17 与小米 12 同意协议并完成求职引导，关闭登录页后进入职位首页。小米平板横屏隐私弹窗右侧裁切，未观察到同意按钮 布局受限单独记录，未据此认定闪退。",
+      "mainScreenEn": "Xiaomi 17 and Xiaomi 12 reached the jobs home after privacy consent, onboarding and dismissing login. The Pad landscape privacy dialog was cropped on the right and did not show the accept button Layout limitation recorded separately from crashes."
     },
     {
       "package": "net.cheoo.littleboy",
@@ -3167,12 +3167,12 @@
       "versionCode": "55",
       "sha256": "cb78c65de23d4b54391cb5242db788e473c13190873ef286d1150de6db54a75b",
       "results": {
-        "mi17": "HOME_NOT_REACHED",
+        "mi17": "UI_LAYOUT_ONLY",
         "pad": "LOGIN_REQUIRED",
         "mi12": "LOGIN_REQUIRED"
       },
-      "mainScreen": "小米 17 横屏隐私弹窗滚到底仍未显示同意按钮。小米平板与小米 12 同意后停在手机号登录页",
-      "mainScreenEn": "On Xiaomi 17 the landscape privacy dialog did not show an accept button even after scrolling to the end. The Pad and Xiaomi 12 reached phone login after consent"
+      "mainScreen": "小米 17 横屏隐私弹窗滚到底仍未显示同意按钮。小米平板与小米 12 同意后停在手机号登录页 布局受限单独记录，未据此认定闪退。",
+      "mainScreenEn": "On Xiaomi 17 the landscape privacy dialog did not show an accept button even after scrolling to the end. The Pad and Xiaomi 12 reached phone login after consent Layout limitation recorded separately from crashes."
     },
     {
       "package": "com.yougewang.aiyundong",
@@ -3187,11 +3187,11 @@
       "sha256": "2de2f0fcf6721abfec783300c72eb012df66e7101baddec537b3f42526c8c7a4",
       "results": {
         "mi17": "PASS",
-        "pad": "HOME_NOT_REACHED",
+        "pad": "UI_LAYOUT_ONLY",
         "mi12": "PASS"
       },
-      "mainScreen": "小米 17 与小米 12 同意后跳过偏好设置，关闭更新和活动提示，进入商城首页。小米平板横屏隐私弹窗裁切，点击同意后仍停在弹窗",
-      "mainScreenEn": "Xiaomi 17 and Xiaomi 12 passed consent and reached the store home after dismissing optional prompts. The landscape Pad consent dialog was cropped and remained visible after tapping accept"
+      "mainScreen": "小米 17 与小米 12 同意后跳过偏好设置，关闭更新和活动提示，进入商城首页。小米平板横屏隐私弹窗裁切，点击同意后仍停在弹窗 布局受限单独记录，未据此认定闪退。",
+      "mainScreenEn": "Xiaomi 17 and Xiaomi 12 passed consent and reached the store home after dismissing optional prompts. The landscape Pad consent dialog was cropped and remained visible after tapping accept Layout limitation recorded separately from crashes."
     },
     {
       "package": "com.zhuying.zq",

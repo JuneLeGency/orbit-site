@@ -8,7 +8,7 @@ SECTIONS={'观测边界与安全状态':'Observation scope and security state','
 def tx(lang,a,b):return a if lang=='zh'else b
 def report_link(lang):return 'compatibility'+('.en'if lang=='en'else'')+'.html'
 def progress(lang):
- home={'PASS','HOME_VISIBLE'}
+ home={'PASS','HOME_VISIBLE','COMPANION_PASS'}
  base=home|{'LOGIN_REQUIRED','PARENTAL_REQUIRED','ONBOARDING_REACHED'}
  passed=sum(set(a['results'].values())<=home for a in DATA['apps'])
  basic=sum(set(a['results'].values())<=base for a in DATA['apps'])
@@ -45,11 +45,11 @@ def appendix(lang):
  for zh,en in sorted({(a['category'],a['categoryEn'])for a in DATA['apps']}):s+=f'<option value="{e(zh)}">{t(zh,en)}</option>'
  s+=f'</select></label><label>{t("三机结果","Three-device result")}<select id="app-status"><option value="">{t("全部结果","All results")}</option><option value="stable">{t("三机基础兼容","Basic compatibility on all three")}</option><option value="review">{t("未通过或待复核","Incomplete or blocked")}</option><option value="missing">{t("待测","Pending")}</option></select></label></div><p id="catalog-count" role="status" class="matrix-note">178 {t("款样本","samples")}</p><div class="compat-app-grid">'
  for a in DATA['apps']:
-  states=set(a['results'].values());bucket='stable' if states<={'PASS','HOME_VISIBLE','LOGIN_REQUIRED','PARENTAL_REQUIRED','ONBOARDING_REACHED'} else 'missing' if states=={'PENDING'} else 'review'
+  states=set(a['results'].values());bucket='stable' if states<={'PASS','HOME_VISIBLE','COMPANION_PASS','LOGIN_REQUIRED','PARENTAL_REQUIRED','ONBOARDING_REACHED'} else 'missing' if states=={'PENDING'} else 'review'
   keywords=' '.join([a['name'],a['package'],a.get('alias',''),a['category'],a['categoryEn']])
   s+=f'<details id="app-{e(a["package"])}" class="compat-app" data-keywords="{e(keywords)}" data-category="{e(a["category"])}" data-bucket="{bucket}"><summary><img src="{a["icon"]}" width="56" height="56" loading="lazy" alt=""><span><strong>{e(a["name"])}</strong><small>{t(a["category"],a["categoryEn"])}</small></span><b>＋</b></summary><div class="app-record-detail"><code>{e(a["package"])}</code>'
   for key,device in DATA['devices'].items():
-   state=a['results'][key];label={'PASS':t('通过','Passed'),'HOME_VISIBLE':t('已到首页（弹窗遮挡）','Home reached under overlay'),'PARENTAL_REQUIRED':t('启动成功（待家长确认）','Launched to parental confirmation'),'ONBOARDING_REACHED':t('启动成功（新手问卷）','Launched to onboarding'),'PENDING':t('待测','Pending'),'LOGIN_REQUIRED':t('停在登录页','Sign-in required'),'HOME_UNVERIFIED':t('首页未核实','Home unverified'),'INSTALL_FAILED':t('导入失败','Import failed'),'LAUNCH_FAILED':t('启动未就绪','Launch did not reach ready'),'HOME_NOT_REACHED':t('未到首页','Home not reached'),'AGE_CHOICE_REQUIRED':t('停在年龄确认','Age declaration required'),'RELAUNCH_REQUIRED':t('重新打开后进入首页','Home reached on relaunch')}.get(state,state)
+   state=a['results'][key];label={'PASS':t('通过','Passed'),'COMPANION_PASS':t('通过（伴随模式）','Passed in companion mode'),'UI_LAYOUT_ONLY':t('UI 布局受限','UI layout limitation'),'HOME_VISIBLE':t('已到首页（弹窗遮挡）','Home reached under overlay'),'PARENTAL_REQUIRED':t('启动成功（待家长确认）','Launched to parental confirmation'),'ONBOARDING_REACHED':t('启动成功（新手问卷）','Launched to onboarding'),'PENDING':t('待测','Pending'),'LOGIN_REQUIRED':t('停在登录页','Sign-in required'),'HOME_UNVERIFIED':t('首页未核实','Home unverified'),'INSTALL_FAILED':t('导入失败','Import failed'),'LAUNCH_FAILED':t('启动未就绪','Launch did not reach ready'),'HOME_NOT_REACHED':t('未到首页','Home not reached'),'AGE_CHOICE_REQUIRED':t('停在年龄确认','Age declaration required'),'RELAUNCH_REQUIRED':t('重新打开后进入首页','Home reached on relaunch')}.get(state,state)
    s+=f'<p><span>{e(device["model"])} · API {device["api"]}</span><strong>{e(label)}</strong><small>v{e(a["version"])} ({e(a["versionCode"])})</small></p>'
   if a.get('mainScreen'):s+=f'<small>{e(t(a["mainScreen"],a["mainScreenEn"]))}</small>'
   s+='</div></details>'
