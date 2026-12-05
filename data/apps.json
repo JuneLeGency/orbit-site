@@ -1978,6 +1978,25 @@
       "mainScreenEn": "All three accepted consent and reached Featured Home. Xiaomi 17 initially failed to load content, then rendered categories and titles after refresh."
     },
     {
+      "package": "com.realtech.xiaocan",
+      "name": "小蚕惠生活",
+      "category": "居家生活",
+      "categoryEn": "Lifestyle",
+      "version": "3.20.9",
+      "icon": "assets/icons/com.realtech.xiaocan.png",
+      "iconKind": "adaptive-bitmap-fallback",
+      "alias": "",
+      "versionCode": "2970",
+      "sha256": "5e2a51450303c267c933af1aed9fd6995549aa0993665008b2ad4398cb6c2520",
+      "results": {
+        "mi17": "HOME_UNVERIFIED",
+        "pad": "HOME_UNVERIFIED",
+        "mi12": "HOME_UNVERIFIED"
+      },
+      "mainScreen": "三台均同意协议，首页内容出现在更新弹窗后方，未确认可操作的无遮挡首页。两台设备提示已下载更新，本轮未确认安装。保留原 APK",
+      "mainScreenEn": "All three accepted consent and showed Home behind an update dialog. The unobscured screen was unverified. Two devices reported the update downloaded; installation was not confirmed."
+    },
+    {
       "package": "com.tencent.mm",
       "name": "微信",
       "category": "聊天社交",
@@ -2600,23 +2619,6 @@
       "alias": "",
       "versionCode": "131110007",
       "sha256": "52e0bacbbf1ad5c7bc33f9b9d517de239c1144aa48d02512055358fb786f03b5",
-      "results": {
-        "mi17": "PENDING",
-        "pad": "PENDING",
-        "mi12": "PENDING"
-      }
-    },
-    {
-      "package": "com.realtech.xiaocan",
-      "name": "小蚕惠生活",
-      "category": "居家生活",
-      "categoryEn": "Lifestyle",
-      "version": "3.20.9",
-      "icon": "assets/icons/com.realtech.xiaocan.png",
-      "iconKind": "adaptive-bitmap-fallback",
-      "alias": "",
-      "versionCode": "2970",
-      "sha256": "5e2a51450303c267c933af1aed9fd6995549aa0993665008b2ad4398cb6c2520",
       "results": {
         "mi17": "PENDING",
         "pad": "PENDING",
