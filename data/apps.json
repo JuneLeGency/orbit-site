@@ -724,6 +724,25 @@
       "mainScreenEn": "All three reached Home after consent, with account, credit card and city service entries. On the tablet, Home occupied the left half of the display."
     },
     {
+      "package": "com.clipzz.media",
+      "name": "视频剪辑精灵",
+      "category": "实用工具",
+      "categoryEn": "Utilities",
+      "version": "4.2.7",
+      "icon": "assets/icons/com.clipzz.media.png",
+      "iconKind": "declared-bitmap",
+      "alias": "",
+      "versionCode": "427",
+      "sha256": "af518a319a9fd60454094a38fa14a484807ff2549c3ca7a0cc20c7e5cad3a608",
+      "results": {
+        "mi17": "PASS",
+        "pad": "HOME_UNVERIFIED",
+        "mi12": "PASS"
+      },
+      "mainScreen": "小米 17 和小米 12 同意后关闭促销，进入可见“开始剪辑”和“音频裁剪”的首页。平板横屏协议右侧及底部被裁切，滚动后仍未见同意按钮，未完成协议和首页验收。保留 APK",
+      "mainScreenEn": "Both phones reached the editing home after consent and closing a promotion. The tablet's privacy dialog was clipped and no consent button became visible after scrolling."
+    },
+    {
       "package": "com.tencent.mm",
       "name": "微信",
       "category": "聊天社交",
@@ -3029,23 +3048,6 @@
       "alias": "",
       "versionCode": "20260215",
       "sha256": "b7384d71a5b3006020ef5a6cd38c5c4c687aa263192cdbd878c33ebf9ead9f8e",
-      "results": {
-        "mi17": "PENDING",
-        "pad": "PENDING",
-        "mi12": "PENDING"
-      }
-    },
-    {
-      "package": "com.clipzz.media",
-      "name": "视频剪辑精灵",
-      "category": "实用工具",
-      "categoryEn": "Utilities",
-      "version": "4.2.7",
-      "icon": "assets/icons/com.clipzz.media.png",
-      "iconKind": "declared-bitmap",
-      "alias": "",
-      "versionCode": "427",
-      "sha256": "af518a319a9fd60454094a38fa14a484807ff2549c3ca7a0cc20c7e5cad3a608",
       "results": {
         "mi17": "PENDING",
         "pad": "PENDING",
