@@ -173,6 +173,25 @@
       "mainScreenEn": "After consent, closing the sign-in screen opened the local documents view on all three devices, with phone navigation and the tablet sidebar."
     },
     {
+      "package": "cn.xiaochuankeji.zuiyouLite",
+      "name": "皮皮搞笑",
+      "category": "娱乐消遣",
+      "categoryEn": "Entertainment",
+      "version": "2.99.370",
+      "icon": "assets/icons/cn.xiaochuankeji.zuiyouLite.png",
+      "iconKind": "declared-bitmap",
+      "alias": "",
+      "versionCode": "29937000",
+      "sha256": "bcd8a331888ade689c09284f651c031e08029ab1827ff45da5204946720e2d3f",
+      "results": {
+        "mi17": "PASS",
+        "pad": "PASS",
+        "mi12": "PASS"
+      },
+      "mainScreen": "三机同意协议后跳过可选年龄偏好，进入“推荐”内容流，首页、话题和消息导航可见",
+      "mainScreenEn": "On all three devices, skipping the optional age preference after consent opened the recommended feed with Home, Topics and Messages navigation."
+    },
+    {
       "package": "com.tencent.mm",
       "name": "微信",
       "category": "聊天社交",
@@ -1016,23 +1035,6 @@
       "alias": "",
       "versionCode": "80810",
       "sha256": "8ccdb77c17483141c38f183302e7e4e5f6e8d9fd7c847e2f08f125dc0f4b369f",
-      "results": {
-        "mi17": "PENDING",
-        "pad": "PENDING",
-        "mi12": "PENDING"
-      }
-    },
-    {
-      "package": "cn.xiaochuankeji.zuiyouLite",
-      "name": "皮皮搞笑",
-      "category": "娱乐消遣",
-      "categoryEn": "Entertainment",
-      "version": "2.99.370",
-      "icon": "assets/icons/cn.xiaochuankeji.zuiyouLite.png",
-      "iconKind": "declared-bitmap",
-      "alias": "",
-      "versionCode": "29937000",
-      "sha256": "bcd8a331888ade689c09284f651c031e08029ab1827ff45da5204946720e2d3f",
       "results": {
         "mi17": "PENDING",
         "pad": "PENDING",
