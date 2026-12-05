@@ -1845,6 +1845,25 @@
       "mainScreenEn": "All three accepted consent, completed onboarding and chose Beijing. Search and navigation rendered, but no visa content loaded."
     },
     {
+      "package": "com.pdswp.su.smartcalendar",
+      "name": "智能备忘录",
+      "category": "效率办公",
+      "categoryEn": "Productivity",
+      "version": "4.9.3",
+      "icon": "assets/icons/com.pdswp.su.smartcalendar.png",
+      "iconKind": "declared-bitmap",
+      "alias": "",
+      "versionCode": "4930",
+      "sha256": "c43ffeb54bb64cc8a410fe010024e9ad59c60cdb16adc255c8a97136843afa52",
+      "results": {
+        "mi17": "PASS",
+        "pad": "PASS",
+        "mi12": "PASS"
+      },
+      "mainScreen": "三机选择稍后登录，点击同意并继续后进入智能备忘录主界面，显示搜索、视图和新建入口",
+      "mainScreenEn": "All three dismissed the sign-in reminder, accepted consent and reached the notes home with search, view and create controls."
+    },
+    {
       "package": "com.tencent.mm",
       "name": "微信",
       "category": "聊天社交",
@@ -2688,23 +2707,6 @@
       "alias": "",
       "versionCode": "160910",
       "sha256": "afcb255c67a781066f2ea51b71aeb7eca7972cc46cca5be9d41b9921bdae45c2",
-      "results": {
-        "mi17": "PENDING",
-        "pad": "PENDING",
-        "mi12": "PENDING"
-      }
-    },
-    {
-      "package": "com.pdswp.su.smartcalendar",
-      "name": "智能备忘录",
-      "category": "效率办公",
-      "categoryEn": "Productivity",
-      "version": "4.9.3",
-      "icon": "assets/icons/com.pdswp.su.smartcalendar.png",
-      "iconKind": "declared-bitmap",
-      "alias": "",
-      "versionCode": "4930",
-      "sha256": "c43ffeb54bb64cc8a410fe010024e9ad59c60cdb16adc255c8a97136843afa52",
       "results": {
         "mi17": "PENDING",
         "pad": "PENDING",
