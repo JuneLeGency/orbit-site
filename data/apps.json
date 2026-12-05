@@ -2491,6 +2491,25 @@
       "mainScreenEn": "Vista home with recommended articles, channels, and bottom navigation"
     },
     {
+      "package": "com.xiachufang",
+      "name": "下厨房",
+      "category": "居家生活",
+      "categoryEn": "Lifestyle",
+      "version": "8.8.93",
+      "icon": "assets/icons/com.xiachufang.png",
+      "iconKind": "adaptive-foreground-bitmap",
+      "alias": "",
+      "versionCode": "933",
+      "sha256": "2f532ef39b8d6b8760d3fa5f47a0db15910d576672e5d848d12d9c9b236ff7bf",
+      "results": {
+        "mi17": "PASS",
+        "pad": "PASS",
+        "mi12": "PASS"
+      },
+      "mainScreen": "下厨房推荐首页，显示菜谱卡片、搜索和底部导航",
+      "mainScreenEn": "Xiachufang home with recommended recipe cards, search, and bottom navigation"
+    },
+    {
       "package": "com.tencent.mm",
       "name": "微信",
       "category": "聊天社交",
@@ -2875,23 +2894,6 @@
       "alias": "",
       "versionCode": "1589",
       "sha256": "eee2e1ff3a9da04916e124ee7e4a5a4a4d7162afbc5966c211f3587e20541ba6",
-      "results": {
-        "mi17": "PENDING",
-        "pad": "PENDING",
-        "mi12": "PENDING"
-      }
-    },
-    {
-      "package": "com.xiachufang",
-      "name": "下厨房",
-      "category": "居家生活",
-      "categoryEn": "Lifestyle",
-      "version": "8.8.93",
-      "icon": "assets/icons/com.xiachufang.png",
-      "iconKind": "adaptive-foreground-bitmap",
-      "alias": "",
-      "versionCode": "933",
-      "sha256": "2f532ef39b8d6b8760d3fa5f47a0db15910d576672e5d848d12d9c9b236ff7bf",
       "results": {
         "mi17": "PENDING",
         "pad": "PENDING",
