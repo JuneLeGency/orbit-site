@@ -1503,6 +1503,25 @@
       "mainScreenEn": "All three installations succeeded, but no primary process remained ready at the end of launch. Consent and Home were unverified."
     },
     {
+      "package": "com.jeejen.family",
+      "name": "极简桌面",
+      "category": "实用工具",
+      "categoryEn": "Utilities",
+      "version": "3.1.34.20231022",
+      "icon": "assets/icons/com.jeejen.family.png",
+      "iconKind": "declared-bitmap",
+      "alias": "",
+      "versionCode": "31034",
+      "sha256": "640eb63334f928090b97b5a10ecc5789b5a54c396f68f75be8ac851d347d4f34",
+      "results": {
+        "mi17": "PASS",
+        "pad": "HOME_NOT_REACHED",
+        "mi12": "PASS"
+      },
+      "mainScreen": "两台手机同意后显示带相册、拍照、电话和短信入口的桌面。平板协议横屏裁切，点击同意控件可见区域后返回 Orbit 设置，未见桌面。保留 APK",
+      "mainScreenEn": "Both phones reached the launcher home after consent. On the Pad, the privacy prompt was clipped and tapping the visible part of the consent control returned to Orbit."
+    },
+    {
       "package": "com.tencent.mm",
       "name": "微信",
       "category": "聊天社交",
@@ -3094,23 +3113,6 @@
       "alias": "",
       "versionCode": "99",
       "sha256": "1c3bdda1bc6508cd594d66d92d37596e93ef1b8845fe321ead03754d868301f8",
-      "results": {
-        "mi17": "PENDING",
-        "pad": "PENDING",
-        "mi12": "PENDING"
-      }
-    },
-    {
-      "package": "com.jeejen.family",
-      "name": "极简桌面",
-      "category": "实用工具",
-      "categoryEn": "Utilities",
-      "version": "3.1.34.20231022",
-      "icon": "assets/icons/com.jeejen.family.png",
-      "iconKind": "declared-bitmap",
-      "alias": "",
-      "versionCode": "31034",
-      "sha256": "640eb63334f928090b97b5a10ecc5789b5a54c396f68f75be8ac851d347d4f34",
       "results": {
         "mi17": "PENDING",
         "pad": "PENDING",
