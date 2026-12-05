@@ -2130,6 +2130,25 @@
       "mainScreenEn": "Xiaomi 17 and Pad reached the CPA question bank after consent. The guest did not reach the running state on Xiaomi 12, so the privacy screen was not reached"
     },
     {
+      "package": "com.sinyee.babybus.world",
+      "name": "宝宝巴士世界",
+      "category": "学习教育",
+      "categoryEn": "Education",
+      "version": "10.00.80.77",
+      "icon": "assets/icons/com.sinyee.babybus.world.png",
+      "iconKind": "declared-bitmap",
+      "alias": "",
+      "versionCode": "10008077",
+      "sha256": "cd2e492707ada94140d4fd5c1709c32fa2539cf40606eb07c5f8810cb61a916d",
+      "results": {
+        "mi17": "HOME_NOT_REACHED",
+        "pad": "PASS",
+        "mi12": "PASS"
+      },
+      "mainScreen": "小米平板和小米 12 同意协议并关闭可跳过的年龄提示后进入首页。小米 17 同意协议后出现休息页，关闭休息需要家长验证，停在验证页",
+      "mainScreenEn": "The Pad and Xiaomi 12 reached the home screen after consent and dismissal of the optional age prompt. Xiaomi 17 reached the rest screen after consent and was stopped at parental verification"
+    },
+    {
       "package": "com.tencent.mm",
       "name": "微信",
       "category": "聊天社交",
@@ -2446,23 +2465,6 @@
       "alias": "Hongguo",
       "versionCode": "72932",
       "sha256": "6957c303f25f6f49fb5d25a27e30edc6ebf3a24cefb03fe63a4e7b3cd4073192",
-      "results": {
-        "mi17": "PENDING",
-        "pad": "PENDING",
-        "mi12": "PENDING"
-      }
-    },
-    {
-      "package": "com.sinyee.babybus.world",
-      "name": "宝宝巴士世界",
-      "category": "学习教育",
-      "categoryEn": "Education",
-      "version": "10.00.80.77",
-      "icon": "assets/icons/com.sinyee.babybus.world.png",
-      "iconKind": "declared-bitmap",
-      "alias": "",
-      "versionCode": "10008077",
-      "sha256": "cd2e492707ada94140d4fd5c1709c32fa2539cf40606eb07c5f8810cb61a916d",
       "results": {
         "mi17": "PENDING",
         "pad": "PENDING",
