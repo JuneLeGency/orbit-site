@@ -192,6 +192,25 @@
       "mainScreenEn": "On all three devices, skipping the optional age preference after consent opened the recommended feed with Home, Topics and Messages navigation."
     },
     {
+      "package": "cn.youth.news",
+      "name": "中青看点",
+      "category": "新闻资讯",
+      "categoryEn": "News",
+      "version": "6.4.6",
+      "icon": "assets/icons/cn.youth.news.png",
+      "iconKind": "declared-bitmap",
+      "alias": "",
+      "versionCode": "216",
+      "sha256": "60e9b319851d225177a4292849c6714a17d36cd1f023fb1d043f90fd58082fb6",
+      "results": {
+        "mi17": "HOME_NOT_REACHED",
+        "pad": "HOME_NOT_REACHED",
+        "mi12": "HOME_NOT_REACHED"
+      },
+      "mainScreen": "三机均同意协议并关闭登录页，随后出现新用户红包全屏遮罩。返回键未关闭；底部导航隐约可见，未验证可操作首页，保留 APK",
+      "mainScreenEn": "On all devices consent and dismissal of sign-in led to a full-screen reward prompt. Back did not dismiss it. An interactive home screen was not verified."
+    },
+    {
       "package": "com.tencent.mm",
       "name": "微信",
       "category": "聊天社交",
@@ -1664,23 +1683,6 @@
       "alias": "",
       "versionCode": "673",
       "sha256": "24d586b1b245071ea625d94e6e3180c797283089c199c57dafe955c3dc0c5f1b",
-      "results": {
-        "mi17": "PENDING",
-        "pad": "PENDING",
-        "mi12": "PENDING"
-      }
-    },
-    {
-      "package": "cn.youth.news",
-      "name": "中青看点",
-      "category": "新闻资讯",
-      "categoryEn": "News",
-      "version": "6.4.6",
-      "icon": "assets/icons/cn.youth.news.png",
-      "iconKind": "declared-bitmap",
-      "alias": "",
-      "versionCode": "216",
-      "sha256": "60e9b319851d225177a4292849c6714a17d36cd1f023fb1d043f90fd58082fb6",
       "results": {
         "mi17": "PENDING",
         "pad": "PENDING",
