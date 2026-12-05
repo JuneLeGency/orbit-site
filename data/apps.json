@@ -515,6 +515,25 @@
       "mainScreenEn": "All three accepted consent, dismissed the reward overlays and navigated from the video feed to the Baidu tab with search and recommended articles, without signing in."
     },
     {
+      "package": "com.baidu.video",
+      "name": "百搜视频",
+      "category": "影音视听",
+      "categoryEn": "Audio & video",
+      "version": "8.15.27",
+      "icon": "assets/icons/com.baidu.video.png",
+      "iconKind": "declared-bitmap",
+      "alias": "",
+      "versionCode": "1081527002",
+      "sha256": "3a412153e9006cf680da9ab1bc4921500b602a01ecad48a8acfabffba061a2b1",
+      "results": {
+        "mi17": "HOME_UNVERIFIED",
+        "pad": "HOME_UNVERIFIED",
+        "mi12": "HOME_UNVERIFIED"
+      },
+      "mainScreen": "三机均点击“同意并继续”并跳过可选青少年模式提示。之后两次截图均只显示黑色内容区，主进程仍就绪，首页未核实。保留 APK",
+      "mainScreenEn": "All three accepted the notice and skipped the optional youth-mode prompt. Two captures showed a black content area while primary processes remained ready. Home was unverified."
+    },
+    {
       "package": "com.tencent.mm",
       "name": "微信",
       "category": "聊天社交",
@@ -933,23 +952,6 @@
       "alias": "",
       "versionCode": "671",
       "sha256": "6f1d0beaeb6bbd16ef1ce7c997fc29032b2679b51fa884be46b4998128a4fa59",
-      "results": {
-        "mi17": "PENDING",
-        "pad": "PENDING",
-        "mi12": "PENDING"
-      }
-    },
-    {
-      "package": "com.baidu.video",
-      "name": "百搜视频",
-      "category": "影音视听",
-      "categoryEn": "Audio & video",
-      "version": "8.15.27",
-      "icon": "assets/icons/com.baidu.video.png",
-      "iconKind": "declared-bitmap",
-      "alias": "",
-      "versionCode": "1081527002",
-      "sha256": "3a412153e9006cf680da9ab1bc4921500b602a01ecad48a8acfabffba061a2b1",
       "results": {
         "mi17": "PENDING",
         "pad": "PENDING",
