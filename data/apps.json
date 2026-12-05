@@ -1180,6 +1180,25 @@
       "mainScreenEn": "All three reached the scanning home after consent and dismissing the membership offer. The tablet layout clipped part of the content."
     },
     {
+      "package": "com.golday.miqi",
+      "name": "富盈智投",
+      "category": "金融理财",
+      "categoryEn": "Finance",
+      "version": "4.7.0",
+      "icon": "assets/icons/com.golday.miqi.png",
+      "iconKind": "declared-bitmap",
+      "alias": "",
+      "versionCode": "77",
+      "sha256": "fad61d7738b817e02314b72585a59891b81dace17fec9d0bfff39b9b1e34f8a4",
+      "results": {
+        "mi17": "HOME_UNVERIFIED",
+        "pad": "HOME_UNVERIFIED",
+        "mi12": "HOME_UNVERIFIED"
+      },
+      "mainScreen": "三机点击同意并关闭开户推广后均显示首页。产品对该包设有原生一致性关闭规则，本轮三机均未取得一致性开启回执，因此全开配置未验收。保留 APK",
+      "mainScreenEn": "All three reached Home after consent. The product has a per-app native-consistency OFF rule and no enabled receipt was observed, so the requested configuration was unverified."
+    },
+    {
       "package": "com.tencent.mm",
       "name": "微信",
       "category": "聊天社交",
@@ -1887,23 +1906,6 @@
       "alias": "",
       "versionCode": "5600",
       "sha256": "4197c5209d699a27d636b94131ffd95749de3cec5fc58634176d2eb12dc51ef8",
-      "results": {
-        "mi17": "PENDING",
-        "pad": "PENDING",
-        "mi12": "PENDING"
-      }
-    },
-    {
-      "package": "com.golday.miqi",
-      "name": "富盈智投",
-      "category": "金融理财",
-      "categoryEn": "Finance",
-      "version": "4.7.0",
-      "icon": "assets/icons/com.golday.miqi.png",
-      "iconKind": "declared-bitmap",
-      "alias": "",
-      "versionCode": "77",
-      "sha256": "fad61d7738b817e02314b72585a59891b81dace17fec9d0bfff39b9b1e34f8a4",
       "results": {
         "mi17": "PENDING",
         "pad": "PENDING",
