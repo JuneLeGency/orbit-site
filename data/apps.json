@@ -553,6 +553,25 @@
       "mainScreenEn": "All devices chose Standard and accepted the policy. Xiaomi 17 displayed Home with account, card and news entries under an onboarding overlay. Pad and Xiaomi 12 briefly showed partially loaded Home before returning to Orbit."
     },
     {
+      "package": "com.bestrie.aa",
+      "name": "百事AA记账",
+      "category": "金融理财",
+      "categoryEn": "Finance",
+      "version": "5.3.2",
+      "icon": "assets/icons/com.bestrie.aa.png",
+      "iconKind": "declared-bitmap",
+      "alias": "",
+      "versionCode": "50035",
+      "sha256": "7f349640fea2da363ecfc58e88e396a57c857fb0c897acfafc50eac2513d1d98",
+      "results": {
+        "mi17": "LOGIN_REQUIRED",
+        "pad": "LOGIN_REQUIRED",
+        "mi12": "LOGIN_REQUIRED"
+      },
+      "mainScreen": "三机均点“同意并继续”，进入账号登录页，未见游客入口，保留 APK",
+      "mainScreenEn": "All three accepted the privacy notice and reached account sign-in. No guest entry was visible."
+    },
+    {
       "package": "com.tencent.mm",
       "name": "微信",
       "category": "聊天社交",
@@ -1498,23 +1517,6 @@
       "alias": "",
       "versionCode": "2100012172",
       "sha256": "1739bb79202a01fb73ddc21f25a6d4b210410725caf6dbd5cf5065d9c4d2bd88",
-      "results": {
-        "mi17": "PENDING",
-        "pad": "PENDING",
-        "mi12": "PENDING"
-      }
-    },
-    {
-      "package": "com.bestrie.aa",
-      "name": "百事AA记账",
-      "category": "金融理财",
-      "categoryEn": "Finance",
-      "version": "5.3.2",
-      "icon": "assets/icons/com.bestrie.aa.png",
-      "iconKind": "declared-bitmap",
-      "alias": "",
-      "versionCode": "50035",
-      "sha256": "7f349640fea2da363ecfc58e88e396a57c857fb0c897acfafc50eac2513d1d98",
       "results": {
         "mi17": "PENDING",
         "pad": "PENDING",
