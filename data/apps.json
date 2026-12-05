@@ -2111,6 +2111,25 @@
       "mainScreenEn": "Xiaomi 17 reached the bookstore home with a promotion overlay after consent. The Pad at 22:49:34.725 and Xiaomi 12 at 22:49:33.611 had MainActivity focus dispatch ANRs, and the home screen was not verified after relaunch"
     },
     {
+      "package": "com.sieredu.freetiku",
+      "name": "斯尔题库",
+      "category": "学习教育",
+      "categoryEn": "Education",
+      "version": "1.13.0",
+      "icon": "assets/icons/com.sieredu.freetiku.png",
+      "iconKind": "declared-bitmap",
+      "alias": "",
+      "versionCode": "278",
+      "sha256": "d478414fe51c3fb8d2cef9dd077d8d5e053f63ad6f29c02474094befdfd1372c",
+      "results": {
+        "mi17": "PASS",
+        "pad": "PASS",
+        "mi12": "LAUNCH_FAILED"
+      },
+      "mainScreen": "小米 17 和小米平板同意协议后进入注册会计师题库首页。小米 12 宿主状态显示客体未运行，未到隐私协议页",
+      "mainScreenEn": "Xiaomi 17 and Pad reached the CPA question bank after consent. The guest did not reach the running state on Xiaomi 12, so the privacy screen was not reached"
+    },
+    {
       "package": "com.tencent.mm",
       "name": "微信",
       "category": "聊天社交",
@@ -2478,23 +2497,6 @@
       "alias": "",
       "versionCode": "158000",
       "sha256": "85f0d6e08fafe663860745beee3366015f7eea620ba37431f26f252937c17f02",
-      "results": {
-        "mi17": "PENDING",
-        "pad": "PENDING",
-        "mi12": "PENDING"
-      }
-    },
-    {
-      "package": "com.sieredu.freetiku",
-      "name": "斯尔题库",
-      "category": "学习教育",
-      "categoryEn": "Education",
-      "version": "1.13.0",
-      "icon": "assets/icons/com.sieredu.freetiku.png",
-      "iconKind": "declared-bitmap",
-      "alias": "",
-      "versionCode": "278",
-      "sha256": "d478414fe51c3fb8d2cef9dd077d8d5e053f63ad6f29c02474094befdfd1372c",
       "results": {
         "mi17": "PENDING",
         "pad": "PENDING",
