@@ -838,6 +838,25 @@
       "mainScreenEn": "All three accepted the privacy notice and reached the park home with services, news and events after selecting the same park."
     },
     {
+      "package": "com.dmooo.resumeone",
+      "name": "简历制作",
+      "category": "效率办公",
+      "categoryEn": "Productivity",
+      "version": "3.4.7",
+      "icon": "assets/icons/com.dmooo.resumeone.png",
+      "iconKind": "declared-bitmap",
+      "alias": "",
+      "versionCode": "347",
+      "sha256": "64360933a165c4830b8dc6d681506208ba5ddf290de7f26a8dc9eb37a99a8b4a",
+      "results": {
+        "mi17": "LOGIN_REQUIRED",
+        "pad": "LOGIN_REQUIRED",
+        "mi12": "LOGIN_REQUIRED"
+      },
+      "mainScreen": "三机点击隐私协议后均进入仅显示“小米登录”的界面，未见游客入口，未核实简历编辑首页。保留 APK",
+      "mainScreenEn": "After consent all three devices only showed Xiaomi sign-in, with no visible guest entry. The resume editor was unverified."
+    },
+    {
       "package": "com.tencent.mm",
       "name": "微信",
       "category": "聊天社交",
@@ -2259,23 +2278,6 @@
       "alias": "",
       "versionCode": "1948",
       "sha256": "725a1e8fcaaa5c6b340b2b4bbc848ac4dd95a27650d5dbde2c4a1f79ee0631e6",
-      "results": {
-        "mi17": "PENDING",
-        "pad": "PENDING",
-        "mi12": "PENDING"
-      }
-    },
-    {
-      "package": "com.dmooo.resumeone",
-      "name": "简历制作",
-      "category": "效率办公",
-      "categoryEn": "Productivity",
-      "version": "3.4.7",
-      "icon": "assets/icons/com.dmooo.resumeone.png",
-      "iconKind": "declared-bitmap",
-      "alias": "",
-      "versionCode": "347",
-      "sha256": "64360933a165c4830b8dc6d681506208ba5ddf290de7f26a8dc9eb37a99a8b4a",
       "results": {
         "mi17": "PENDING",
         "pad": "PENDING",
