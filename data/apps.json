@@ -325,6 +325,25 @@
       "mainScreenEn": "All three accepted the policy and reached the release introduction. After tapping Try now, Xiaomi 17 returned to the previous app. The Pad and Xiaomi 12 reported ready processes but captures were black, so Home remained unverified."
     },
     {
+      "package": "com.android.lysq",
+      "name": "录音神器转文字助手",
+      "category": "实用工具",
+      "categoryEn": "Utilities",
+      "version": "2.1.16",
+      "icon": "assets/icons/com.android.lysq.png",
+      "iconKind": "declared-bitmap",
+      "alias": "",
+      "versionCode": "99",
+      "sha256": "33bac5ec82d3276c8a1c1821285efe3dfeb95f2f0f2411a7ac312212bd5f902d",
+      "results": {
+        "mi17": "LAUNCH_FAILED",
+        "pad": "LAUNCH_FAILED",
+        "mi12": "LAUNCH_FAILED"
+      },
+      "mainScreen": "三机导入成功，启动窗口结束时均无主进程，未能操作协议或确认首页。小米 17 回执明确记录目标进程 Java 异常；平板和小米 12 启动未就绪，未据此推定同一原因",
+      "mainScreenEn": "Installed on all three devices. No primary process remained ready at the end of launch, so consent and Home were unverified. Xiaomi 17 reported a Java exception; the other two devices timed out without a confirmed cause."
+    },
+    {
       "package": "com.tencent.mm",
       "name": "微信",
       "category": "聊天社交",
@@ -2851,23 +2870,6 @@
       "alias": "",
       "versionCode": "1160",
       "sha256": "04ecefef5aa4ae37a708c84d179ec4cd21315567ec626216e6f7df72b84f32cc",
-      "results": {
-        "mi17": "PENDING",
-        "pad": "PENDING",
-        "mi12": "PENDING"
-      }
-    },
-    {
-      "package": "com.android.lysq",
-      "name": "录音神器转文字助手",
-      "category": "实用工具",
-      "categoryEn": "Utilities",
-      "version": "2.1.16",
-      "icon": "assets/icons/com.android.lysq.png",
-      "iconKind": "declared-bitmap",
-      "alias": "",
-      "versionCode": "99",
-      "sha256": "33bac5ec82d3276c8a1c1821285efe3dfeb95f2f0f2411a7ac312212bd5f902d",
       "results": {
         "mi17": "PENDING",
         "pad": "PENDING",
