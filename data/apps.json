@@ -1826,6 +1826,25 @@
       "mainScreenEn": "All three accepted the privacy notice and reached phone verification sign-in, with no visible guest entry."
     },
     {
+      "package": "com.pandavisa",
+      "name": "熊猫签证",
+      "category": "旅行交通",
+      "categoryEn": "Travel",
+      "version": "3.22.5",
+      "icon": "assets/icons/com.pandavisa.png",
+      "iconKind": "declared-bitmap",
+      "alias": "",
+      "versionCode": "912",
+      "sha256": "682cac3d2c30543eca0a3ea5c84133c81d66f4665909325ba70a3baffc746282",
+      "results": {
+        "mi17": "HOME_UNVERIFIED",
+        "pad": "HOME_UNVERIFIED",
+        "mi12": "HOME_UNVERIFIED"
+      },
+      "mainScreen": "三机同意协议，完成引导并在测试空间选择北京。均显示签证页搜索与底部导航，页面内容为空且横幅显示暂无图片，未核实完整首页。保留 APK",
+      "mainScreenEn": "All three accepted consent, completed onboarding and chose Beijing. Search and navigation rendered, but no visa content loaded."
+    },
+    {
       "package": "com.tencent.mm",
       "name": "微信",
       "category": "聊天社交",
@@ -3009,23 +3028,6 @@
       "alias": "Ctrip",
       "versionCode": "2118",
       "sha256": "06a7b38eceea83bf27e428d24185ca875197976666cb0519352b1b41797cbbb6",
-      "results": {
-        "mi17": "PENDING",
-        "pad": "PENDING",
-        "mi12": "PENDING"
-      }
-    },
-    {
-      "package": "com.pandavisa",
-      "name": "熊猫签证",
-      "category": "旅行交通",
-      "categoryEn": "Travel",
-      "version": "3.22.5",
-      "icon": "assets/icons/com.pandavisa.png",
-      "iconKind": "declared-bitmap",
-      "alias": "",
-      "versionCode": "912",
-      "sha256": "682cac3d2c30543eca0a3ea5c84133c81d66f4665909325ba70a3baffc746282",
       "results": {
         "mi17": "PENDING",
         "pad": "PENDING",
