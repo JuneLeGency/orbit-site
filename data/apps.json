@@ -2168,6 +2168,25 @@
       "mainScreenEn": "The guest did not reach the running state on Xiaomi 17. The Pad and Xiaomi 12 showed black screens after process readiness, with neither consent nor home visible. No matching system ANR event was found"
     },
     {
+      "package": "com.sohu.sohuvideo",
+      "name": "搜狐视频",
+      "category": "影音视听",
+      "categoryEn": "Audio & video",
+      "version": "10.2.71",
+      "icon": "assets/icons/com.sohu.sohuvideo.png",
+      "iconKind": "adaptive-bitmap-fallback",
+      "alias": "",
+      "versionCode": "10002071",
+      "sha256": "66c6ad0cf879e437d80d0a696325bdab159d3497f4241101b76c52e8cea505f4",
+      "results": {
+        "mi17": "PASS",
+        "pad": "PASS",
+        "mi12": "PASS"
+      },
+      "mainScreen": "搜狐视频观看主界面，显示关注流、频道和视频卡片",
+      "mainScreenEn": "Sohu Video viewing home with the following feed, channels, and video cards"
+    },
+    {
       "package": "com.tencent.mm",
       "name": "微信",
       "category": "聊天社交",
@@ -2399,23 +2418,6 @@
       "alias": "",
       "versionCode": "400501",
       "sha256": "d3ec0346443681fc40cae5d91d29b2de0fc3371b46d2ca8130405caffa0e27c0",
-      "results": {
-        "mi17": "PENDING",
-        "pad": "PENDING",
-        "mi12": "PENDING"
-      }
-    },
-    {
-      "package": "com.sohu.sohuvideo",
-      "name": "搜狐视频",
-      "category": "影音视听",
-      "categoryEn": "Audio & video",
-      "version": "10.2.71",
-      "icon": "assets/icons/com.sohu.sohuvideo.png",
-      "iconKind": "adaptive-bitmap-fallback",
-      "alias": "",
-      "versionCode": "10002071",
-      "sha256": "66c6ad0cf879e437d80d0a696325bdab159d3497f4241101b76c52e8cea505f4",
       "results": {
         "mi17": "PENDING",
         "pad": "PENDING",
