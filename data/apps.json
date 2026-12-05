@@ -895,6 +895,25 @@
       "mainScreenEn": "Pad and Xiaomi 12 accepted consent and reached the Recommendations home screen. Xiaomi 17 had no ready primary process before consent."
     },
     {
+      "package": "com.duyao.poisonnovel",
+      "name": "火星小说",
+      "category": "图书阅读",
+      "categoryEn": "Reading",
+      "version": "2.7.9",
+      "icon": "assets/icons/com.duyao.poisonnovel.png",
+      "iconKind": "declared-bitmap",
+      "alias": "",
+      "versionCode": "279",
+      "sha256": "48e86d91a5d77397bae084e80429bde1a77c1c7e7193541374d2ae665c038155",
+      "results": {
+        "mi17": "PASS",
+        "pad": "HOME_UNVERIFIED",
+        "mi12": "PASS"
+      },
+      "mainScreen": "三机均点击隐私协议。小米 17 和小米 12 选择暂不登录并关闭引导后看到书城首页。平板横屏促销弹窗被裁切，未发现可操作的暂不登录入口，首页未核实。保留 APK",
+      "mainScreenEn": "All three accepted consent. Both phones reached the bookstore without signing in. The tablet promotion was clipped and no guest control was visible."
+    },
+    {
       "package": "com.tencent.mm",
       "name": "微信",
       "category": "聊天社交",
@@ -2384,23 +2403,6 @@
       "alias": "",
       "versionCode": "277",
       "sha256": "13c549c850aefa4cd55b72b72afd08751965e091126890151796f97d3f56588d",
-      "results": {
-        "mi17": "PENDING",
-        "pad": "PENDING",
-        "mi12": "PENDING"
-      }
-    },
-    {
-      "package": "com.duyao.poisonnovel",
-      "name": "火星小说",
-      "category": "图书阅读",
-      "categoryEn": "Reading",
-      "version": "2.7.9",
-      "icon": "assets/icons/com.duyao.poisonnovel.png",
-      "iconKind": "declared-bitmap",
-      "alias": "",
-      "versionCode": "279",
-      "sha256": "48e86d91a5d77397bae084e80429bde1a77c1c7e7193541374d2ae665c038155",
       "results": {
         "mi17": "PENDING",
         "pad": "PENDING",
