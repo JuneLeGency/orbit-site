@@ -2339,6 +2339,25 @@
       "mainScreenEn": "Xiaomi 17 and Xiaomi 12 reached the news home after consent and closing the promotional popup. The Pad returned to host settings after consent and the app home was not verified"
     },
     {
+      "package": "com.tencent.map",
+      "name": "腾讯地图",
+      "category": "旅行交通",
+      "categoryEn": "Travel",
+      "version": "11.6.0",
+      "icon": "assets/icons/com.tencent.map.png",
+      "iconKind": "declared-bitmap",
+      "alias": "",
+      "versionCode": "5994",
+      "sha256": "c6cf20e98640a20b6f61a1336193cd2c90eba2b76380e7dceb1b13d255bdaf6f",
+      "results": {
+        "mi17": "PASS",
+        "pad": "PASS",
+        "mi12": "PASS"
+      },
+      "mainScreen": "腾讯地图首页，显示地图、地点搜索、出行入口和底部导航",
+      "mainScreenEn": "Tencent Maps home with the map, place search, travel controls, and bottom navigation"
+    },
+    {
       "package": "com.tencent.mm",
       "name": "微信",
       "category": "聊天社交",
@@ -3131,23 +3150,6 @@
       "alias": "",
       "versionCode": "473",
       "sha256": "37befe5fe93b461d4af89be5a305c9521978adf7b412769b7603da39370e601c",
-      "results": {
-        "mi17": "PENDING",
-        "pad": "PENDING",
-        "mi12": "PENDING"
-      }
-    },
-    {
-      "package": "com.tencent.map",
-      "name": "腾讯地图",
-      "category": "旅行交通",
-      "categoryEn": "Travel",
-      "version": "11.6.0",
-      "icon": "assets/icons/com.tencent.map.png",
-      "iconKind": "declared-bitmap",
-      "alias": "",
-      "versionCode": "5994",
-      "sha256": "c6cf20e98640a20b6f61a1336193cd2c90eba2b76380e7dceb1b13d255bdaf6f",
       "results": {
         "mi17": "PENDING",
         "pad": "PENDING",
