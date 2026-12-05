@@ -1,4 +1,4 @@
-"""Public capability families, curated from Orbit's capability-channel matrix (2026-12-02).
+"""Public capability families, curated from Orbit's capability-channel matrix (2026-12-05).
 Columns in each row follow the channel order below. Y=available, P=partial,
 N=no direct interface, U=not established in the inventory. Evidence is row-scoped.
 """
@@ -14,20 +14,23 @@ CONNECT = ("fn", "shell", "http", "stdio", "desktop", "adb")
 # zh, en, support, example identifiers, Chinese and English scope/evidence
 RUNTIME_ROWS = [
  ("能力发现与空间列表","Capabilities & space inventory","YYYYYYPY","runtime.capabilities · users","列表包含空间内的安装数量。桌面可经 agent-call 查询完整能力。","Spaces report their installed app count. The host CLI can request full capabilities via agent-call."),
- ("应用搜索、分页与状态","App search, paging & status","YYYYYYYY","agent-apps · agent-status","设备验证了分页、偏移及已安装和未安装对照。桌面高级查询经 Socket。","Device checks cover offsets, paging and installed/absent controls. Advanced host queries use the socket."),
- ("创建与删除空间","Create & delete spaces","NYYYYYYY","create-user · delete-user","同签名 AIDL 在隔离空间完成创建、安装和清理。","A signed AIDL client created, populated and removed a test space."),
+ ("应用搜索、分页与状态","App search, paging & status","YYYYYYYY","agent-apps · agent-status","真机验证分页、偏移与安装状态。桌面高级查询经 Socket。","Device checks covered paging, offsets and installation state. Advanced host queries use the socket."),
+ ("跨空间 App 实例搜索","Cross-space app instance search","YYYYYYYY","search_apps · agent_apps_search · searchApps · --virtual-only","按应用名、包名或片段返回物理及虚拟实例，虚拟实例保留空间 ID。只查虚拟空间时明确回报未搜索物理目录。","Search by app name, package or substring. Results retain each virtual space ID. Virtual-only requests explicitly report that the physical catalog was skipped."),
+ ("创建与删除空间","Create & delete spaces","NYYYYYYY","create-user · delete-user","设备 CLI、Socket 和两条 MCP 路径实测创建与删除。错误参数拒绝后独立核对空间列表。","Device CLI, Socket and both MCP routes created and deleted a test space. An independent inventory confirmed that rejected requests left spaces intact."),
  ("克隆、卸载与清除应用数据","Clone, uninstall & clear app data","NYYYYYYY","runtime.apps.clone","受 Runtime 变更开关和目标空间约束。已验证分身安装与卸载。","Requires runtime mutations and a target space. Installation and uninstall were device-tested."),
- ("安装 APK 与拆分包","Install APKs & split packages","NPPPYYYP","install-apk · installApk","ADB 验证了拆分包；AIDL 使用单 APK 文件描述符。MCP 可克隆已安装应用。AppFunctions 使用单 APK URI。","Split APKs were tested over ADB. AIDL takes one APK descriptor. MCP supports cloning an installed app. AppFunctions takes a single APK URI."),
- ("启动、停止、重启与等待","Launch, stop, restart & wait","PYYYYYYY","agent-launch · agent-wait","内置工具可启动分身。MCP 启动使用 Orbit 设置中的显示模式。","The built-in tool can launch a clone. MCP launches honor the configured display mode."),
- ("显示状态与主屏接管","Display state & handoff","PYYYYYYY","agent-display-context","显示回执区分独立显示与主屏。固定画布、原生画中画等模式有独立测试记录。","Receipts distinguish dedicated displays from the main screen. Fixed canvas and native PiP have separate device runs."),
- ("界面树、截图与元素标注","UI tree, screenshots & SoM","YYYYYYYY","openArtifact · resources/read","在同一快照上比较过树、截图和标注图的字节。AppFunctions 分块读取已装配，系统调用待验。","Tree, screen and marked-view bytes were compared for the same snapshot. Platform execution of AppFunctions chunked reads is pending."),
+ ("从文件或字节安装 APK","Install APKs from files or bytes","NYNNYYYN","install-apk · install-apk-set","设备 CLI 流、同签名 AIDL 文件描述符和 ADB 已实测资源、ABI、动态功能分包，并独立启动读回。","Device CLI streaming, signed AIDL descriptors and ADB were tested with resource, ABI and feature splits. Each installation was checked by launching the app."),
+ ("从 Android URI 安装 APK","Install APKs from Android content URIs","NNYYYYYY","agent_app_install_uri · install-apk-uri · installApkSet","五条外部路径验证了完整授权、缺少授权和撤权。AppFunctions 直接安装三类分包并读回资源或 JNI。","Five external routes verified complete, missing and revoked grants. AppFunctions directly installed three split types and verified resources or JNI."),
+ ("启动、停止、重启与等待","Launch, stop, restart & wait","PYYYYYYY","agent-launch · agent-restart · agent-wait","CLI 可按次选显示模式、伴随预览和接管策略；MCP 使用宿主设置。错参保留原 PID，显式重启核对新 PID。","CLI can select a display mode, companion preview and handoff strategy per launch. MCP uses host settings. Invalid requests preserved the running PID; an explicit restart produced a new one."),
+ ("显示状态与主屏接管","Display state & handoff","PYYYYYYY","agent-display-context · takeover · resume-ai","接管时暂停 Agent 写入。真机验证原生任务迁移到主屏后返还；平板也复验了伴随、悬浮和固定画布的全屏导航。","Handoff pauses agent writes. Device tests verified task migration to the main screen and back, plus fullscreen navigation from companion, floating and fixed-canvas modes on a tablet."),
+ ("界面树、截图与元素标注","UI tree, screenshots & SoM","YYYYYYYY","openArtifact · resources/read · readUiArtifact","五条通道读取同一快照的三类工件，字节摘要一致。API 36 AppFunctions 真机分块读取通过。","Five routes returned matching digests for all three artifacts of one snapshot. Chunked AppFunctions reads passed on API 36 hardware."),
  ("精确查找控件","Exact element lookup","YYYYYYYY","agent-find · agent_ui_find · findUi","同名按钮返回两个候选；会话过期时拒绝。五条外部通道及 AIDL 有真机记录。","Duplicate labels returned two candidates; stale sessions were rejected. Verified on five external routes and AIDL."),
- ("点击、输入、滚动与返回","Click, type, scroll & navigate","YYYYYYYY","agent-ui-click · actUiGuarded","动作绑定快照。真机验证过点击后读回，以及过期显示会话拒绝。","Actions bind to a snapshot. Device tests confirmed click readback and stale display rejection."),
- ("执行追踪","Execution diagnostics","PNYYYYYN","diagnostics.recent","内置 Agent 可见工具回执，桌面通过 agent-call 读取近期诊断。","The agent sees tool receipts. The host can query recent diagnostics via agent-call."),
+ ("点击、输入、滚动与返回","Click, type, scroll & navigate","YYYYYYYY","agent-ui-click · submit_ime · actUiGuarded","原生画中画下五路验证坐标点击、滑动和文本读回。前台实际键盘与公布提交动作的 PiP 编辑器各有五路回调。","Five routes verified coordinate taps, swipes and text readback in native PiP. All five also triggered editor callbacks with a visible foreground keyboard and in a PiP editor that exposes submission."),
+ ("执行追踪","Execution diagnostics","PNYYYYYN","diagnostics.recent · agent-diagnostics-recent","CLI 与 MCP 按 traceId 读回脱敏诊断。未知过滤字段明确拒绝。","CLI and MCP can read redacted diagnostics by trace ID. Unknown filter fields are rejected."),
  ("分身进程内存","Virtual process memory","PNYYPNYN","orbit_agent.sh memory","独立插件经 MCP 或专用 CLI 提供 24 项操作，范围限于获准的分身进程。","The separate plugin exposes 24 operations via MCP or its dedicated CLI, scoped to authorized guest processes."),
  ("实体 App 观察与操作","Physical app inspection & control","YNNNNNPN","orbit_app · android-a11y-cli","需要单独的主屏授权。Debug 会话入口可调用实体工具。真机已验证跨屏采集。","Main-screen access has separate consent. Debug sessions can call physical tools. Cross-screen collection was device-tested."),
  ("运行、界面与显示设置","Runtime, UI & display settings","PPPPPPYP","agent-runtime-set · agent-display-set","桌面能读写开关；其他入口以查询为主。测试覆盖通道单独停用与恢复。","The host CLI reads and writes switches. Other routes mainly query them. Device tests cover disabling and restoring individual routes."),
- ("宿主设置、模型与草稿","Host settings, models & drafts","PNNNNNPN","host-open · host-models · host-draft-model","宿主内部接口提供状态投影与页面导航。Release 支持指定草稿写入；全局模型写入仍有缺口。","Internal host interfaces expose status and navigation. Release supports targeted draft writes. Global model writes remain incomplete."),
+ ("宿主设置、模型与草稿","Host settings, models & drafts","PNNNNNPN","host-open · host-model-default-set · host-draft-model","桌面具备设置页直达、默认模型组选择和清空，以及指定草稿操作。","The host CLI opens settings, sets or clears default model groups and operates on targeted drafts."),
+ ("宿主连接状态与 Agent 策略","Host connection status & agent policies","NNNNNNYN","host-connections · host-connection-policy-set","CLI 公布 20 个可写连接策略键和三个等级。签名包逐键验证当前值回执，并切换、恢复 NFC 读取策略。Android 权限及凭据仍经各自设置管理。","The CLI lists 20 writable connection policy keys and three levels. A signed build checked current-value receipts for every key and changed and restored the NFC read policy. Android permissions and credentials use their respective settings."),
 ]
 CONNECT_ROWS = [
  ("SIM 与本机号码","SIMs & device phone number","YYNNNN","phone_connection · android-phone","单活动 SIM 已真机核对。多活动 SIM 和系统无号码场景待验。","Single active SIM verified on device. Multiple active SIMs and unavailable numbers remain pending."),
@@ -63,7 +66,7 @@ LEVELS = {
     "live": ("真实业务验证", "Live flow tested"),
 }
 ROW_LEVEL = {
-    "Apps & host": ["device"] * 15,
+    "Apps & host": ["device"] * 18,
     "System & session connectors": [
         "device", "live", "live", "device", "device", "device", "device", "device",
         "device", "device", "device", "device", "contract", "live", "contract", "live", "device",
