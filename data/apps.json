@@ -2396,6 +2396,25 @@
       "mainScreenEn": "Tianyancha home with company search, lookup tools, and news"
     },
     {
+      "package": "com.tipsoon.android",
+      "name": "简讯",
+      "category": "娱乐消遣",
+      "categoryEn": "Entertainment",
+      "version": "5.0.73",
+      "icon": "assets/icons/com.tipsoon.android.png",
+      "iconKind": "declared-bitmap",
+      "alias": "",
+      "versionCode": "712",
+      "sha256": "6a6b0358c6cf79c03b23801522f7a0045791af19c9faef1b8ec3042e349d9e10",
+      "results": {
+        "mi17": "PASS",
+        "pad": "PASS",
+        "mi12": "PASS"
+      },
+      "mainScreen": "简讯首页，显示随机 10 篇、语音版和我的入口",
+      "mainScreenEn": "Tipsoon home with Random 10 articles, audio, and profile controls"
+    },
+    {
       "package": "com.tencent.mm",
       "name": "微信",
       "category": "聊天社交",
@@ -2712,23 +2731,6 @@
       "alias": "",
       "versionCode": "25900",
       "sha256": "cd9cb306b862418f0267699a14777813c2a96efc7505c0333810452f57d2e403",
-      "results": {
-        "mi17": "PENDING",
-        "pad": "PENDING",
-        "mi12": "PENDING"
-      }
-    },
-    {
-      "package": "com.tipsoon.android",
-      "name": "简讯",
-      "category": "娱乐消遣",
-      "categoryEn": "Entertainment",
-      "version": "5.0.73",
-      "icon": "assets/icons/com.tipsoon.android.png",
-      "iconKind": "declared-bitmap",
-      "alias": "",
-      "versionCode": "712",
-      "sha256": "6a6b0358c6cf79c03b23801522f7a0045791af19c9faef1b8ec3042e349d9e10",
       "results": {
         "mi17": "PENDING",
         "pad": "PENDING",
