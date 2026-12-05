@@ -1560,6 +1560,25 @@
       "mainScreenEn": "All three reached Home with search, categories and nearby stores after consent."
     },
     {
+      "package": "com.jkydt.app",
+      "name": "驾考无忧",
+      "category": "学习教育",
+      "categoryEn": "Education",
+      "version": "10.0.1",
+      "icon": "assets/icons/com.jkydt.app.png",
+      "iconKind": "declared-bitmap",
+      "alias": "",
+      "versionCode": "321",
+      "sha256": "9a4e8c64a1cfafd2e9922e0a84fdcd3a4375a210286d68d1904f4f14f56d9f89",
+      "results": {
+        "mi17": "PASS",
+        "pad": "PASS",
+        "mi12": "HOME_UNVERIFIED"
+      },
+      "mainScreen": "三机同意隐私协议并选择北京。小米 17 和平板关闭弹窗后确认考试首页；小米 12 曾在弹窗后方显示考试首页，关闭流程中离开应用，未核实无遮挡首页。保留 APK",
+      "mainScreenEn": "All three accepted consent and selected Beijing. Xiaomi 17 and Pad reached the unobscured exam home. Xiaomi 12 showed Home behind a prompt, then left the app before an unobscured capture."
+    },
+    {
       "package": "com.tencent.mm",
       "name": "微信",
       "category": "聊天社交",
@@ -2080,23 +2099,6 @@
       "alias": "",
       "versionCode": "330",
       "sha256": "6355d84f42629545e4fd05451f85c3c332d512cd393595fdfab3312b40c42182",
-      "results": {
-        "mi17": "PENDING",
-        "pad": "PENDING",
-        "mi12": "PENDING"
-      }
-    },
-    {
-      "package": "com.jkydt.app",
-      "name": "驾考无忧",
-      "category": "学习教育",
-      "categoryEn": "Education",
-      "version": "10.0.1",
-      "icon": "assets/icons/com.jkydt.app.png",
-      "iconKind": "declared-bitmap",
-      "alias": "",
-      "versionCode": "321",
-      "sha256": "9a4e8c64a1cfafd2e9922e0a84fdcd3a4375a210286d68d1904f4f14f56d9f89",
       "results": {
         "mi17": "PENDING",
         "pad": "PENDING",
