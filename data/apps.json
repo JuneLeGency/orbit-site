@@ -1541,6 +1541,25 @@
       "mainScreenEn": "Xiaomi 17 showed Orbit settings. Pad and Xiaomi 12 remained on the splash screen in both captures. Consent and Home were unverified."
     },
     {
+      "package": "com.jingdong.pdj",
+      "name": "京东到家",
+      "category": "居家生活",
+      "categoryEn": "Lifestyle",
+      "version": "15.10.50",
+      "icon": "assets/icons/com.jingdong.pdj.png",
+      "iconKind": "declared-bitmap",
+      "alias": "",
+      "versionCode": "8500030",
+      "sha256": "13857102a3da8bc57039eec01c832d545b002296521b6fdd2fff0171f11356b8",
+      "results": {
+        "mi17": "PASS",
+        "pad": "PASS",
+        "mi12": "PASS"
+      },
+      "mainScreen": "三机同意隐私协议后进入显示搜索、品类及附近店铺的首页",
+      "mainScreenEn": "All three reached Home with search, categories and nearby stores after consent."
+    },
+    {
       "package": "com.tencent.mm",
       "name": "微信",
       "category": "聊天社交",
@@ -2316,23 +2335,6 @@
       "alias": "",
       "versionCode": "933",
       "sha256": "2f532ef39b8d6b8760d3fa5f47a0db15910d576672e5d848d12d9c9b236ff7bf",
-      "results": {
-        "mi17": "PENDING",
-        "pad": "PENDING",
-        "mi12": "PENDING"
-      }
-    },
-    {
-      "package": "com.jingdong.pdj",
-      "name": "京东到家",
-      "category": "居家生活",
-      "categoryEn": "Lifestyle",
-      "version": "15.10.50",
-      "icon": "assets/icons/com.jingdong.pdj.png",
-      "iconKind": "declared-bitmap",
-      "alias": "",
-      "versionCode": "8500030",
-      "sha256": "13857102a3da8bc57039eec01c832d545b002296521b6fdd2fff0171f11356b8",
       "results": {
         "mi17": "PENDING",
         "pad": "PENDING",
