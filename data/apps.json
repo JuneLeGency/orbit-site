@@ -2320,6 +2320,25 @@
       "mainScreenEn": "All three rendered home content after consent, but a V2.4.0 update dialog covered it and offered only Update Now. An interactive home screen was not verified for this sample"
     },
     {
+      "package": "com.syey.jinrikk",
+      "name": "今日看看极速版",
+      "category": "新闻资讯",
+      "categoryEn": "News",
+      "version": "6.3.6",
+      "icon": "assets/icons/com.syey.jinrikk.png",
+      "iconKind": "declared-bitmap",
+      "alias": "",
+      "versionCode": "204",
+      "sha256": "ae752ebd1825e1de4a9cc7b90d49a23bfaa6cf59648a0a2e2365b4b79d1e41a9",
+      "results": {
+        "mi17": "PASS",
+        "pad": "HOME_NOT_REACHED",
+        "mi12": "PASS"
+      },
+      "mainScreen": "小米 17 和小米 12 同意协议并关闭新人红包提示后进入资讯首页。小米平板同意后回到宿主设置页，未确认应用首页",
+      "mainScreenEn": "Xiaomi 17 and Xiaomi 12 reached the news home after consent and closing the promotional popup. The Pad returned to host settings after consent and the app home was not verified"
+    },
+    {
       "package": "com.tencent.mm",
       "name": "微信",
       "category": "聊天社交",
@@ -2823,23 +2842,6 @@
       "alias": "",
       "versionCode": "673",
       "sha256": "24d586b1b245071ea625d94e6e3180c797283089c199c57dafe955c3dc0c5f1b",
-      "results": {
-        "mi17": "PENDING",
-        "pad": "PENDING",
-        "mi12": "PENDING"
-      }
-    },
-    {
-      "package": "com.syey.jinrikk",
-      "name": "今日看看极速版",
-      "category": "新闻资讯",
-      "categoryEn": "News",
-      "version": "6.3.6",
-      "icon": "assets/icons/com.syey.jinrikk.png",
-      "iconKind": "declared-bitmap",
-      "alias": "",
-      "versionCode": "204",
-      "sha256": "ae752ebd1825e1de4a9cc7b90d49a23bfaa6cf59648a0a2e2365b4b79d1e41a9",
       "results": {
         "mi17": "PENDING",
         "pad": "PENDING",
