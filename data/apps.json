@@ -1389,6 +1389,25 @@
       "mainScreenEn": "All three installations succeeded, but no primary process remained ready at the end of launch. Consent and Home were unverified."
     },
     {
+      "package": "com.iflytek.inputmethod",
+      "name": "讯飞输入法",
+      "category": "实用工具",
+      "categoryEn": "Utilities",
+      "version": "15.0.26",
+      "icon": "assets/icons/com.iflytek.inputmethod.png",
+      "iconKind": "declared-bitmap",
+      "alias": "iFly Keyboard",
+      "versionCode": "15912",
+      "sha256": "3f9083e4cd8fccaf1a86444a422b8fdd73c30324d996925c7347d71aaab290de",
+      "results": {
+        "mi17": "HOME_NOT_REACHED",
+        "pad": "HOME_NOT_REACHED",
+        "mi12": "HOME_NOT_REACHED"
+      },
+      "mainScreen": "三台均到达要求在系统设置勾选并启用讯飞输入法的引导页。本轮未改变设备输入法，未取得协议点击及首页证据，保留 APK",
+      "mainScreenEn": "All three reached the system keyboard setup prompt. No device keyboard settings were changed; consent and Home were unverified."
+    },
+    {
       "package": "com.tencent.mm",
       "name": "微信",
       "category": "聊天社交",
@@ -3133,23 +3152,6 @@
       "alias": "",
       "versionCode": "36",
       "sha256": "1d7a6422af523e569e06e79f9f3589e14799964dd2eaaf35410330940af134ea",
-      "results": {
-        "mi17": "PENDING",
-        "pad": "PENDING",
-        "mi12": "PENDING"
-      }
-    },
-    {
-      "package": "com.iflytek.inputmethod",
-      "name": "讯飞输入法",
-      "category": "实用工具",
-      "categoryEn": "Utilities",
-      "version": "15.0.26",
-      "icon": "assets/icons/com.iflytek.inputmethod.png",
-      "iconKind": "declared-bitmap",
-      "alias": "iFly Keyboard",
-      "versionCode": "15912",
-      "sha256": "3f9083e4cd8fccaf1a86444a422b8fdd73c30324d996925c7347d71aaab290de",
       "results": {
         "mi17": "PENDING",
         "pad": "PENDING",
