@@ -43,7 +43,7 @@ Three clips and GIFs were added on 2026-10-31: Weibo small-window control, Weibo
 
 ## Compatibility catalog
 
-`python3 scripts/compatibility.py` builds the Chinese/English full reports. The homepage imports its four-dimension overview and icon teaser. `data/apps.json` holds 178 fixed-corpus entries and separate phone r44/tablet r51 historical observations; later targeted notes never rewrite batch counts. All 335 original record hashes and classifications were checked. `data/native-checks.json` contains only sanitized IDs, titles, categories and verdicts from the fixed 2026-10-29 de35/Probe 1a078569 run.
+`python3 scripts/compatibility.py` builds the Chinese/English full reports. The homepage imports its four-dimension overview and icon teaser. `data/apps.json` contains the 176-app three-device baseline. `data/startup-retest.json` contains the December 7 two-device follow-up for 30 apps on later host candidates. `data/native-checks.json` contains only sanitized IDs, titles, categories and verdicts from the fixed 2026-10-29 de35/Probe 1a078569 run.
 
 Native-related counts use explicit ID prefixes: SYSCALL, NATIVE, LIBC, LINKER, XVIEW. The 48-check subset has 31 passes and is not a count of independent features. Full baseline: 58 PASS, 9 FAIL, 7 INCONCLUSIVE, 2 NOT_SUPPORTED, 1 INFO. Specialized historical suites stay separate. Icons are original APK resources extracted from the archived report; their provenance kinds are retained.
 

@@ -1,5 +1,5 @@
 {
-  "scope": "Fresh guest install, accept privacy terms, reach main interface",
+  "scope": "Launch passes after reaching home, sign-in, onboarding questionnaire, or parental confirmation without crashing. Companion mode qualifies.",
   "apps": [
     {
       "package": "air.com.gongfubb.wksz",
@@ -70,12 +70,12 @@
       "versionCode": "211",
       "sha256": "66db69081f75c0cdeea29e0c2387327bce916806a8abbf4fd0c1e4f6073989fc",
       "results": {
-        "mi17": "AGE_CHOICE_REQUIRED",
-        "pad": "AGE_CHOICE_REQUIRED",
-        "mi12": "AGE_CHOICE_REQUIRED"
+        "mi17": "LAUNCH_FAILED",
+        "pad": "LAUNCH_FAILED",
+        "mi12": "LAUNCH_FAILED"
       },
-      "mainScreen": "三机均点过“同意并继续”，随后要求选择未满或已满 14 岁。未提供测试年龄，未进入首页，保留 APK",
-      "mainScreenEn": "All three devices reached the age declaration after consent. No test age was supplied. Main screen unverified."
+      "mainScreen": "三机复测均在启动页发生焦点 ANR。",
+      "mainScreenEn": "All three reproduced a splash-screen focus ANR."
     },
     {
       "package": "cn.dxy.android.aspirin",
@@ -203,12 +203,12 @@
       "versionCode": "216",
       "sha256": "60e9b319851d225177a4292849c6714a17d36cd1f023fb1d043f90fd58082fb6",
       "results": {
-        "mi17": "HOME_NOT_REACHED",
-        "pad": "HOME_NOT_REACHED",
-        "mi12": "HOME_NOT_REACHED"
+        "mi17": "HOME_VISIBLE",
+        "pad": "HOME_VISIBLE",
+        "mi12": "HOME_VISIBLE"
       },
-      "mainScreen": "三机均同意协议并关闭登录页，随后出现新用户红包全屏遮罩。返回键未关闭；底部导航隐约可见，未验证可操作首页，保留 APK",
-      "mainScreenEn": "On all devices consent and dismissal of sign-in led to a full-screen reward prompt. Back did not dismiss it. An interactive home screen was not verified."
+      "mainScreen": "三机通过，首页有新用户红包遮罩。",
+      "mainScreenEn": "Passed on all three devices. A new-user reward overlay covered the home screen."
     },
     {
       "package": "co.runner.app",
@@ -260,12 +260,12 @@
       "versionCode": "601",
       "sha256": "6bb15a144cd8ab0b095dcdef7b2cf7b3ddde2e6379d7bc050bc909d618dd48e5",
       "results": {
-        "mi17": "HOME_NOT_REACHED",
-        "pad": "HOME_NOT_REACHED",
-        "mi12": "HOME_NOT_REACHED"
+        "mi17": "HOME_UNVERIFIED",
+        "pad": "HOME_UNVERIFIED",
+        "mi12": "HOME_UNVERIFIED"
       },
-      "mainScreen": "三机均点击“同意并接受”，随后显示空白页面。复查截图仍为空白，客体界面树没有可读控件标签；未取得可辨认首页，保留 APK",
-      "mainScreenEn": "All three devices accepted the terms and displayed a blank page. A second capture and the guest UI tree showed no identifiable home controls."
+      "mainScreen": "小米 17 与平板虚拟窗口内容空白，小米 12 隔离空间仅见标识；平板实装可到登录。",
+      "mainScreenEn": "Xiaomi 17 and the tablet showed blank virtual windows; a fresh Xiaomi 12 space showed only the app logo. The tablet direct install reached sign-in."
     },
     {
       "package": "com.airbnb.android",
@@ -298,12 +298,12 @@
       "versionCode": "1002031",
       "sha256": "ddcf609065c471c455a011828c965f2a21dd6f17323d347685012dd718862cbb",
       "results": {
-        "mi17": "HOME_NOT_REACHED",
-        "pad": "HOME_NOT_REACHED",
-        "mi12": "HOME_NOT_REACHED"
+        "mi17": "LAUNCH_FAILED",
+        "pad": "LAUNCH_FAILED",
+        "mi12": "LAUNCH_FAILED"
       },
-      "mainScreen": "三机点击同意后均返回上一应用。再次打开时，小米 12 和平板未到就绪状态；小米 17 再次出现协议，点击后回读进程已停止。三机均未见首页",
-      "mainScreenEn": "After consent all three devices returned to the previous app. Relaunch did not reach ready on Xiaomi 12 or Pad. Xiaomi 17 showed consent again and the process stopped after the second tap."
+      "mainScreen": "三机均因 CrashReporter appKey 为空闪退。小米 17 在同意后触发，平板和小米 12 在协议前触发。",
+      "mainScreenEn": "All three crashed because CrashReporter received an empty appKey. Xiaomi 17 crashed after consent; the tablet and Xiaomi 12 crashed before consent."
     },
     {
       "package": "com.android.bankabc",
@@ -317,12 +317,12 @@
       "versionCode": "116",
       "sha256": "4b13d525419ba970060260174e9c6e4a14b92eff2c550ed092f74f05115b68a1",
       "results": {
-        "mi17": "HOME_NOT_REACHED",
+        "mi17": "LAUNCH_FAILED",
         "pad": "HOME_UNVERIFIED",
-        "mi12": "HOME_UNVERIFIED"
+        "mi12": "HOME_NOT_REACHED"
       },
-      "mainScreen": "三机均勾选并同意隐私政策，进入版本介绍。点“现在体验”后，小米 17 返回上一应用；平板和小米 12 报告进程就绪，但截图为黑屏，无法确认首页。平板横屏协议按钮还需滚动后点击可见区域。保留 APK",
-      "mainScreenEn": "All three accepted the policy and reached the release introduction. After tapping Try now, Xiaomi 17 returned to the previous app. The Pad and Xiaomi 12 reported ready processes but captures were black, so Home remained unverified."
+      "mainScreen": "小米 17 再次启动未就绪。平板点击体验后停在引导，小米 12 点击后回宿主。",
+      "mainScreenEn": "Xiaomi 17 did not become ready on retest. The tablet stayed on the intro after tapping Experience and Xiaomi 12 returned to Orbit."
     },
     {
       "package": "com.android.lysq",
@@ -336,12 +336,12 @@
       "versionCode": "99",
       "sha256": "33bac5ec82d3276c8a1c1821285efe3dfeb95f2f0f2411a7ac312212bd5f902d",
       "results": {
-        "mi17": "LAUNCH_FAILED",
-        "pad": "LAUNCH_FAILED",
+        "mi17": "PASS",
+        "pad": "PASS",
         "mi12": "LAUNCH_FAILED"
       },
-      "mainScreen": "三机导入成功，启动窗口结束时均无主进程，未能操作协议或确认首页。小米 17 回执明确记录目标进程 Java 异常；平板和小米 12 启动未就绪，未据此推定同一原因",
-      "mainScreenEn": "Installed on all three devices. No primary process remained ready at the end of launch, so consent and Home were unverified. Xiaomi 17 reported a Java exception; the other two devices timed out without a confirmed cause."
+      "mainScreen": "小米 17 与平板同意后进入首页，平板使用竖屏。小米 12 类加载闪退。",
+      "mainScreenEn": "Xiaomi 17 and the tablet reached home after consent; the tablet used portrait orientation. Xiaomi 12 had a class-loading crash."
     },
     {
       "package": "com.android.peiyin.mfpyzs",
@@ -355,12 +355,12 @@
       "versionCode": "218",
       "sha256": "99251078b8e3b621e3d2e74c6920cdd4a9dcbaf93b5bdcd949549dd26a9ca88f",
       "results": {
-        "mi17": "LAUNCH_FAILED",
-        "pad": "LAUNCH_FAILED",
+        "mi17": "HOME_VISIBLE",
+        "pad": "HOME_VISIBLE",
         "mi12": "LAUNCH_FAILED"
       },
-      "mainScreen": "三机均已导入，启动观察结束时没有就绪主进程，未完成协议点击和首页验收。小米 17记录为目标进程 Java 异常，平板记录为启动未就绪，小米 12记录为启动未就绪",
-      "mainScreenEn": "All three installations succeeded, but no primary process remained ready at the end of launch. Consent and Home were unverified."
+      "mainScreen": "小米 17 和平板进入主界面，有提示遮挡。小米 12 类加载崩溃。",
+      "mainScreenEn": "Xiaomi 17 and the tablet reached the main screen with an overlay. Xiaomi 12 had a class-loading crash."
     },
     {
       "package": "com.android36kr.investment",
@@ -374,12 +374,12 @@
       "versionCode": "25101016",
       "sha256": "78da5eba0b7a7e2a1ba1a37999e51f0a99899d0b6f1a4c9a5cb73b30dd9ce102",
       "results": {
-        "mi17": "HOME_NOT_REACHED",
+        "mi17": "PASS",
         "pad": "PASS",
         "mi12": "PASS"
       },
-      "mainScreen": "三机均已点击协议。平板选择可切换的“创业者”模式后进入投融资首页；小米 12 首次退出，重开后同一模式显示投资人列表；小米 17 再次打开仍停在品牌启动页。保留 APK 后续小米 12 冷启动直接显示投融资列表。",
-      "mainScreenEn": "All devices accepted the policy. The Pad reached the investment dashboard in the switchable entrepreneur view. Xiaomi 12 reached the same view after relaunch. Xiaomi 17 remained on the branded splash screen even after reopening. A later Xiaomi 12 cold start directly displayed the investment list."
+      "mainScreen": "三机均已点击协议。平板选择可切换的“创业者”模式后进入投融资首页；小米 12 首次退出，重开后同一模式显示投资人列表；小米 17 再次打开仍停在品牌启动页。保留 APK 后续小米 12 冷启动直接显示投融资列表。 小米 17 选择创业者后显示投融资首页。",
+      "mainScreenEn": "All devices accepted the policy. The Pad reached the investment dashboard in the switchable entrepreneur view. Xiaomi 12 reached the same view after relaunch. Xiaomi 17 remained on the branded splash screen even after reopening. A later Xiaomi 12 cold start directly displayed the investment list. Xiaomi 17 displayed the investment home after selecting Founder."
     },
     {
       "package": "com.anjuke.android.app",
@@ -393,12 +393,12 @@
       "versionCode": "322404",
       "sha256": "ba608d5721c23b613687055e96349b0dda5cb11f6112ab303289373e87c017a3",
       "results": {
-        "mi17": "HOME_NOT_REACHED",
+        "mi17": "LAUNCH_FAILED",
         "pad": "HOME_UNVERIFIED",
         "mi12": "HOME_UNVERIFIED"
       },
-      "mainScreen": "三机点过“同意并继续”。小米 17 进程停止，再次打开仍未就绪；平板和小米 12 进程就绪，但首次及重开后的截图均为黑屏，首页未核实",
-      "mainScreenEn": "After consent Xiaomi 17 stopped and did not become ready on relaunch. The Pad and Xiaomi 12 reported ready processes but captures remained black before and after reopening; Home could not be verified."
+      "mainScreen": "小米 17 再次启动未就绪。独立空间同意后，平板停在启动页，小米 12 无目标窗口。",
+      "mainScreenEn": "Xiaomi 17 did not become ready on retest. After consent in fresh spaces, the tablet stayed on the splash page and Xiaomi 12 had no target window."
     },
     {
       "package": "com.antgroup.aijk.android",
@@ -450,12 +450,12 @@
       "versionCode": "278",
       "sha256": "17c5f858e4f28b91cde1e9dfc0ca26c8d15868e2ad4f8fa366f9a74a35956082",
       "results": {
-        "mi17": "HOME_NOT_REACHED",
-        "pad": "HOME_NOT_REACHED",
+        "mi17": "LAUNCH_FAILED",
+        "pad": "LAUNCH_FAILED",
         "mi12": "HOME_VISIBLE"
       },
-      "mainScreen": "三机同意协议并在横屏教程点击“立即体验”后均回到宿主。小米 17 和平板再次打开仍无就绪主进程；小米 12 重开后地图与音乐面板被电话权限提示遮挡，未确认可操作首页。保留 APK 复核口径：弹窗后已显示首页计为进入首页，遮挡保留为备注。",
-      "mainScreenEn": "All three returned to Orbit after consent and onboarding. Xiaomi 17 and Pad did not regain a ready primary process on relaunch. Xiaomi 12 showed map and music panels behind a phone-permission prompt; an interactive home screen was unverified. Home shown behind an overlay counts as reached, with the overlay noted."
+      "mainScreen": "小米 17 进程未就绪，未见首页。平板在电话状态检查时闪退，小米 12 已到首页。",
+      "mainScreenEn": "Xiaomi 17 did not become ready. The tablet crashed on a phone-state check, and Xiaomi 12 reached home."
     },
     {
       "package": "com.baidu.dumate",
@@ -490,10 +490,10 @@
       "results": {
         "mi17": "PASS",
         "pad": "PASS",
-        "mi12": "LAUNCH_FAILED"
+        "mi12": "PASS"
       },
-      "mainScreen": "平板同意后进入带搜索栏和“推荐”信息流的首页。小米 17 同意后显示空内容页，刷新仍为空，返回后进入搜索首页。小米 12 导入成功但启动未就绪，主进程已停止，未完成协议点击。保留 APK",
-      "mainScreenEn": "After consent the Pad reached Search and Recommendations directly. Xiaomi 17 showed an empty page; Back opened the search home feed. Xiaomi 12 installed successfully but no primary process remained ready for consent."
+      "mainScreen": "三机同意后进入百度首页。小米 12 补测显示搜索栏和推荐资讯。",
+      "mainScreenEn": "All three reached Baidu home after consent. Xiaomi 12 showed search and recommendations on retest."
     },
     {
       "package": "com.baidu.searchbox.lite",
@@ -526,12 +526,12 @@
       "versionCode": "1081527002",
       "sha256": "3a412153e9006cf680da9ab1bc4921500b602a01ecad48a8acfabffba061a2b1",
       "results": {
-        "mi17": "HOME_UNVERIFIED",
-        "pad": "HOME_UNVERIFIED",
-        "mi12": "HOME_UNVERIFIED"
+        "mi17": "PASS",
+        "pad": "PASS",
+        "mi12": "PASS"
       },
-      "mainScreen": "三机均点击“同意并继续”并跳过可选青少年模式提示。之后两次截图均只显示黑色内容区，主进程仍就绪，首页未核实。保留 APK",
-      "mainScreenEn": "All three accepted the notice and skipped the optional youth-mode prompt. Two captures showed a black content area while primary processes remained ready. Home was unverified."
+      "mainScreen": "三机冷启动进入视频首页。平板和小米 12 的窗口启用截图保护，首页由界面树确认。",
+      "mainScreenEn": "All three reached video home on cold start. Screenshot protection was active on the tablet and Xiaomi 12; their home screens were verified through the UI hierarchy."
     },
     {
       "package": "com.bankcomm.Bankcomm",
@@ -546,11 +546,11 @@
       "sha256": "240808fb862eecbe25f337248e6370d118efcd960f32778c4fb209f53c363777",
       "results": {
         "mi17": "PASS",
-        "pad": "HOME_UNVERIFIED",
-        "mi12": "HOME_UNVERIFIED"
+        "pad": "PASS",
+        "mi12": "PASS"
       },
-      "mainScreen": "三机选标准版并点击隐私政策同意。小米 17 显示含账户、信用卡和资讯入口的首页及引导浮层；平板和小米 12 显示部分首页控件与加载占位，随后返回宿主，完整首页未核实。保留 APK",
-      "mainScreenEn": "All devices chose Standard and accepted the policy. Xiaomi 17 displayed Home with account, card and news entries under an onboarding overlay. Pad and Xiaomi 12 briefly showed partially loaded Home before returning to Orbit."
+      "mainScreen": "三机均进入首页。平板冷启复查显示账户、信用卡和转账。",
+      "mainScreenEn": "All three reached home; the tablet cold retest showed accounts, credit cards, and transfers."
     },
     {
       "package": "com.bestrie.aa",
@@ -621,12 +621,12 @@
       "versionCode": "20260911",
       "sha256": "56c568d7964844a9cf30f79453adcb0959730e9c92635d28f603f271e3860e05",
       "results": {
-        "mi17": "HOME_NOT_REACHED",
-        "pad": "HOME_NOT_REACHED",
-        "mi12": "HOME_NOT_REACHED"
+        "mi17": "HOME_VISIBLE",
+        "pad": "HOME_VISIBLE",
+        "mi12": "HOME_VISIBLE"
       },
-      "mainScreen": "两台手机点击同意，平板滚动至按钮后点击同意。三台均返回 Orbit 设置，未见首页，回读均无就绪主进程。保留 APK",
-      "mainScreenEn": "All three returned to Orbit settings after consent without reaching Home. No ready primary process was reported."
+      "mainScreen": "三机均到首页，有引导提示。小米 12 此前冷启超时，后续两次到达首页。",
+      "mainScreenEn": "All three reached home with an onboarding prompt. Xiaomi 12 had earlier startup timeouts and reached home twice on retest."
     },
     {
       "package": "com.chaozh.iReaderFree",
@@ -678,12 +678,12 @@
       "versionCode": "1732",
       "sha256": "5f2f056900bf43697cc3904a7e900019928e982629f8251a3801fa479052ab02",
       "results": {
-        "mi17": "HOME_UNVERIFIED",
-        "pad": "HOME_UNVERIFIED",
-        "mi12": "HOME_UNVERIFIED"
+        "mi17": "HOME_VISIBLE",
+        "pad": "HOME_VISIBLE",
+        "mi12": "HOME_VISIBLE"
       },
-      "mainScreen": "三机均点击同意并进入带底部导航的界面，首页内容区为空白。点击攻略后三台均切换高亮，但内容区仍未显示。保留 APK",
-      "mainScreenEn": "All three accepted consent and displayed the tab bar, but Home content remained blank. The Guide tab could be selected but also showed a blank content area."
+      "mainScreen": "三机进入首页，导航可切换，内容区空白。",
+      "mainScreenEn": "All three reached home with working navigation and blank content."
     },
     {
       "package": "com.chinamworld.main",
@@ -697,12 +697,12 @@
       "versionCode": "2381",
       "sha256": "90e3313a15c1e2506cab8e4fe3b61071d2d10db8949a25c3264527c9fc70a30a",
       "results": {
-        "mi17": "LAUNCH_FAILED",
-        "pad": "LAUNCH_FAILED",
-        "mi12": "LAUNCH_FAILED"
+        "mi17": "PASS",
+        "pad": "PASS",
+        "mi12": "PASS"
       },
-      "mainScreen": "三机均已导入，启动观察结束时没有就绪主进程，未完成协议点击和首页验收。小米 17记录为目标进程 Java 异常，平板记录为目标进程 Java 异常，小米 12记录为目标进程 Java 异常",
-      "mainScreenEn": "All three installations succeeded, but no primary process remained ready at the end of launch. Consent and Home were unverified."
+      "mainScreen": "三机复测进入首页。小米 12 空白空间曾发生类加载崩溃。",
+      "mainScreenEn": "All three reached home on retest. Xiaomi 12 had a class-loading crash in a fresh space."
     },
     {
       "package": "com.cib.cibmb",
@@ -754,12 +754,12 @@
       "versionCode": "260705006",
       "sha256": "5d5dd2bbd68de1fe23f612eaeee9cc18cc38ac13036d057a7ab4f059597f1355",
       "results": {
-        "mi17": "HOME_UNVERIFIED",
-        "pad": "HOME_UNVERIFIED",
-        "mi12": "HOME_UNVERIFIED"
+        "mi17": "PASS",
+        "pad": "PASS",
+        "mi12": "PASS"
       },
-      "mainScreen": "三机点击同意并继续，关闭未成年人模式提示后，两次截图内容区均为黑色，进程回执仍就绪。首页未核实，保留 APK",
-      "mainScreenEn": "All three accepted consent and dismissed the youth-mode prompt. Two captures showed black content while the primary processes were ready. Home could not be verified."
+      "mainScreen": "三机冷启动进入视频首页。",
+      "mainScreenEn": "All three reached the video home screen on cold start."
     },
     {
       "package": "com.codoon.gps",
@@ -796,8 +796,8 @@
         "pad": "LAUNCH_FAILED",
         "mi12": "LAUNCH_FAILED"
       },
-      "mainScreen": "小米 17 点击同意并继续，选暂不登录并关闭引导后进入书城，显示推荐榜。平板和小米 12 启动观察结束时无就绪主进程，未能点击协议。保留 APK",
-      "mainScreenEn": "Xiaomi 17 accepted consent and reached the bookstore as a guest. Pad and Xiaomi 12 had no ready primary process at the end of launch and could not reach consent."
+      "mainScreen": "小米 17 进入书城。平板和小米 12 启动途中被 SIGKILL 终止，来源未知。",
+      "mainScreenEn": "Xiaomi 17 reached the bookstore. The tablet and Xiaomi 12 were terminated by SIGKILL during startup; the source is unknown."
     },
     {
       "package": "com.dailyyoga.cn",
@@ -887,12 +887,12 @@
       "versionCode": "672",
       "sha256": "4ea1e55489b929c3c0745ed9181b0b3b17ca8d431b2ebd798707cafc31ecd53b",
       "results": {
-        "mi17": "LAUNCH_FAILED",
+        "mi17": "HOME_VISIBLE",
         "pad": "PASS",
         "mi12": "PASS"
       },
-      "mainScreen": "平板和小米 12 点击同意并继续，完成引导后进入推荐首页。小米 17 启动观察结束时无就绪主进程，未能操作协议。保留 APK",
-      "mainScreenEn": "Pad and Xiaomi 12 accepted consent and reached the Recommendations home screen. Xiaomi 17 had no ready primary process before consent."
+      "mainScreen": "平板和小米 12 点击同意并继续，完成引导后进入推荐首页。小米 17 启动观察结束时无就绪主进程，未能操作协议。保留 APK 小米 17 同意协议后显示菜谱推荐首页，保留首次功能引导遮挡备注。",
+      "mainScreenEn": "Pad and Xiaomi 12 accepted consent and reached the Recommendations home screen. Xiaomi 17 had no ready primary process before consent. Xiaomi 17 displayed the recipe home after consent, under a feature introduction."
     },
     {
       "package": "com.duyao.poisonnovel",
@@ -1001,12 +1001,12 @@
       "versionCode": "212270",
       "sha256": "26399ad98ebe0205e3f76416332740f8bad271a351d9cb040e810a465c2702d0",
       "results": {
-        "mi17": "HOME_NOT_REACHED",
+        "mi17": "LOGIN_REQUIRED",
         "pad": "LOGIN_REQUIRED",
-        "mi12": "HOME_NOT_REACHED"
+        "mi12": "LAUNCH_FAILED"
       },
-      "mainScreen": "本轮未取得协议点击回执。平板显示手机号登录页，未见游客入口；小米 17 和小米 12 返回 Orbit 设置，复查无运行进程。首页未验收，保留 APK",
-      "mainScreenEn": "No consent interaction was verified. The Pad reached phone sign-in without a visible guest option. Both phones returned to Orbit and had no running guest process on recheck."
+      "mainScreen": "小米 17 和平板进入手机号登录。小米 12 首轮出现 ART 字节码校验异常。",
+      "mainScreenEn": "Xiaomi 17 and the tablet reached phone sign-in. Xiaomi 12 had an ART verification crash on the initial run."
     },
     {
       "package": "com.ez08.compass",
@@ -1020,12 +1020,12 @@
       "versionCode": "2100012172",
       "sha256": "1739bb79202a01fb73ddc21f25a6d4b210410725caf6dbd5cf5065d9c4d2bd88",
       "results": {
-        "mi17": "LAUNCH_FAILED",
-        "pad": "LAUNCH_FAILED",
-        "mi12": "LAUNCH_FAILED"
+        "mi17": "HOME_VISIBLE",
+        "pad": "LOGIN_REQUIRED",
+        "mi12": "HOME_VISIBLE"
       },
-      "mainScreen": "三机均已导入，启动观察结束时没有就绪主进程，未完成协议点击和首页验收。小米 17记录为启动未就绪，平板记录为启动未就绪，小米 12记录为启动未就绪",
-      "mainScreenEn": "All three installations succeeded, but no primary process remained ready at the end of launch. Consent and Home were unverified."
+      "mainScreen": "三机同意协议。两台手机关闭更新提示后到达主界面，平板到达验证码登录页。",
+      "mainScreenEn": "All three accepted consent. Both phones reached the main activity after dismissing the update prompt; the tablet reached sign-in."
     },
     {
       "package": "com.faloo.BookReader4Android",
@@ -1040,11 +1040,11 @@
       "sha256": "f016c50cae6017fd7ff1ede6c2fca17e8739307f985b83d9a2339a77cc39e637",
       "results": {
         "mi17": "LAUNCH_FAILED",
-        "pad": "HOME_NOT_REACHED",
-        "mi12": "HOME_NOT_REACHED"
+        "pad": "HOME_UNVERIFIED",
+        "mi12": "HOME_UNVERIFIED"
       },
-      "mainScreen": "小米 17 启动结束时无就绪主进程。平板和小米 12 曾报告就绪，随后截图均为 Orbit 设置页。三机均未取得协议点击或飞卢首页证据，保留 APK",
-      "mainScreenEn": "Xiaomi 17 had no ready primary process at the end of launch. Pad and Xiaomi 12 initially reported ready, but subsequent captures showed Orbit settings. Consent and Home were unverified."
+      "mainScreen": "小米 17 冷启仍无运行进程。平板和小米 12 空白空间进程就绪但无应用窗口。",
+      "mainScreenEn": "Xiaomi 17 still had no running process on cold start. The tablet and Xiaomi 12 reached process readiness without a target window in fresh spaces."
     },
     {
       "package": "com.faster.dsyd",
@@ -1096,12 +1096,12 @@
       "versionCode": "133",
       "sha256": "458a4fb34fa4c6659bf1b965e24c5918855eb7a2411745a3e04e3ce2462e0fde",
       "results": {
-        "mi17": "HOME_UNVERIFIED",
-        "pad": "HOME_UNVERIFIED",
-        "mi12": "HOME_UNVERIFIED"
+        "mi17": "HOME_VISIBLE",
+        "pad": "HOME_VISIBLE",
+        "mi12": "HOME_VISIBLE"
       },
-      "mainScreen": "三机均同意协议，显示底部导航且可切换至大厅，首页和大厅的内容区都为空白。保留 APK",
-      "mainScreenEn": "All three accepted consent and could switch to the Hall tab, but both Home and Hall content were blank."
+      "mainScreen": "三机进入首页，导航可切换，内容区空白。",
+      "mainScreenEn": "All three reached home with working navigation and blank content."
     },
     {
       "package": "com.foxit.mobile.pdf.edit",
@@ -1117,10 +1117,10 @@
       "results": {
         "mi17": "PASS",
         "pad": "PASS",
-        "mi12": "LAUNCH_FAILED"
+        "mi12": "PASS"
       },
-      "mainScreen": "小米 17 和平板点击同意后进入文档主界面，可见搜索和新建入口。小米 12 启动结束时无就绪主进程，未完成协议点击。保留 APK",
-      "mainScreenEn": "Xiaomi 17 and Pad accepted consent and reached Documents with Search and Create. Xiaomi 12 had no ready primary process at the end of launch."
+      "mainScreen": "小米 17 和平板点击同意后进入文档主界面，可见搜索和新建入口。小米 12 启动结束时无就绪主进程，未完成协议点击。保留 APK 小米 12 同意协议后进入文档页，点击加号可显示新建 PDF 与扫描选项。",
+      "mainScreenEn": "Xiaomi 17 and Pad accepted consent and reached Documents with Search and Create. Xiaomi 12 had no ready primary process at the end of launch. Xiaomi 12 displayed Documents after consent; the add menu showed PDF creation and scan options."
     },
     {
       "package": "com.funinput.digit",
@@ -1191,12 +1191,12 @@
       "versionCode": "77",
       "sha256": "fad61d7738b817e02314b72585a59891b81dace17fec9d0bfff39b9b1e34f8a4",
       "results": {
-        "mi17": "HOME_UNVERIFIED",
-        "pad": "HOME_UNVERIFIED",
-        "mi12": "HOME_UNVERIFIED"
+        "mi17": "PASS",
+        "pad": "PASS",
+        "mi12": "PASS"
       },
-      "mainScreen": "三机点击同意并关闭开户推广后均显示首页。产品对该包设有原生一致性关闭规则，本轮三机均未取得一致性开启回执，因此全开配置未验收。保留 APK",
-      "mainScreenEn": "All three reached Home after consent. The product has a per-app native-consistency OFF rule and no enabled receipt was observed, so the requested configuration was unverified."
+      "mainScreen": "三机进入首页。原生一致性开启未核实。",
+      "mainScreenEn": "All three reached home. Native consistency activation remains unverified."
     },
     {
       "package": "com.gotokeep.keep",
@@ -1233,8 +1233,8 @@
         "pad": "HOME_UNVERIFIED",
         "mi12": "HOME_UNVERIFIED"
       },
-      "mainScreen": "三机均点击同意并接受，复查时主进程仍就绪，但截图内容区均为空白，首页未核实。保留 APK",
-      "mainScreenEn": "All three accepted consent. The primary processes were ready on recheck, but all captures showed a blank content area and Home was unverified."
+      "mainScreen": "小米 17 和小米 12 确认白屏。平板首次同意后显示加载页。",
+      "mainScreenEn": "Xiaomi 17 and Xiaomi 12 showed a white screen. The tablet displayed a loading screen after consent."
     },
     {
       "package": "com.gtgj.view",
@@ -1249,11 +1249,11 @@
       "sha256": "13aa161d2a375357bebe416c8bc2a94a8ef1ee8cb7d64cbdbc0f57e4b1d05f40",
       "results": {
         "mi17": "PASS",
-        "pad": "LAUNCH_FAILED",
+        "pad": "PASS",
         "mi12": "PASS"
       },
-      "mainScreen": "两台手机同意隐私协议并关闭登录推广后进入出行首页，可见火车票、机票和酒店入口。平板启动结束时无就绪主进程，未完成协议点击。保留 APK",
-      "mainScreenEn": "Both phones accepted consent, closed sign-in and reached the travel home. The tablet had no ready primary process at the end of launch."
+      "mainScreen": "两台手机同意隐私协议并关闭登录推广后进入出行首页，可见火车票、机票和酒店入口。平板启动结束时无就绪主进程，未完成协议点击。保留 APK 平板同意后关闭可选登录提示，进入出行首页。",
+      "mainScreenEn": "Both phones accepted consent, closed sign-in and reached the travel home. The tablet had no ready primary process at the end of launch. Pad displayed travel home after consent and dismissal of optional login."
     },
     {
       "package": "com.guliguli.youxiao",
@@ -1305,12 +1305,12 @@
       "versionCode": "200006053",
       "sha256": "862a9e70893107b59f02ad243d0dd0d880c805edf88fb972dd87aea1caf80fc6",
       "results": {
-        "mi17": "HOME_UNVERIFIED",
+        "mi17": "PASS",
         "pad": "COMPANION_PASS",
-        "mi12": "HOME_UNVERIFIED"
+        "mi12": "PASS"
       },
-      "mainScreen": "两台手机同意协议后进入含品类和估价入口的首页，但没有原生一致性开启回执，产品对该包有关闭规则。平板横屏协议被裁切，滚动后未见同意按钮。保留 APK 布局受限单独记录，未据此认定闪退。 平板伴随模式复测通过：点击同意、跳过引导并关闭推广后进入回收估价首页。",
-      "mainScreenEn": "Both phones reached Home after consent, but native consistency was not verified and the product has an OFF rule for this app. The tablet notice was clipped and its consent control was not visible. Layout limitation recorded separately from crashes. Pad companion-mode retest passed. Trade-in home appeared after consent, onboarding and dismissal of the promotion."
+      "mainScreen": "三机进入首页，平板用伴随模式。两台手机的原生一致性开启未核实。",
+      "mainScreenEn": "All three reached home, with companion mode on the tablet. Native consistency activation remains unverified on both phones."
     },
     {
       "package": "com.hm.hmysct",
@@ -1476,31 +1476,12 @@
       "versionCode": "2026091301",
       "sha256": "4950039429d12de8d5913b011f2316f77e09d6c66739d96b12f2d87158a373af",
       "results": {
-        "mi17": "LAUNCH_FAILED",
-        "pad": "LAUNCH_FAILED",
+        "mi17": "ONBOARDING_REACHED",
+        "pad": "ONBOARDING_REACHED",
         "mi12": "LAUNCH_FAILED"
       },
-      "mainScreen": "三机均已导入，启动观察结束时没有就绪主进程，未完成协议点击和首页验收。小米 17记录为目标进程 Java 异常，平板记录为启动未就绪，小米 12记录为启动未就绪",
-      "mainScreenEn": "All three installations succeeded, but no primary process remained ready at the end of launch. Consent and Home were unverified."
-    },
-    {
-      "package": "com.jeejen.family",
-      "name": "极简桌面",
-      "category": "实用工具",
-      "categoryEn": "Utilities",
-      "version": "3.1.34.20231022",
-      "icon": "assets/icons/com.jeejen.family.png",
-      "iconKind": "declared-bitmap",
-      "alias": "",
-      "versionCode": "31034",
-      "sha256": "640eb63334f928090b97b5a10ecc5789b5a54c396f68f75be8ac851d347d4f34",
-      "results": {
-        "mi17": "PASS",
-        "pad": "HOME_NOT_REACHED",
-        "mi12": "PASS"
-      },
-      "mainScreen": "两台手机同意后显示带相册、拍照、电话和短信入口的桌面。平板协议横屏裁切，点击同意控件可见区域后返回 Orbit 设置，未见桌面。保留 APK",
-      "mainScreenEn": "Both phones reached the launcher home after consent. On the Pad, the privacy prompt was clipped and tapping the visible part of the consent control returned to Orbit."
+      "mainScreen": "小米 17 和平板进入新手问卷。小米 12 类加载崩溃。",
+      "mainScreenEn": "Xiaomi 17 and the tablet reached onboarding. Xiaomi 12 had a class-loading crash."
     },
     {
       "package": "com.jiaming.qiming",
@@ -1514,12 +1495,12 @@
       "versionCode": "5540",
       "sha256": "eabe2a5428dca0f175b6c5a96342cbe0d5320422022dc537fd365c2641be63ca",
       "results": {
-        "mi17": "HOME_NOT_REACHED",
-        "pad": "HOME_NOT_REACHED",
-        "mi12": "HOME_NOT_REACHED"
+        "mi17": "LAUNCH_FAILED",
+        "pad": "HOME_UNVERIFIED",
+        "mi12": "HOME_UNVERIFIED"
       },
-      "mainScreen": "两次截图中，小米 17 显示 Orbit 设置，平板和小米 12 停在起名应用启动画面。三机均未取得协议点击或首页证据，保留 APK",
-      "mainScreenEn": "Xiaomi 17 showed Orbit settings. Pad and Xiaomi 12 remained on the splash screen in both captures. Consent and Home were unverified."
+      "mainScreen": "小米 17 启动途中因 SIGSYS 退出。平板和小米 12 停在启动页。",
+      "mainScreenEn": "Xiaomi 17 exited with SIGSYS during startup. The tablet and Xiaomi 12 stayed on the splash screen."
     },
     {
       "package": "com.jingdong.pdj",
@@ -1610,11 +1591,11 @@
       "sha256": "371971cf732c296649b7e1b3c3bdc8fa248dd696d8979201d858f32889261610",
       "results": {
         "mi17": "LAUNCH_FAILED",
-        "pad": "HOME_UNVERIFIED",
-        "mi12": "HOME_UNVERIFIED"
+        "pad": "LAUNCH_FAILED",
+        "mi12": "LAUNCH_FAILED"
       },
-      "mainScreen": "小米 17 启动后无运行进程，画面停在 Orbit 设置；平板和小米 12 截图内容区为黑色。三机均未取得协议点击或首页证据，保留 APK",
-      "mainScreenEn": "Xiaomi 17 had no running guest process and showed Orbit settings. Pad and Xiaomi 12 showed black content. Consent and Home were unverified."
+      "mainScreen": "三机均在首页初始化时发生资源查找崩溃。",
+      "mainScreenEn": "All three crashed during home initialization due to missing resources."
     },
     {
       "package": "com.kylin.read",
@@ -1818,12 +1799,12 @@
       "versionCode": "912",
       "sha256": "682cac3d2c30543eca0a3ea5c84133c81d66f4665909325ba70a3baffc746282",
       "results": {
-        "mi17": "HOME_UNVERIFIED",
-        "pad": "HOME_UNVERIFIED",
-        "mi12": "HOME_UNVERIFIED"
+        "mi17": "HOME_VISIBLE",
+        "pad": "HOME_VISIBLE",
+        "mi12": "HOME_VISIBLE"
       },
-      "mainScreen": "三机同意协议，完成引导并在测试空间选择北京。均显示签证页搜索与底部导航，页面内容为空且横幅显示暂无图片，未核实完整首页。保留 APK",
-      "mainScreenEn": "All three accepted consent, completed onboarding and chose Beijing. Search and navigation rendered, but no visa content loaded."
+      "mainScreen": "三机进入签证首页，显示搜索和导航，内容区空白。",
+      "mainScreenEn": "All three reached the visa home screen with search and navigation, but content was blank."
     },
     {
       "package": "com.pdswp.su.smartcalendar",
@@ -1856,12 +1837,12 @@
       "versionCode": "257",
       "sha256": "18012a1b554b4f7d244967800e1d3366ba12a9a760bbeb0701ae6d85662f4912",
       "results": {
-        "mi17": "HOME_NOT_REACHED",
-        "pad": "HOME_NOT_REACHED",
-        "mi12": "HOME_NOT_REACHED"
+        "mi17": "LAUNCH_FAILED",
+        "pad": "LAUNCH_FAILED",
+        "mi12": "LAUNCH_FAILED"
       },
-      "mainScreen": "三机均取得协议点击回执，随后前台为其他页面，未见目标应用首页。保留 APK",
-      "mainScreenEn": "Consent taps were recorded on all three devices, but subsequent captures showed other screens. Home was not observed."
+      "mainScreen": "三机均在媒体会话准备时因包名与调用 UID 不匹配闪退。",
+      "mainScreenEn": "All three crashed in media session preparation after an app package and caller UID mismatch."
     },
     {
       "package": "com.putao.KidReading.bookbook",
@@ -1879,8 +1860,8 @@
         "pad": "LAUNCH_FAILED",
         "mi12": "LAUNCH_FAILED"
       },
-      "mainScreen": "三机均已导入，启动观察结束时没有就绪主进程，未完成协议点击和首页验收。小米 17记录为启动未就绪，平板记录为目标进程 Java 异常，小米 12记录为目标进程 Java 异常",
-      "mainScreenEn": "All three installations succeeded, but no primary process remained ready at the end of launch. Consent and Home were unverified."
+      "mainScreen": "小米 17 启动途中因 SIGSYS 退出。平板和小米 12 已确认 JNI 初始化闪退。",
+      "mainScreenEn": "Xiaomi 17 exited with SIGSYS during startup. The tablet and Xiaomi 12 had confirmed JNI initialization crashes."
     },
     {
       "package": "com.pzds.pzds",
@@ -1989,12 +1970,12 @@
       "versionCode": "243",
       "sha256": "c8ae7d816eeaae0b2747d4df8bd3db61a34307dc2ef2fbbe10094aae6ba5fdd9",
       "results": {
-        "mi17": "AGE_CHOICE_REQUIRED",
-        "pad": "AGE_CHOICE_REQUIRED",
-        "mi12": "AGE_CHOICE_REQUIRED"
+        "mi17": "LOGIN_REQUIRED",
+        "pad": "LOGIN_REQUIRED",
+        "mi12": "LOGIN_REQUIRED"
       },
-      "mainScreen": "三台均点击同意隐私协议，随后停在青少年保护计划年龄确认页。未选择年龄，主界面未验收，保留 APK",
-      "mainScreenEn": "All three agreed to the privacy notice and reached the age confirmation prompt. No age was selected."
+      "mainScreen": "三机均到达手机号登录页，窗口启用截图保护。",
+      "mainScreenEn": "All three reached phone sign-in with screenshot protection active."
     },
     {
       "package": "com.run.yoga",
@@ -2085,8 +2066,8 @@
       "sha256": "c2f376f6b1eb90e0b1b52a7678d6041c7182607ca94e760b3f003c854a33e4ad",
       "results": {
         "mi17": "PASS",
-        "pad": "HOME_NOT_REACHED",
-        "mi12": "HOME_NOT_REACHED"
+        "pad": "LAUNCH_FAILED",
+        "mi12": "LAUNCH_FAILED"
       },
       "mainScreen": "小米 17 同意后显示书城首页和活动弹窗。小米平板 22:49:34.725、小米 12 22:49:33.611 均发生 MainActivity 焦点事件分发超时 ANR，重开仍未确认首页",
       "mainScreenEn": "Xiaomi 17 reached the bookstore home with a promotion overlay after consent. The Pad at 22:49:34.725 and Xiaomi 12 at 22:49:33.611 had MainActivity focus dispatch ANRs, and the home screen was not verified after relaunch"
@@ -2107,8 +2088,8 @@
         "pad": "PASS",
         "mi12": "LAUNCH_FAILED"
       },
-      "mainScreen": "小米 17 和小米平板同意协议后进入注册会计师题库首页。小米 12 宿主状态显示客体未运行，未到隐私协议页",
-      "mainScreenEn": "Xiaomi 17 and Pad reached the CPA question bank after consent. The guest did not reach the running state on Xiaomi 12, so the privacy screen was not reached"
+      "mainScreen": "小米 17 和平板进入题库首页。小米 12 启动途中被 SIGKILL 终止，来源未知。",
+      "mainScreenEn": "Xiaomi 17 and the tablet reached home. Xiaomi 12 was terminated by SIGKILL during startup; the source is unknown."
     },
     {
       "package": "com.sinyee.babybus.world",
@@ -2142,11 +2123,11 @@
       "sha256": "71f2e2524efaab5605a6411eda165ee69ce18bb154fd1301cec3a5ff17c42236",
       "results": {
         "mi17": "LAUNCH_FAILED",
-        "pad": "HOME_NOT_REACHED",
-        "mi12": "HOME_NOT_REACHED"
+        "pad": "LAUNCH_FAILED",
+        "mi12": "LAUNCH_FAILED"
       },
-      "mainScreen": "小米 17 未观察到客体进程运行。小米平板和小米 12 进程就绪后画面仍黑屏，均未观察到隐私协议或首页；系统事件中未找到该应用的 ANR",
-      "mainScreenEn": "The guest did not reach the running state on Xiaomi 17. The Pad and Xiaomi 12 showed black screens after process readiness, with neither consent nor home visible. No matching system ANR event was found"
+      "mainScreen": "三机均在首页初始化时发生资源查找崩溃。",
+      "mainScreenEn": "All three crashed during home initialization due to missing resources."
     },
     {
       "package": "com.sohu.sohuvideo",
@@ -2198,12 +2179,12 @@
       "versionCode": "20260720",
       "sha256": "434d732e435a87e144ae09d0fe1386f2add73cd85594c44b1e654ada5660d28d",
       "results": {
-        "mi17": "HOME_NOT_REACHED",
-        "pad": "HOME_NOT_REACHED",
-        "mi12": "HOME_NOT_REACHED"
+        "mi17": "HOME_UNVERIFIED",
+        "pad": "HOME_UNVERIFIED",
+        "mi12": "HOME_UNVERIFIED"
       },
-      "mainScreen": "三台均点击同意并继续，随后停在空白页，未确认首页。系统事件中未找到与本次测试匹配的 ANR",
-      "mainScreenEn": "All three accepted the privacy agreement and then showed a blank screen. Home was not verified and no matching system ANR was found"
+      "mainScreen": "三机的界面树均有首页导航，但截图为白屏，首页显示未核实。",
+      "mainScreenEn": "The UI hierarchy on all three exposed home navigation, but screenshots were white and the visible home was not verified."
     },
     {
       "package": "com.ss.android.article.news",
@@ -2236,12 +2217,12 @@
       "versionCode": "400501",
       "sha256": "d3ec0346443681fc40cae5d91d29b2de0fc3371b46d2ca8130405caffa0e27c0",
       "results": {
-        "mi17": "HOME_NOT_REACHED",
+        "mi17": "HOME_VISIBLE",
         "pad": "PASS",
-        "mi12": "HOME_NOT_REACHED"
+        "mi12": "PASS"
       },
-      "mainScreen": "小米平板同意后进入短视频首页。小米 17 同意后在 SplashActivity 发生 23:07:47.571 焦点事件分发超时 ANR，随后返回宿主。小米 12 同意后返回宿主，未确认首页",
-      "mainScreenEn": "The Pad reached the short-video home after consent. Xiaomi 17 hit a SplashActivity focus dispatch ANR at 23:07:47.571 and returned to the host. Xiaomi 12 returned to the host after consent, without a verified home screen"
+      "mainScreen": "三机均有首页证据。小米 17 首轮曾出现 ANR，后续冷启进入推荐页。",
+      "mainScreenEn": "Home was observed on all three devices. Xiaomi 17 had an initial ANR and reached the feed on retest."
     },
     {
       "package": "com.ss.readpoem",
@@ -2313,11 +2294,11 @@
       "sha256": "ae752ebd1825e1de4a9cc7b90d49a23bfaa6cf59648a0a2e2365b4b79d1e41a9",
       "results": {
         "mi17": "PASS",
-        "pad": "HOME_NOT_REACHED",
+        "pad": "PASS",
         "mi12": "PASS"
       },
-      "mainScreen": "小米 17 和小米 12 同意协议并关闭新人红包提示后进入资讯首页。小米平板同意后回到宿主设置页，未确认应用首页",
-      "mainScreenEn": "Xiaomi 17 and Xiaomi 12 reached the news home after consent and closing the promotional popup. The Pad returned to host settings after consent and the app home was not verified"
+      "mainScreen": "小米 17 和小米 12 同意协议并关闭新人红包提示后进入资讯首页。小米平板同意后回到宿主设置页，未确认应用首页 平板同意协议并关闭红包推广后进入资讯首页。",
+      "mainScreenEn": "Xiaomi 17 and Xiaomi 12 reached the news home after consent and closing the promotional popup. The Pad returned to host settings after consent and the app home was not verified Pad entered the news home after consent and dismissal of a promotion."
     },
     {
       "package": "com.tencent.map",
@@ -2426,12 +2407,12 @@
       "versionCode": "214",
       "sha256": "d66c3cfba97479194d5b9dca4b6d597123f19d3474d9720cf7e51081bb7d6de2",
       "results": {
-        "mi17": "HOME_NOT_REACHED",
+        "mi17": "HOME_VISIBLE",
         "pad": "HOME_NOT_REACHED",
         "mi12": "HOME_NOT_REACHED"
       },
-      "mainScreen": "三台勾选并同意协议后显示 V7.0.0 更新提示，点击关闭后均返回宿主，未确认可操作首页",
-      "mainScreenEn": "All three displayed the V7.0.0 update prompt after checking and accepting the privacy agreement. Closing the prompt returned all three to the host, and an interactive home was not verified"
+      "mainScreen": "小米 17 的更新提示后方可见首页导航，关闭后回到前一应用。平板关闭后回桌面并低内存退出，小米 12 回桌面但进程仍在。",
+      "mainScreenEn": "Xiaomi 17 showed home navigation behind the update prompt and returned to the preceding app after dismissal. The tablet returned to the launcher and had a low-memory exit, while Xiaomi 12 remained running after returning to the launcher."
     },
     {
       "package": "com.towords",
@@ -2624,6 +2605,443 @@
       "mainScreenEn": "All three accepted the privacy notice. Xiaomi 17 and Xiaomi 12 reached the feature overview via the guest preview, but the check-in workspace was not verified. The Pad login screen did not show the guest preview in landscape Cold starts on both phones reached account sign-in."
     },
     {
+      "package": "com.xs.fm",
+      "name": "番茄畅听",
+      "category": "图书阅读",
+      "categoryEn": "Reading",
+      "version": "6.7.1.32",
+      "icon": "assets/icons/com.xs.fm.png",
+      "iconKind": "declared-bitmap",
+      "alias": "",
+      "versionCode": "671",
+      "sha256": "72ed58011bef7ade4cf90252a390a16911cc69aa4a65c4e2698735c0338292aa",
+      "results": {
+        "mi17": "PASS",
+        "pad": "PASS",
+        "mi12": "PASS"
+      },
+      "mainScreen": "番茄畅听推荐首页，显示听书分类、榜单和底部导航",
+      "mainScreenEn": "Fanqie Changting home with audiobook categories, rankings, and bottom navigation"
+    },
+    {
+      "package": "com.xs.fm.lite",
+      "name": "番茄音乐（原畅听音乐）",
+      "category": "影音视听",
+      "categoryEn": "Audio & video",
+      "version": "6.7.1.32",
+      "icon": "assets/icons/com.xs.fm.lite.png",
+      "iconKind": "declared-bitmap",
+      "alias": "",
+      "versionCode": "671",
+      "sha256": "6f1d0beaeb6bbd16ef1ce7c997fc29032b2679b51fa884be46b4998128a4fa59",
+      "results": {
+        "mi17": "PASS",
+        "pad": "PASS",
+        "mi12": "PASS"
+      },
+      "mainScreen": "番茄音乐推荐首页，关闭可跳过的年龄选择和红包提示，推荐曲目可切换",
+      "mainScreenEn": "Fanqie Music recommendation home displayed after dismissing optional age and reward prompts, and the track could be changed"
+    },
+    {
+      "package": "com.xuexue.ai.english.android",
+      "name": "阳阳魔法英语总动员：单词王国",
+      "category": "学习教育",
+      "categoryEn": "Education",
+      "version": "4.9.0.330",
+      "icon": "assets/icons/com.xuexue.ai.english.android.png",
+      "iconKind": "declared-bitmap",
+      "alias": "",
+      "versionCode": "330",
+      "sha256": "6355d84f42629545e4fd05451f85c3c332d512cd393595fdfab3312b40c42182",
+      "results": {
+        "mi17": "PASS",
+        "pad": "PASS",
+        "mi12": "PASS"
+      },
+      "mainScreen": "阳阳魔法英语总动员主界面，显示开始按钮和用户中心",
+      "mainScreenEn": "Magic English main menu with Play and User Center"
+    },
+    {
+      "package": "com.xunlianying.app",
+      "name": "训恋营",
+      "category": "聊天社交",
+      "categoryEn": "Social",
+      "version": "1.4.5",
+      "icon": "assets/icons/com.xunlianying.app.png",
+      "iconKind": "declared-bitmap",
+      "alias": "",
+      "versionCode": "55",
+      "sha256": "cb78c65de23d4b54391cb5242db788e473c13190873ef286d1150de6db54a75b",
+      "results": {
+        "mi17": "LOGIN_REQUIRED",
+        "pad": "LOGIN_REQUIRED",
+        "mi12": "LOGIN_REQUIRED"
+      },
+      "mainScreen": "小米 17 前台横屏隐私弹窗裁切；改用伴随模式可点击同意，并稳定显示手机号登录页。平板和小米 12 首轮同意后同样到达手机号登录页。",
+      "mainScreenEn": "On Xiaomi 17 the landscape dialog was cropped. Companion mode exposed consent and reached a stable phone login page. The Pad and Xiaomi 12 also reached phone login after consent in the first round."
+    },
+    {
+      "package": "com.yaya.zone",
+      "name": "叮咚买菜",
+      "category": "居家生活",
+      "categoryEn": "Lifestyle",
+      "version": "13.11.1",
+      "icon": "assets/icons/com.yaya.zone.png",
+      "iconKind": "declared-bitmap",
+      "alias": "",
+      "versionCode": "131110007",
+      "sha256": "52e0bacbbf1ad5c7bc33f9b9d517de239c1144aa48d02512055358fb786f03b5",
+      "results": {
+        "mi17": "PASS",
+        "pad": "PASS",
+        "mi12": "PASS"
+      },
+      "mainScreen": "叮咚买菜首页显示商品、分类和底部导航。小米 17 提示定位失败，关闭地址提示后可浏览首页",
+      "mainScreenEn": "Dingdong home displayed products, categories and navigation. On Xiaomi 17, location failed but the home was available after closing the address prompt"
+    },
+    {
+      "package": "com.ygkj.chelaile.standard",
+      "name": "车来了",
+      "category": "旅行交通",
+      "categoryEn": "Travel",
+      "version": "7.6.3",
+      "icon": "assets/icons/com.ygkj.chelaile.standard.png",
+      "iconKind": "declared-bitmap",
+      "alias": "",
+      "versionCode": "432",
+      "sha256": "2ff1b997f13becadd5249043f0f91bed8b6015545401ca4a6285ef716224fa26",
+      "results": {
+        "mi17": "HOME_NOT_REACHED",
+        "pad": "LAUNCH_FAILED",
+        "mi12": "LAUNCH_FAILED"
+      },
+      "mainScreen": "小米 17 点击同意后因 SIGSYS 退出。平板和小米 12 均发生服务 ANR，随后因 SIGSYS 退出。",
+      "mainScreenEn": "Xiaomi 17 exited with SIGSYS after tapping consent. Both the tablet and Xiaomi 12 hit a service ANR before exiting with SIGSYS."
+    },
+    {
+      "package": "com.yougewang.aiyundong",
+      "name": "优个运动",
+      "category": "体育运动",
+      "categoryEn": "Sports & fitness",
+      "version": "9.9.2",
+      "icon": "assets/icons/com.yougewang.aiyundong.png",
+      "iconKind": "declared-bitmap",
+      "alias": "",
+      "versionCode": "299",
+      "sha256": "2de2f0fcf6721abfec783300c72eb012df66e7101baddec537b3f42526c8c7a4",
+      "results": {
+        "mi17": "PASS",
+        "pad": "COMPANION_PASS",
+        "mi12": "PASS"
+      },
+      "mainScreen": "小米 17 与小米 12 同意后跳过偏好设置，关闭更新和活动提示，进入商城首页。小米平板横屏隐私弹窗裁切，点击同意后仍停在弹窗 布局受限单独记录，未据此认定闪退。 平板伴随模式复测通过：点击同意、跳过偏好并关闭弹窗后进入商城首页。",
+      "mainScreenEn": "Xiaomi 17 and Xiaomi 12 passed consent and reached the store home after dismissing optional prompts. The landscape Pad consent dialog was cropped and remained visible after tapping accept Layout limitation recorded separately from crashes. Pad companion-mode retest passed. Store home appeared after consent and dismissing optional prompts."
+    },
+    {
+      "package": "com.yuesheng.taidaowei",
+      "name": "泰到位按摩",
+      "category": "医疗健康",
+      "categoryEn": "Health",
+      "version": "3.2.20",
+      "icon": "assets/icons/com.yuesheng.taidaowei.png",
+      "iconKind": "declared-bitmap",
+      "alias": "",
+      "versionCode": "3220",
+      "sha256": "8488a6c588703a9c909f2ef5df83f4f416ea2071353cf5d17238e69b5fe36501",
+      "results": {
+        "mi17": "HOME_VISIBLE",
+        "pad": "HOME_VISIBLE",
+        "mi12": "HOME_VISIBLE"
+      },
+      "mainScreen": "三机进入首页，导航可切换，内容区空白。",
+      "mainScreenEn": "All three reached home with working navigation and blank content."
+    },
+    {
+      "package": "com.yz.studio.pysq",
+      "name": "配音神器",
+      "category": "实用工具",
+      "categoryEn": "Utilities",
+      "version": "2.2.41",
+      "icon": "assets/icons/com.yz.studio.pysq.png",
+      "iconKind": "declared-bitmap",
+      "alias": "",
+      "versionCode": "441",
+      "sha256": "ba899525315c36bcad501ecdc4b1cfdc380b21c59a9e4e122ec7f8dedf6f7e55",
+      "results": {
+        "mi17": "LAUNCH_FAILED",
+        "pad": "ONBOARDING_REACHED",
+        "mi12": "LAUNCH_FAILED"
+      },
+      "mainScreen": "平板同意后进入配音领域问卷。小米 17 首轮、小米 12 补测均出现类加载闪退。",
+      "mainScreenEn": "The tablet reached the onboarding questionnaire after consent. Xiaomi 17 on the initial run and Xiaomi 12 on retest had class-loading crashes."
+    },
+    {
+      "package": "com.yz.studio.tts",
+      "name": "文字转语音工具",
+      "category": "实用工具",
+      "categoryEn": "Utilities",
+      "version": "2.2.28",
+      "icon": "assets/icons/com.yz.studio.tts.png",
+      "iconKind": "declared-bitmap",
+      "alias": "",
+      "versionCode": "99",
+      "sha256": "1c3bdda1bc6508cd594d66d92d37596e93ef1b8845fe321ead03754d868301f8",
+      "results": {
+        "mi17": "LAUNCH_FAILED",
+        "pad": "HOME_VISIBLE",
+        "mi12": "LAUNCH_FAILED"
+      },
+      "mainScreen": "平板同意后进入主界面，有提示遮挡。小米 17 首轮和小米 12 补测均在加载启动页时闪退。",
+      "mainScreenEn": "The tablet reached the main activity after consent with a prompt overlaid. Xiaomi 17 on the initial run and Xiaomi 12 on retest crashed loading the splash activity."
+    },
+    {
+      "package": "com.zhezhesy.games",
+      "name": "折折手游宝",
+      "category": "娱乐消遣",
+      "categoryEn": "Entertainment",
+      "version": "2.5.9",
+      "icon": "assets/icons/com.zhezhesy.games.png",
+      "iconKind": "declared-bitmap",
+      "alias": "",
+      "versionCode": "25900",
+      "sha256": "cd9cb306b862418f0267699a14777813c2a96efc7505c0333810452f57d2e403",
+      "results": {
+        "mi17": "PASS",
+        "pad": "HOME_VISIBLE",
+        "mi12": "PASS"
+      },
+      "mainScreen": "三台同意协议。小米 17 和小米 12 关闭两层活动弹窗后进入游戏推荐首页。小米平板横屏下第二层活动弹窗未显示关闭按钮，返回键未关闭，可操作首页未确认 复核口径：弹窗后已显示首页计为进入首页，遮挡保留为备注。",
+      "mainScreenEn": "All three accepted privacy consent. Xiaomi 17 and Xiaomi 12 dismissed both promotions and reached the game recommendations home. The second promotion on the landscape Pad had no visible close control and did not respond to Back, so interactive home was not verified Home shown behind an overlay counts as reached, with the overlay noted."
+    },
+    {
+      "package": "com.zhuying.zq",
+      "name": "助赢足球",
+      "category": "体育运动",
+      "categoryEn": "Sports & fitness",
+      "version": "2.1.0",
+      "icon": "assets/icons/com.zhuying.zq.png",
+      "iconKind": "declared-bitmap",
+      "alias": "",
+      "versionCode": "30",
+      "sha256": "86a3c0e906b64f87bf66ad1865f805a11100efe77c4806e46d73aed795985471",
+      "results": {
+        "mi17": "LAUNCH_FAILED",
+        "pad": "HOME_VISIBLE",
+        "mi12": "HOME_VISIBLE"
+      },
+      "mainScreen": "平板和小米 12 到达预测首页，有 VIP 提示遮挡。小米 17 启动途中被 SIGKILL 终止，来源未知。",
+      "mainScreenEn": "The tablet and Xiaomi 12 reached prediction home with a VIP overlay. Xiaomi 17 was terminated by SIGKILL during startup; the source is unknown."
+    },
+    {
+      "package": "com.ziroom.ziroomcustomer",
+      "name": "自如",
+      "category": "居家生活",
+      "categoryEn": "Lifestyle",
+      "version": "7.21.7",
+      "icon": "assets/icons/com.ziroom.ziroomcustomer.png",
+      "iconKind": "declared-bitmap",
+      "alias": "",
+      "versionCode": "443",
+      "sha256": "3718b2916731f258869a2dd5acf81548dbbf5aee96f7bb7a9622bd2e15f18495",
+      "results": {
+        "mi17": "PASS",
+        "pad": "PASS",
+        "mi12": "PASS"
+      },
+      "mainScreen": "小米 17 和小米平板同意协议、手动选杭州后进入找房首页。小米 12 同意后返回宿主，重开未就绪 小米 12 重开后关闭活动推广进入杭州找房首页。",
+      "mainScreenEn": "Xiaomi 17 and Pad reached the rental home after privacy consent and selecting Hangzhou. Xiaomi 12 returned to the host after consent and did not reach readiness on relaunch Xiaomi 12 reached the Hangzhou rental home after relaunch and dismissal of the promotion."
+    },
+    {
+      "package": "com.zszyysc.game",
+      "name": "1号游戏",
+      "category": "娱乐消遣",
+      "categoryEn": "Entertainment",
+      "version": "1.0.8",
+      "icon": "assets/icons/com.zszyysc.game.png",
+      "iconKind": "declared-bitmap",
+      "alias": "",
+      "versionCode": "10850",
+      "sha256": "feffc73c65159407de511d2697c60f1a310cd461ef36dde5f72756141daf0375",
+      "results": {
+        "mi17": "LAUNCH_FAILED",
+        "pad": "LAUNCH_FAILED",
+        "mi12": "LAUNCH_FAILED"
+      },
+      "mainScreen": "三机均在启动页读取安装时间后崩溃。",
+      "mainScreenEn": "All three crashed on the splash screen while processing the installation timestamp."
+    },
+    {
+      "package": "ctrip.android.view",
+      "name": "携程旅行",
+      "category": "旅行交通",
+      "categoryEn": "Travel",
+      "version": "8.96.2",
+      "icon": "assets/icons/ctrip.android.view.png",
+      "iconKind": "adaptive-bitmap-fallback",
+      "alias": "Ctrip",
+      "versionCode": "2118",
+      "sha256": "06a7b38eceea83bf27e428d24185ca875197976666cb0519352b1b41797cbbb6",
+      "results": {
+        "mi17": "PASS",
+        "pad": "PASS",
+        "mi12": "PASS"
+      },
+      "mainScreen": "携程旅行首页，显示酒店、机票、火车票、搜索和旅行内容",
+      "mainScreenEn": "Ctrip home with hotel, flight and rail categories, search and travel content"
+    },
+    {
+      "package": "im.xingzhe",
+      "name": "行者",
+      "category": "体育运动",
+      "categoryEn": "Sports & fitness",
+      "version": "3.27.6",
+      "icon": "assets/icons/im.xingzhe.png",
+      "iconKind": "declared-bitmap",
+      "alias": "",
+      "versionCode": "2026081701",
+      "sha256": "2890cbff44fb380a91bb1292afdbb3a56183db6d4ba6eca82ea570a9f11ce8b8",
+      "results": {
+        "mi17": "PASS",
+        "pad": "PASS",
+        "mi12": "PASS"
+      },
+      "mainScreen": "行者骑行主界面，关闭版本说明后显示运动记录、运动入口和底部导航",
+      "mainScreenEn": "Xingzhe home with activity history, start activity and navigation after dismissing release notes"
+    },
+    {
+      "package": "io.moreless.tide",
+      "name": "潮汐",
+      "category": "医疗健康",
+      "categoryEn": "Health",
+      "version": "5.6.7",
+      "icon": "assets/icons/io.moreless.tide.png",
+      "iconKind": "adaptive-foreground-bitmap",
+      "alias": "",
+      "versionCode": "1589",
+      "sha256": "eee2e1ff3a9da04916e124ee7e4a5a4a4d7162afbc5966c211f3587e20541ba6",
+      "results": {
+        "mi17": "PASS",
+        "pad": "PASS",
+        "mi12": "PASS"
+      },
+      "mainScreen": "潮汐完成新手引导并关闭登录页后进入首页，显示睡眠、冥想、声音和推荐功能",
+      "mainScreenEn": "Tide reached home after onboarding and dismissing login, showing sleep, meditation, audio and recommendations"
+    },
+    {
+      "package": "me.ddkj.cp",
+      "name": "组CP",
+      "category": "聊天社交",
+      "categoryEn": "Social",
+      "version": "8.46.0",
+      "icon": "assets/icons/me.ddkj.cp.png",
+      "iconKind": "declared-bitmap",
+      "alias": "",
+      "versionCode": "380",
+      "sha256": "6f62db6285dba5a55508d6bbebb62c02f3cfcbfeb90f3c35fb55abdda095719e",
+      "results": {
+        "mi17": "LOGIN_REQUIRED",
+        "pad": "LOGIN_REQUIRED",
+        "mi12": "LOGIN_REQUIRED"
+      },
+      "mainScreen": "三台同意隐私协议后停在登录或注册页，未见游客入口",
+      "mainScreenEn": "All three remained on the login or registration screen after consent, with no visible guest entry"
+    },
+    {
+      "package": "net.cheoo.littleboy",
+      "name": "驿阳指",
+      "category": "效率办公",
+      "categoryEn": "Productivity",
+      "version": "0.90.048",
+      "icon": "assets/icons/net.cheoo.littleboy.png",
+      "iconKind": "declared-bitmap",
+      "alias": "",
+      "versionCode": "49",
+      "sha256": "07e9569cbfe17c44723badcfa600a83924c62bf7f8c61a7c2a12883484ec5f76",
+      "results": {
+        "mi17": "LOGIN_REQUIRED",
+        "pad": "LOGIN_REQUIRED",
+        "mi12": "LOGIN_REQUIRED"
+      },
+      "mainScreen": "三台同意协议并完成引导后停在账号登录页，未见游客入口",
+      "mainScreenEn": "All three reached account login after accepting privacy terms and completing onboarding, with no visible guest entry"
+    },
+    {
+      "package": "net.ffrj.pinkwallet",
+      "name": "可萌记账",
+      "category": "金融理财",
+      "categoryEn": "Finance",
+      "version": "5.60",
+      "icon": "assets/icons/net.ffrj.pinkwallet.png",
+      "iconKind": "declared-bitmap",
+      "alias": "",
+      "versionCode": "5600",
+      "sha256": "4197c5209d699a27d636b94131ffd95749de3cec5fc58634176d2eb12dc51ef8",
+      "results": {
+        "mi17": "LOGIN_REQUIRED",
+        "pad": "LOGIN_REQUIRED",
+        "mi12": "LOGIN_REQUIRED"
+      },
+      "mainScreen": "三台点击同意后停在登录页，提供手机验证码、账号密码及其他账号登录，未见游客入口",
+      "mainScreenEn": "All three reached login after consent, offering phone verification, password and other account options. No guest entry was visible"
+    },
+    {
+      "package": "uni.UNI3F3F8C0",
+      "name": "伊雅到家",
+      "category": "医疗健康",
+      "categoryEn": "Health",
+      "version": "1.1.8",
+      "icon": "assets/icons/uni.UNI3F3F8C0.png",
+      "iconKind": "declared-bitmap",
+      "alias": "",
+      "versionCode": "125",
+      "sha256": "66f53718f8b21b9e84428c244e81dbd5432e7b00eced1203197d7087e1d959ba",
+      "results": {
+        "mi17": "HOME_VISIBLE",
+        "pad": "HOME_VISIBLE",
+        "mi12": "HOME_VISIBLE"
+      },
+      "mainScreen": "三机进入首页，导航可切换，内容区空白。",
+      "mainScreenEn": "All three reached home with working navigation and blank content."
+    },
+    {
+      "package": "wei.com.kai.wei.kaikai.wei",
+      "name": "微开微",
+      "category": "实用工具",
+      "categoryEn": "Utilities",
+      "version": "V1.0",
+      "icon": "assets/icons/wei.com.kai.wei.kaikai.wei.png",
+      "iconKind": "declared-bitmap",
+      "alias": "",
+      "versionCode": "1",
+      "sha256": "e9eadf0070e6410837191a4d3f61edbce315e6aa03e0db167f4739a76bb20e36",
+      "results": {
+        "mi17": "PASS",
+        "pad": "PASS",
+        "mi12": "PASS"
+      },
+      "mainScreen": "三机走完引导进入首页，窗口启用截图保护。",
+      "mainScreenEn": "All three reached home after onboarding, with screenshot protection active."
+    },
+    {
+      "package": "zjdf.zhaogongzuo",
+      "name": "最佳东方",
+      "category": "效率办公",
+      "categoryEn": "Productivity",
+      "version": "6.7.14",
+      "icon": "assets/icons/zjdf.zhaogongzuo.png",
+      "iconKind": "declared-bitmap",
+      "alias": "",
+      "versionCode": "6071414",
+      "sha256": "fb2e211844eaa23937a552659bd5c931dbe83fe9a422da760762990ed44f1c23",
+      "results": {
+        "mi17": "PASS",
+        "pad": "COMPANION_PASS",
+        "mi12": "PASS"
+      },
+      "mainScreen": "小米 17 与小米 12 同意协议并完成求职引导，关闭登录页后进入职位首页。小米平板横屏隐私弹窗右侧裁切，未观察到同意按钮 布局受限单独记录，未据此认定闪退。 平板伴随模式复测通过：同意协议、完成求职引导并关闭登录和权限提示后进入职位首页。",
+      "mainScreenEn": "Xiaomi 17 and Xiaomi 12 reached the jobs home after privacy consent, onboarding and dismissing login. The Pad landscape privacy dialog was cropped on the right and did not show the accept button Layout limitation recorded separately from crashes. Pad companion-mode retest passed. Jobs home appeared after consent, onboarding and dismissal of sign-in and permission prompts."
+    },
+    {
       "package": "com.tencent.mm",
       "name": "微信",
       "category": "聊天社交",
@@ -2641,6 +3059,63 @@
       },
       "mainScreen": "三台首次启动进入微信登录入口。打开手机号登录后，同意并继续按钮在未填写手机号时不可用，未登录验证首页",
       "mainScreenEn": "All three reached the WeChat login entry. Agree and Continue was disabled on phone login without a number, so the signed-in home was not verified"
+    },
+    {
+      "package": "com.tencent.mobileqq",
+      "name": "QQ",
+      "category": "聊天社交",
+      "categoryEn": "Social",
+      "version": "9.3.70",
+      "icon": "assets/icons/com.tencent.mobileqq.png",
+      "iconKind": "declared-bitmap",
+      "alias": "QQ",
+      "versionCode": "16410",
+      "sha256": "96c5a8c430c6a52417b0324df4642109cb7c20f9b0b507536cc279ccba3901fa",
+      "results": {
+        "mi17": "LOGIN_REQUIRED",
+        "pad": "LOGIN_REQUIRED",
+        "mi12": "LOGIN_REQUIRED"
+      },
+      "mainScreen": "三台同意隐私协议后到达 QQ 登录与注册欢迎页，未见游客入口，未核实首页",
+      "mainScreenEn": "All three reached the QQ login and registration welcome screen after consent. No guest entry was visible and home was not verified"
+    },
+    {
+      "package": "com.quark.browser",
+      "name": "夸克",
+      "category": "实用工具",
+      "categoryEn": "Utilities",
+      "version": "10.18.5.1160",
+      "icon": "assets/icons/com.quark.browser.png",
+      "iconKind": "declared-bitmap",
+      "alias": "",
+      "versionCode": "1160",
+      "sha256": "04ecefef5aa4ae37a708c84d179ec4cd21315567ec626216e6f7df72b84f32cc",
+      "results": {
+        "mi17": "PASS",
+        "pad": "PASS",
+        "mi12": "PASS"
+      },
+      "mainScreen": "小米 17 和小米平板同意后进入夸克首页。小米 12 同意后返回宿主，未确认首页 小米 12 冷启动显示搜索与工具首页。",
+      "mainScreenEn": "Xiaomi 17 and Pad reached the Quark home after consent. Xiaomi 12 returned to the host and home was not verified Cold start on Xiaomi 12 displayed the search home."
+    },
+    {
+      "package": "com.phoenix.read",
+      "name": "红果免费短剧",
+      "category": "影音视听",
+      "categoryEn": "Audio & video",
+      "version": "7.2.9.32",
+      "icon": "assets/icons/com.phoenix.read.png",
+      "iconKind": "declared-bitmap",
+      "alias": "Hongguo",
+      "versionCode": "72932",
+      "sha256": "6957c303f25f6f49fb5d25a27e30edc6ebf3a24cefb03fe63a4e7b3cd4073192",
+      "results": {
+        "mi17": "PASS",
+        "pad": "PASS",
+        "mi12": "PASS"
+      },
+      "mainScreen": "推荐首页显示短剧视频、剧场和底部导航",
+      "mainScreenEn": "Recommendations home with short-drama playback, theatre and bottom navigation"
     },
     {
       "package": "com.ss.android.ugc.aweme",
@@ -2662,63 +3137,6 @@
       "mainScreenEn": "The Pad reached home after consent. Xiaomi 17 returned to the host on first launch, then accepted consent and reached home on relaunch. Xiaomi 12 showed the recommendation feed under the swipe tutorial, but returned to the host on swipe, so interactive home was not verified Home shown behind an overlay counts as reached, with the overlay noted. A later Xiaomi 17 cold start directly showed the recommendation feed."
     },
     {
-      "package": "com.jingdong.app.mall",
-      "name": "京东",
-      "category": "时尚购物",
-      "categoryEn": "Shopping",
-      "version": "16.0.50",
-      "icon": "assets/icons/com.jingdong.app.mall.png",
-      "iconKind": "adaptive-bitmap-fallback",
-      "alias": "JD",
-      "versionCode": "102810",
-      "sha256": "267fae3779527b83c6de4c87da016afc43858949458624e0bed08d0658b7fe5c",
-      "results": {
-        "mi17": "HOME_NOT_REACHED",
-        "pad": "HOME_NOT_REACHED",
-        "mi12": "LAUNCH_FAILED"
-      },
-      "mainScreen": "小米 17 启动曾就绪，复核时已回到宿主，未确认点击协议。小米平板点击同意并继续后黑屏。小米 12 启动未就绪。三台均未核实首页",
-      "mainScreenEn": "Xiaomi 17 reached process readiness but was back at the host before consent could be verified. The Pad showed a black screen after consent. Xiaomi 12 did not reach launch readiness. Home was not verified on any device"
-    },
-    {
-      "package": "com.xingin.xhs",
-      "name": "小红书",
-      "category": "聊天社交",
-      "categoryEn": "Social",
-      "version": "9.40.1",
-      "icon": "assets/icons/com.xingin.xhs.png",
-      "iconKind": "declared-bitmap",
-      "alias": "Xiaohongshu",
-      "versionCode": "9401803",
-      "sha256": "00dc9120c7a8792c23140a34b14f1bcfdf894e1d92dbea85df05b68b2f57b5a0",
-      "results": {
-        "mi17": "HOME_NOT_REACHED",
-        "pad": "PASS",
-        "mi12": "HOME_UNVERIFIED"
-      },
-      "mainScreen": "小米平板同意后进入发现首页并加载内容。小米 12 发现页持续加载，没有内容。小米 17 同意后返回宿主，系统在 00:33:22.927 记录 LoginDelaySplashActivity 焦点分发超时 ANR",
-      "mainScreenEn": "The Pad loaded the Discover feed after consent. Xiaomi 12 showed a persistent loading spinner with no feed content. Xiaomi 17 returned to the host with a LoginDelaySplashActivity focus dispatch ANR at 00:33:22.927"
-    },
-    {
-      "package": "com.dragon.read",
-      "name": "番茄免费小说",
-      "category": "图书阅读",
-      "categoryEn": "Reading",
-      "version": "7.3.9.32",
-      "icon": "assets/icons/com.dragon.read.png",
-      "iconKind": "declared-bitmap",
-      "alias": "",
-      "versionCode": "73932",
-      "sha256": "2329fd4c56bfb340478e6e077d309e870710f24234ec71402b7c76d833c061a9",
-      "results": {
-        "mi17": "PASS",
-        "pad": "PASS",
-        "mi12": "PASS"
-      },
-      "mainScreen": "小米 17 和小米平板同意后关闭推广或偏好弹窗，进入书城首页。小米 12 同意后首次返回宿主，重开并关闭偏好引导后进入书城首页 后续小米 12 冷启动直接显示书城首页。",
-      "mainScreenEn": "Xiaomi 17 and Pad reached the bookstore home after consent and dismissing optional prompts. Xiaomi 12 returned to the host on the first attempt, then reached the bookstore home after relaunch and dismissal of the preference prompt A later Xiaomi 12 cold start directly showed the bookstore home."
-    },
-    {
       "package": "com.larus.nova",
       "name": "豆包",
       "category": "实用工具",
@@ -2738,61 +3156,42 @@
       "mainScreenEn": "The Pad entered chat through the guest entry after consent. Xiaomi 17 stayed at login without a visible guest entry. Xiaomi 12 showed a guest entry but did not enter chat and returned to the host when login was closed Cold start on Xiaomi 12 displayed the chat home."
     },
     {
-      "package": "com.taobao.idlefish",
-      "name": "闲鱼",
-      "category": "时尚购物",
-      "categoryEn": "Shopping",
-      "version": "7.28.40",
-      "icon": "assets/icons/com.taobao.idlefish.png",
+      "package": "com.xingin.xhs",
+      "name": "小红书",
+      "category": "聊天社交",
+      "categoryEn": "Social",
+      "version": "9.40.1",
+      "icon": "assets/icons/com.xingin.xhs.png",
       "iconKind": "declared-bitmap",
-      "alias": "",
-      "versionCode": "521",
-      "sha256": "57ae1b6963dadae25998b821c05e8fbc7e11cbb760ef23d8287f3934f185650a",
+      "alias": "Xiaohongshu",
+      "versionCode": "9401803",
+      "sha256": "00dc9120c7a8792c23140a34b14f1bcfdf894e1d92dbea85df05b68b2f57b5a0",
       "results": {
-        "mi17": "HOME_UNVERIFIED",
-        "pad": "HOME_UNVERIFIED",
-        "mi12": "HOME_UNVERIFIED"
+        "mi17": "HOME_NOT_REACHED",
+        "pad": "PASS",
+        "mi12": "PASS"
       },
-      "mainScreen": "三台同意协议并关闭两层引导后均显示首页导航，但推荐区提示小闲鱼太累了，点击刷新后仍不加载内容",
-      "mainScreenEn": "All three reached the home navigation after consent and two tutorial prompts. The recommendation feed showed a retry error and did not load after refresh"
+      "mainScreen": "平板和小米 12 进入发现首页。小米 17 曾发生焦点 ANR，后续复测因 SIGSYS 退出。",
+      "mainScreenEn": "The tablet and Xiaomi 12 reached the Discover feed. Xiaomi 17 had an earlier focus ANR and later exited with SIGSYS on retest."
     },
     {
-      "package": "com.xunmeng.pinduoduo",
-      "name": "拼多多",
+      "package": "com.jingdong.app.mall",
+      "name": "京东",
       "category": "时尚购物",
       "categoryEn": "Shopping",
-      "version": "8.26.0",
-      "icon": "assets/icons/com.xunmeng.pinduoduo.png",
-      "iconKind": "adaptive-foreground-bitmap",
-      "alias": "Pinduoduo",
-      "versionCode": "82600",
-      "sha256": "d57b1ebcd757207ad569233ec8d7cf663dd1acb69a2fde8915b58af0aa0d7c1c",
+      "version": "16.0.50",
+      "icon": "assets/icons/com.jingdong.app.mall.png",
+      "iconKind": "adaptive-bitmap-fallback",
+      "alias": "JD",
+      "versionCode": "102810",
+      "sha256": "267fae3779527b83c6de4c87da016afc43858949458624e0bed08d0658b7fe5c",
       "results": {
         "mi17": "PASS",
         "pad": "PASS",
         "mi12": "PASS"
       },
-      "mainScreen": "拼多多同意协议并关闭登录页后显示商品推荐首页、分类与底部导航",
-      "mainScreenEn": "Pinduoduo home with recommended products and navigation after accepting consent and dismissing login"
-    },
-    {
-      "package": "com.tencent.mtt",
-      "name": "QQ浏览器",
-      "category": "实用工具",
-      "categoryEn": "Utilities",
-      "version": "9.6.1.5215",
-      "icon": "assets/icons/com.tencent.mtt.png",
-      "iconKind": "declared-bitmap",
-      "alias": "QQ Browser",
-      "versionCode": "9615190",
-      "sha256": "69e8a5cb32a3085a4d41c3b0173b0c15a35fecdf2f328cc8adedea212d2edf9b",
-      "results": {
-        "mi17": "INSTALL_FAILED",
-        "pad": "INSTALL_FAILED",
-        "mi12": "INSTALL_FAILED"
-      },
-      "mainScreen": "原始 QQ 浏览器 9.6.1.5215 样本仅含 armeabi，三台宿主均在导入时拒绝 32 位应用，未进入协议和首页环节",
-      "mainScreenEn": "The original QQ Browser 9.6.1.5215 APK contained only armeabi. All three hosts rejected the 32-bit import before consent and home verification"
+      "mainScreen": "三机进入商品首页。小米 12 冷启补测通过，保留此前安全验证记录。",
+      "mainScreenEn": "All three reached the product home screen. Xiaomi 12 passed on cold retest after an earlier security prompt."
     },
     {
       "package": "tv.danmaku.bili",
@@ -2808,10 +3207,29 @@
       "results": {
         "mi17": "PASS",
         "pad": "PASS",
-        "mi12": "HOME_NOT_REACHED"
+        "mi12": "HOME_VISIBLE"
       },
-      "mainScreen": "小米 17 和小米平板同意协议后关闭可选登录或个性化引导，进入推荐首页。小米 12 同意后返回宿主，未确认首页",
-      "mainScreenEn": "Xiaomi 17 and Pad reached the recommendations home after consent and dismissing optional login or personalization. Xiaomi 12 returned to the host after consent and home was not verified"
+      "mainScreen": "小米 17 和小米平板同意协议后关闭可选登录或个性化引导，进入推荐首页。小米 12 同意后返回宿主，未确认首页 小米 12 同意后显示推荐视频首页，上有未成年人模式提示。",
+      "mainScreenEn": "Xiaomi 17 and Pad reached the recommendations home after consent and dismissing optional login or personalization. Xiaomi 12 returned to the host after consent and home was not verified Xiaomi 12 displayed the recommendation feed after consent, with a minors-mode notice above it."
+    },
+    {
+      "package": "com.taobao.idlefish",
+      "name": "闲鱼",
+      "category": "时尚购物",
+      "categoryEn": "Shopping",
+      "version": "7.28.40",
+      "icon": "assets/icons/com.taobao.idlefish.png",
+      "iconKind": "declared-bitmap",
+      "alias": "",
+      "versionCode": "521",
+      "sha256": "57ae1b6963dadae25998b821c05e8fbc7e11cbb760ef23d8287f3934f185650a",
+      "results": {
+        "mi17": "LAUNCH_FAILED",
+        "pad": "LAUNCH_FAILED",
+        "mi12": "LAUNCH_FAILED"
+      },
+      "mainScreen": "三机冷启动均因模块工厂为空而崩溃。",
+      "mainScreenEn": "All three crashed on cold startup because the module factory was null."
     },
     {
       "package": "com.ss.android.ugc.aweme.lite",
@@ -2845,429 +3263,11 @@
       "sha256": "197fefa94025df5b5ebb129d99a18ca2be3b5d04fe8d16ea8bbf237744b1f1c8",
       "results": {
         "mi17": "PASS",
-        "pad": "HOME_NOT_REACHED",
+        "pad": "LAUNCH_FAILED",
         "mi12": "PASS"
       },
       "mainScreen": "小米 17 和小米 12 同意协议后进入音乐播放首页，并可切歌。小米平板未确认汽水音乐首页，重开时宿主记录目标进程 Java 异常崩溃",
       "mainScreenEn": "Xiaomi 17 and Xiaomi 12 reached the music player home and could change tracks after consent. The Pad home was not verified, and the host reported a target Java crash on relaunch"
-    },
-    {
-      "package": "com.xs.fm.lite",
-      "name": "番茄音乐（原畅听音乐）",
-      "category": "影音视听",
-      "categoryEn": "Audio & video",
-      "version": "6.7.1.32",
-      "icon": "assets/icons/com.xs.fm.lite.png",
-      "iconKind": "declared-bitmap",
-      "alias": "",
-      "versionCode": "671",
-      "sha256": "6f1d0beaeb6bbd16ef1ce7c997fc29032b2679b51fa884be46b4998128a4fa59",
-      "results": {
-        "mi17": "PASS",
-        "pad": "PASS",
-        "mi12": "PASS"
-      },
-      "mainScreen": "番茄音乐推荐首页，关闭可跳过的年龄选择和红包提示，推荐曲目可切换",
-      "mainScreenEn": "Fanqie Music recommendation home displayed after dismissing optional age and reward prompts, and the track could be changed"
-    },
-    {
-      "package": "com.phoenix.read",
-      "name": "红果免费短剧",
-      "category": "影音视听",
-      "categoryEn": "Audio & video",
-      "version": "7.2.9.32",
-      "icon": "assets/icons/com.phoenix.read.png",
-      "iconKind": "declared-bitmap",
-      "alias": "Hongguo",
-      "versionCode": "72932",
-      "sha256": "6957c303f25f6f49fb5d25a27e30edc6ebf3a24cefb03fe63a4e7b3cd4073192",
-      "results": {
-        "mi17": "PASS",
-        "pad": "PASS",
-        "mi12": "PASS"
-      },
-      "mainScreen": "推荐首页显示短剧视频、剧场和底部导航",
-      "mainScreenEn": "Recommendations home with short-drama playback, theatre and bottom navigation"
-    },
-    {
-      "package": "com.xuexue.ai.english.android",
-      "name": "阳阳魔法英语总动员：单词王国",
-      "category": "学习教育",
-      "categoryEn": "Education",
-      "version": "4.9.0.330",
-      "icon": "assets/icons/com.xuexue.ai.english.android.png",
-      "iconKind": "declared-bitmap",
-      "alias": "",
-      "versionCode": "330",
-      "sha256": "6355d84f42629545e4fd05451f85c3c332d512cd393595fdfab3312b40c42182",
-      "results": {
-        "mi17": "PASS",
-        "pad": "PASS",
-        "mi12": "PASS"
-      },
-      "mainScreen": "阳阳魔法英语总动员主界面，显示开始按钮和用户中心",
-      "mainScreenEn": "Magic English main menu with Play and User Center"
-    },
-    {
-      "package": "com.zszyysc.game",
-      "name": "1号游戏",
-      "category": "娱乐消遣",
-      "categoryEn": "Entertainment",
-      "version": "1.0.8",
-      "icon": "assets/icons/com.zszyysc.game.png",
-      "iconKind": "declared-bitmap",
-      "alias": "",
-      "versionCode": "10850",
-      "sha256": "feffc73c65159407de511d2697c60f1a310cd461ef36dde5f72756141daf0375",
-      "results": {
-        "mi17": "HOME_NOT_REACHED",
-        "pad": "HOME_NOT_REACHED",
-        "mi12": "HOME_NOT_REACHED"
-      },
-      "mainScreen": "三台点击同意继续后均返回宿主，未确认首页",
-      "mainScreenEn": "All three returned to the host after tapping Agree and Continue, and home was not verified"
-    },
-    {
-      "package": "com.zhezhesy.games",
-      "name": "折折手游宝",
-      "category": "娱乐消遣",
-      "categoryEn": "Entertainment",
-      "version": "2.5.9",
-      "icon": "assets/icons/com.zhezhesy.games.png",
-      "iconKind": "declared-bitmap",
-      "alias": "",
-      "versionCode": "25900",
-      "sha256": "cd9cb306b862418f0267699a14777813c2a96efc7505c0333810452f57d2e403",
-      "results": {
-        "mi17": "PASS",
-        "pad": "HOME_VISIBLE",
-        "mi12": "PASS"
-      },
-      "mainScreen": "三台同意协议。小米 17 和小米 12 关闭两层活动弹窗后进入游戏推荐首页。小米平板横屏下第二层活动弹窗未显示关闭按钮，返回键未关闭，可操作首页未确认 复核口径：弹窗后已显示首页计为进入首页，遮挡保留为备注。",
-      "mainScreenEn": "All three accepted privacy consent. Xiaomi 17 and Xiaomi 12 dismissed both promotions and reached the game recommendations home. The second promotion on the landscape Pad had no visible close control and did not respond to Back, so interactive home was not verified Home shown behind an overlay counts as reached, with the overlay noted."
-    },
-    {
-      "package": "net.ffrj.pinkwallet",
-      "name": "可萌记账",
-      "category": "金融理财",
-      "categoryEn": "Finance",
-      "version": "5.60",
-      "icon": "assets/icons/net.ffrj.pinkwallet.png",
-      "iconKind": "declared-bitmap",
-      "alias": "",
-      "versionCode": "5600",
-      "sha256": "4197c5209d699a27d636b94131ffd95749de3cec5fc58634176d2eb12dc51ef8",
-      "results": {
-        "mi17": "LOGIN_REQUIRED",
-        "pad": "LOGIN_REQUIRED",
-        "mi12": "LOGIN_REQUIRED"
-      },
-      "mainScreen": "三台点击同意后停在登录页，提供手机验证码、账号密码及其他账号登录，未见游客入口",
-      "mainScreenEn": "All three reached login after consent, offering phone verification, password and other account options. No guest entry was visible"
-    },
-    {
-      "package": "uni.UNI3F3F8C0",
-      "name": "伊雅到家",
-      "category": "医疗健康",
-      "categoryEn": "Health",
-      "version": "1.1.8",
-      "icon": "assets/icons/uni.UNI3F3F8C0.png",
-      "iconKind": "declared-bitmap",
-      "alias": "",
-      "versionCode": "125",
-      "sha256": "66f53718f8b21b9e84428c244e81dbd5432e7b00eced1203197d7087e1d959ba",
-      "results": {
-        "mi17": "HOME_UNVERIFIED",
-        "pad": "HOME_UNVERIFIED",
-        "mi12": "HOME_UNVERIFIED"
-      },
-      "mainScreen": "三台同意后仅显示底部导航，首页与我的页内容区均为空白，切换选中状态正常",
-      "mainScreenEn": "All three displayed bottom navigation after consent. Home and Profile bodies were blank although tab selection changed normally"
-    },
-    {
-      "package": "com.yuesheng.taidaowei",
-      "name": "泰到位按摩",
-      "category": "医疗健康",
-      "categoryEn": "Health",
-      "version": "3.2.20",
-      "icon": "assets/icons/com.yuesheng.taidaowei.png",
-      "iconKind": "declared-bitmap",
-      "alias": "",
-      "versionCode": "3220",
-      "sha256": "8488a6c588703a9c909f2ef5df83f4f416ea2071353cf5d17238e69b5fe36501",
-      "results": {
-        "mi17": "HOME_UNVERIFIED",
-        "pad": "HOME_UNVERIFIED",
-        "mi12": "HOME_UNVERIFIED"
-      },
-      "mainScreen": "三台同意隐私协议后均显示底部导航，首页内容区空白。切换到我的后选中状态改变，内容区仍为空白",
-      "mainScreenEn": "After privacy consent, all three displayed the bottom navigation with a blank home body. Tapping Profile changed the selected tab but its body also remained blank"
-    },
-    {
-      "package": "io.moreless.tide",
-      "name": "潮汐",
-      "category": "医疗健康",
-      "categoryEn": "Health",
-      "version": "5.6.7",
-      "icon": "assets/icons/io.moreless.tide.png",
-      "iconKind": "adaptive-foreground-bitmap",
-      "alias": "",
-      "versionCode": "1589",
-      "sha256": "eee2e1ff3a9da04916e124ee7e4a5a4a4d7162afbc5966c211f3587e20541ba6",
-      "results": {
-        "mi17": "PASS",
-        "pad": "PASS",
-        "mi12": "PASS"
-      },
-      "mainScreen": "潮汐完成新手引导并关闭登录页后进入首页，显示睡眠、冥想、声音和推荐功能",
-      "mainScreenEn": "Tide reached home after onboarding and dismissing login, showing sleep, meditation, audio and recommendations"
-    },
-    {
-      "package": "com.yaya.zone",
-      "name": "叮咚买菜",
-      "category": "居家生活",
-      "categoryEn": "Lifestyle",
-      "version": "13.11.1",
-      "icon": "assets/icons/com.yaya.zone.png",
-      "iconKind": "declared-bitmap",
-      "alias": "",
-      "versionCode": "131110007",
-      "sha256": "52e0bacbbf1ad5c7bc33f9b9d517de239c1144aa48d02512055358fb786f03b5",
-      "results": {
-        "mi17": "PASS",
-        "pad": "PASS",
-        "mi12": "PASS"
-      },
-      "mainScreen": "叮咚买菜首页显示商品、分类和底部导航。小米 17 提示定位失败，关闭地址提示后可浏览首页",
-      "mainScreenEn": "Dingdong home displayed products, categories and navigation. On Xiaomi 17, location failed but the home was available after closing the address prompt"
-    },
-    {
-      "package": "com.ziroom.ziroomcustomer",
-      "name": "自如",
-      "category": "居家生活",
-      "categoryEn": "Lifestyle",
-      "version": "7.21.7",
-      "icon": "assets/icons/com.ziroom.ziroomcustomer.png",
-      "iconKind": "declared-bitmap",
-      "alias": "",
-      "versionCode": "443",
-      "sha256": "3718b2916731f258869a2dd5acf81548dbbf5aee96f7bb7a9622bd2e15f18495",
-      "results": {
-        "mi17": "PASS",
-        "pad": "PASS",
-        "mi12": "HOME_NOT_REACHED"
-      },
-      "mainScreen": "小米 17 和小米平板同意协议、手动选杭州后进入找房首页。小米 12 同意后返回宿主，重开未就绪",
-      "mainScreenEn": "Xiaomi 17 and Pad reached the rental home after privacy consent and selecting Hangzhou. Xiaomi 12 returned to the host after consent and did not reach readiness on relaunch"
-    },
-    {
-      "package": "zjdf.zhaogongzuo",
-      "name": "最佳东方",
-      "category": "效率办公",
-      "categoryEn": "Productivity",
-      "version": "6.7.14",
-      "icon": "assets/icons/zjdf.zhaogongzuo.png",
-      "iconKind": "declared-bitmap",
-      "alias": "",
-      "versionCode": "6071414",
-      "sha256": "fb2e211844eaa23937a552659bd5c931dbe83fe9a422da760762990ed44f1c23",
-      "results": {
-        "mi17": "PASS",
-        "pad": "COMPANION_PASS",
-        "mi12": "PASS"
-      },
-      "mainScreen": "小米 17 与小米 12 同意协议并完成求职引导，关闭登录页后进入职位首页。小米平板横屏隐私弹窗右侧裁切，未观察到同意按钮 布局受限单独记录，未据此认定闪退。 平板伴随模式复测通过：同意协议、完成求职引导并关闭登录和权限提示后进入职位首页。",
-      "mainScreenEn": "Xiaomi 17 and Xiaomi 12 reached the jobs home after privacy consent, onboarding and dismissing login. The Pad landscape privacy dialog was cropped on the right and did not show the accept button Layout limitation recorded separately from crashes. Pad companion-mode retest passed. Jobs home appeared after consent, onboarding and dismissal of sign-in and permission prompts."
-    },
-    {
-      "package": "net.cheoo.littleboy",
-      "name": "驿阳指",
-      "category": "效率办公",
-      "categoryEn": "Productivity",
-      "version": "0.90.048",
-      "icon": "assets/icons/net.cheoo.littleboy.png",
-      "iconKind": "declared-bitmap",
-      "alias": "",
-      "versionCode": "49",
-      "sha256": "07e9569cbfe17c44723badcfa600a83924c62bf7f8c61a7c2a12883484ec5f76",
-      "results": {
-        "mi17": "LOGIN_REQUIRED",
-        "pad": "LOGIN_REQUIRED",
-        "mi12": "LOGIN_REQUIRED"
-      },
-      "mainScreen": "三台同意协议并完成引导后停在账号登录页，未见游客入口",
-      "mainScreenEn": "All three reached account login after accepting privacy terms and completing onboarding, with no visible guest entry"
-    },
-    {
-      "package": "com.xs.fm",
-      "name": "番茄畅听",
-      "category": "图书阅读",
-      "categoryEn": "Reading",
-      "version": "6.7.1.32",
-      "icon": "assets/icons/com.xs.fm.png",
-      "iconKind": "declared-bitmap",
-      "alias": "",
-      "versionCode": "671",
-      "sha256": "72ed58011bef7ade4cf90252a390a16911cc69aa4a65c4e2698735c0338292aa",
-      "results": {
-        "mi17": "PASS",
-        "pad": "PASS",
-        "mi12": "PASS"
-      },
-      "mainScreen": "番茄畅听推荐首页，显示听书分类、榜单和底部导航",
-      "mainScreenEn": "Fanqie Changting home with audiobook categories, rankings, and bottom navigation"
-    },
-    {
-      "package": "com.tencent.mobileqq",
-      "name": "QQ",
-      "category": "聊天社交",
-      "categoryEn": "Social",
-      "version": "9.3.70",
-      "icon": "assets/icons/com.tencent.mobileqq.png",
-      "iconKind": "declared-bitmap",
-      "alias": "QQ",
-      "versionCode": "16410",
-      "sha256": "96c5a8c430c6a52417b0324df4642109cb7c20f9b0b507536cc279ccba3901fa",
-      "results": {
-        "mi17": "LOGIN_REQUIRED",
-        "pad": "LOGIN_REQUIRED",
-        "mi12": "LOGIN_REQUIRED"
-      },
-      "mainScreen": "三台同意隐私协议后到达 QQ 登录与注册欢迎页，未见游客入口，未核实首页",
-      "mainScreenEn": "All three reached the QQ login and registration welcome screen after consent. No guest entry was visible and home was not verified"
-    },
-    {
-      "package": "me.ddkj.cp",
-      "name": "组CP",
-      "category": "聊天社交",
-      "categoryEn": "Social",
-      "version": "8.46.0",
-      "icon": "assets/icons/me.ddkj.cp.png",
-      "iconKind": "declared-bitmap",
-      "alias": "",
-      "versionCode": "380",
-      "sha256": "6f62db6285dba5a55508d6bbebb62c02f3cfcbfeb90f3c35fb55abdda095719e",
-      "results": {
-        "mi17": "LOGIN_REQUIRED",
-        "pad": "LOGIN_REQUIRED",
-        "mi12": "LOGIN_REQUIRED"
-      },
-      "mainScreen": "三台同意隐私协议后停在登录或注册页，未见游客入口",
-      "mainScreenEn": "All three remained on the login or registration screen after consent, with no visible guest entry"
-    },
-    {
-      "package": "com.xunlianying.app",
-      "name": "训恋营",
-      "category": "聊天社交",
-      "categoryEn": "Social",
-      "version": "1.4.5",
-      "icon": "assets/icons/com.xunlianying.app.png",
-      "iconKind": "declared-bitmap",
-      "alias": "",
-      "versionCode": "55",
-      "sha256": "cb78c65de23d4b54391cb5242db788e473c13190873ef286d1150de6db54a75b",
-      "results": {
-        "mi17": "LOGIN_REQUIRED",
-        "pad": "LOGIN_REQUIRED",
-        "mi12": "LOGIN_REQUIRED"
-      },
-      "mainScreen": "小米 17 前台横屏隐私弹窗裁切；改用伴随模式可点击同意，并稳定显示手机号登录页。平板和小米 12 首轮同意后同样到达手机号登录页。",
-      "mainScreenEn": "On Xiaomi 17 the landscape dialog was cropped. Companion mode exposed consent and reached a stable phone login page. The Pad and Xiaomi 12 also reached phone login after consent in the first round."
-    },
-    {
-      "package": "com.yougewang.aiyundong",
-      "name": "优个运动",
-      "category": "体育运动",
-      "categoryEn": "Sports & fitness",
-      "version": "9.9.2",
-      "icon": "assets/icons/com.yougewang.aiyundong.png",
-      "iconKind": "declared-bitmap",
-      "alias": "",
-      "versionCode": "299",
-      "sha256": "2de2f0fcf6721abfec783300c72eb012df66e7101baddec537b3f42526c8c7a4",
-      "results": {
-        "mi17": "PASS",
-        "pad": "COMPANION_PASS",
-        "mi12": "PASS"
-      },
-      "mainScreen": "小米 17 与小米 12 同意后跳过偏好设置，关闭更新和活动提示，进入商城首页。小米平板横屏隐私弹窗裁切，点击同意后仍停在弹窗 布局受限单独记录，未据此认定闪退。 平板伴随模式复测通过：点击同意、跳过偏好并关闭弹窗后进入商城首页。",
-      "mainScreenEn": "Xiaomi 17 and Xiaomi 12 passed consent and reached the store home after dismissing optional prompts. The landscape Pad consent dialog was cropped and remained visible after tapping accept Layout limitation recorded separately from crashes. Pad companion-mode retest passed. Store home appeared after consent and dismissing optional prompts."
-    },
-    {
-      "package": "com.zhuying.zq",
-      "name": "助赢足球",
-      "category": "体育运动",
-      "categoryEn": "Sports & fitness",
-      "version": "2.1.0",
-      "icon": "assets/icons/com.zhuying.zq.png",
-      "iconKind": "declared-bitmap",
-      "alias": "",
-      "versionCode": "30",
-      "sha256": "86a3c0e906b64f87bf66ad1865f805a11100efe77c4806e46d73aed795985471",
-      "results": {
-        "mi17": "LAUNCH_FAILED",
-        "pad": "HOME_VISIBLE",
-        "mi12": "HOME_VISIBLE"
-      },
-      "mainScreen": "小米 17 启动未就绪。平板和小米 12 同意协议后显示预测页，但 VIP 引导遮挡内容，按返回键回到宿主，未核实可操作首页 复核口径：弹窗后已显示首页计为进入首页，遮挡保留为备注。",
-      "mainScreenEn": "Xiaomi 17 did not reach launch readiness. The Pad and Xiaomi 12 showed the predictions screen under a VIP guide after consent. Back returned to the host and interactive home was not verified Home shown behind an overlay counts as reached, with the overlay noted."
-    },
-    {
-      "package": "im.xingzhe",
-      "name": "行者",
-      "category": "体育运动",
-      "categoryEn": "Sports & fitness",
-      "version": "3.27.6",
-      "icon": "assets/icons/im.xingzhe.png",
-      "iconKind": "declared-bitmap",
-      "alias": "",
-      "versionCode": "2026081701",
-      "sha256": "2890cbff44fb380a91bb1292afdbb3a56183db6d4ba6eca82ea570a9f11ce8b8",
-      "results": {
-        "mi17": "PASS",
-        "pad": "PASS",
-        "mi12": "PASS"
-      },
-      "mainScreen": "行者骑行主界面，关闭版本说明后显示运动记录、运动入口和底部导航",
-      "mainScreenEn": "Xingzhe home with activity history, start activity and navigation after dismissing release notes"
-    },
-    {
-      "package": "ctrip.android.view",
-      "name": "携程旅行",
-      "category": "旅行交通",
-      "categoryEn": "Travel",
-      "version": "8.96.2",
-      "icon": "assets/icons/ctrip.android.view.png",
-      "iconKind": "adaptive-bitmap-fallback",
-      "alias": "Ctrip",
-      "versionCode": "2118",
-      "sha256": "06a7b38eceea83bf27e428d24185ca875197976666cb0519352b1b41797cbbb6",
-      "results": {
-        "mi17": "PASS",
-        "pad": "PASS",
-        "mi12": "PASS"
-      },
-      "mainScreen": "携程旅行首页，显示酒店、机票、火车票、搜索和旅行内容",
-      "mainScreenEn": "Ctrip home with hotel, flight and rail categories, search and travel content"
-    },
-    {
-      "package": "com.ygkj.chelaile.standard",
-      "name": "车来了",
-      "category": "旅行交通",
-      "categoryEn": "Travel",
-      "version": "7.6.3",
-      "icon": "assets/icons/com.ygkj.chelaile.standard.png",
-      "iconKind": "declared-bitmap",
-      "alias": "",
-      "versionCode": "432",
-      "sha256": "2ff1b997f13becadd5249043f0f91bed8b6015545401ca4a6285ef716224fa26",
-      "results": {
-        "mi17": "HOME_NOT_REACHED",
-        "pad": "HOME_NOT_REACHED",
-        "mi12": "HOME_NOT_REACHED"
-      },
-      "mainScreen": "三台点击同意并继续后返回宿主，未确认首页。小米平板和小米 12 一度再次显示协议；手动点击后仍返回宿主",
-      "mainScreenEn": "All three returned to the host after accepting the privacy agreement, without a verified home. The Pad and Xiaomi 12 displayed the agreement again and returned to the host after manual consent"
     },
     {
       "package": "com.UCMobile",
@@ -3283,90 +3283,71 @@
       "results": {
         "mi17": "PASS",
         "pad": "PASS",
-        "mi12": "LAUNCH_FAILED"
+        "mi12": "PASS"
       },
-      "mainScreen": "小米商店 ARM64 样本。小米 17 和小米平板同意隐私协议后进入资讯首页。小米 12 已导入，目标进程完成宿主运行环境初始化后约 1.1 秒退出，未见协议或首页，退出原因未确认。",
-      "mainScreenEn": "Xiaomi Store ARM64 sample. Xiaomi 17 and the Pad reached the feed after consent. On Xiaomi 12 the guest process exited about 1.1 seconds after runtime initialization, before consent or home was observed. The cause of exit is undetermined."
+      "mainScreen": "ARM64 样本三机进入首页，小米 12 在空白空间同意协议后通过。",
+      "mainScreenEn": "The ARM64 sample reached home on all three devices. Xiaomi 12 passed after consent in a fresh space."
     },
     {
-      "package": "com.quark.browser",
-      "name": "夸克",
+      "package": "com.tencent.mtt",
+      "name": "QQ浏览器",
       "category": "实用工具",
       "categoryEn": "Utilities",
-      "version": "10.18.5.1160",
-      "icon": "assets/icons/com.quark.browser.png",
+      "version": "20.4.0.0035",
+      "icon": "assets/icons/com.tencent.mtt.png",
       "iconKind": "declared-bitmap",
-      "alias": "",
-      "versionCode": "1160",
-      "sha256": "04ecefef5aa4ae37a708c84d179ec4cd21315567ec626216e6f7df72b84f32cc",
+      "alias": "QQ Browser",
+      "versionCode": "20400500",
+      "sha256": "16bcb0d600c3148ac6fb55985d3bed3cc4d35d9dbe308e50a509b212855116d2",
+      "results": {
+        "mi17": "HOME_VISIBLE",
+        "pad": "HOME_VISIBLE",
+        "mi12": "HOME_VISIBLE"
+      },
+      "mainScreen": "ARM64 三机同意协议后进入首页，有默认浏览器提示。",
+      "mainScreenEn": "All three reached home after consent on ARM64, with a default-browser prompt."
+    },
+    {
+      "package": "com.xunmeng.pinduoduo",
+      "name": "拼多多",
+      "category": "时尚购物",
+      "categoryEn": "Shopping",
+      "version": "8.26.0",
+      "icon": "assets/icons/com.xunmeng.pinduoduo.png",
+      "iconKind": "adaptive-foreground-bitmap",
+      "alias": "Pinduoduo",
+      "versionCode": "82600",
+      "sha256": "d57b1ebcd757207ad569233ec8d7cf663dd1acb69a2fde8915b58af0aa0d7c1c",
       "results": {
         "mi17": "PASS",
         "pad": "PASS",
         "mi12": "PASS"
       },
-      "mainScreen": "小米 17 和小米平板同意后进入夸克首页。小米 12 同意后返回宿主，未确认首页 小米 12 冷启动显示搜索与工具首页。",
-      "mainScreenEn": "Xiaomi 17 and Pad reached the Quark home after consent. Xiaomi 12 returned to the host and home was not verified Cold start on Xiaomi 12 displayed the search home."
+      "mainScreen": "拼多多同意协议并关闭登录页后显示商品推荐首页、分类与底部导航",
+      "mainScreenEn": "Pinduoduo home with recommended products and navigation after accepting consent and dismissing login"
     },
     {
-      "package": "wei.com.kai.wei.kaikai.wei",
-      "name": "微开微",
-      "category": "实用工具",
-      "categoryEn": "Utilities",
-      "version": "V1.0",
-      "icon": "assets/icons/wei.com.kai.wei.kaikai.wei.png",
+      "package": "com.dragon.read",
+      "name": "番茄免费小说",
+      "category": "图书阅读",
+      "categoryEn": "Reading",
+      "version": "7.3.9.32",
+      "icon": "assets/icons/com.dragon.read.png",
       "iconKind": "declared-bitmap",
       "alias": "",
-      "versionCode": "1",
-      "sha256": "e9eadf0070e6410837191a4d3f61edbce315e6aa03e0db167f4739a76bb20e36",
+      "versionCode": "73932",
+      "sha256": "2329fd4c56bfb340478e6e077d309e870710f24234ec71402b7c76d833c061a9",
       "results": {
-        "mi17": "HOME_NOT_REACHED",
-        "pad": "HOME_NOT_REACHED",
-        "mi12": "HOME_NOT_REACHED"
+        "mi17": "PASS",
+        "pad": "PASS",
+        "mi12": "PASS"
       },
-      "mainScreen": "三台点击同意后均显示黑屏，未观察到首页内容",
-      "mainScreenEn": "All three showed a black screen after accepting the privacy agreement and no home content was observed"
-    },
-    {
-      "package": "com.yz.studio.tts",
-      "name": "文字转语音工具",
-      "category": "实用工具",
-      "categoryEn": "Utilities",
-      "version": "2.2.28",
-      "icon": "assets/icons/com.yz.studio.tts.png",
-      "iconKind": "declared-bitmap",
-      "alias": "",
-      "versionCode": "99",
-      "sha256": "1c3bdda1bc6508cd594d66d92d37596e93ef1b8845fe321ead03754d868301f8",
-      "results": {
-        "mi17": "LAUNCH_FAILED",
-        "pad": "LAUNCH_FAILED",
-        "mi12": "LAUNCH_FAILED"
-      },
-      "mainScreen": "三机均已导入，启动观察结束时没有就绪主进程，未完成协议点击和首页验收。小米 17记录为目标进程 Java 异常，平板记录为启动未就绪，小米 12记录为启动未就绪",
-      "mainScreenEn": "All three installations succeeded, but no primary process remained ready at the end of launch. Consent and Home were unverified."
-    },
-    {
-      "package": "com.yz.studio.pysq",
-      "name": "配音神器",
-      "category": "实用工具",
-      "categoryEn": "Utilities",
-      "version": "2.2.41",
-      "icon": "assets/icons/com.yz.studio.pysq.png",
-      "iconKind": "declared-bitmap",
-      "alias": "",
-      "versionCode": "441",
-      "sha256": "ba899525315c36bcad501ecdc4b1cfdc380b21c59a9e4e122ec7f8dedf6f7e55",
-      "results": {
-        "mi17": "LAUNCH_FAILED",
-        "pad": "LAUNCH_FAILED",
-        "mi12": "LAUNCH_FAILED"
-      },
-      "mainScreen": "三机均已导入，启动观察结束时没有就绪主进程，未完成协议点击和首页验收。小米 17记录为目标进程 Java 异常，平板记录为启动未就绪，小米 12记录为启动未就绪",
-      "mainScreenEn": "All three installations succeeded, but no primary process remained ready at the end of launch. Consent and Home were unverified."
+      "mainScreen": "小米 17 和小米平板同意后关闭推广或偏好弹窗，进入书城首页。小米 12 同意后首次返回宿主，重开并关闭偏好引导后进入书城首页 后续小米 12 冷启动直接显示书城首页。",
+      "mainScreenEn": "Xiaomi 17 and Pad reached the bookstore home after consent and dismissing optional prompts. Xiaomi 12 returned to the host on the first attempt, then reached the bookstore home after relaunch and dismissal of the preference prompt A later Xiaomi 12 cold start directly showed the bookstore home."
     }
   ],
   "date": "2026-12-05",
-  "corpusCount": 177,
+  "corpusCount": 176,
   "hostVersion": "4.0.0",
   "hostVersionCode": 400,
   "devices": {

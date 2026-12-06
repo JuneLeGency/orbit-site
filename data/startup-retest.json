@@ -1,0 +1,185 @@
+{
+  "date": "2026-12-07",
+  "apps": [
+    {
+      "app": "1号游戏 1.0.8（10850）",
+      "package": "com.zszyysc.game",
+      "mi12": "pass",
+      "pad": "pass"
+    },
+    {
+      "app": "闲鱼 7.28.40（521）",
+      "package": "com.taobao.idlefish",
+      "mi12": "pass",
+      "pad": "pass"
+    },
+    {
+      "app": "氢离子 1.2.54（1002031）",
+      "package": "com.alihealth.llm.assistant",
+      "mi12": "pass",
+      "pad": "pass"
+    },
+    {
+      "app": "安居客 17.42.0（322404）",
+      "package": "com.anjuke.android.app",
+      "mi12": "pass",
+      "pad": "pass"
+    },
+    {
+      "app": "嘉铭宝宝起名平台 5.5.4（5540）",
+      "package": "com.jiaming.qiming",
+      "mi12": "pass",
+      "pad": "pass"
+    },
+    {
+      "app": "小睡眠 7.0.7（257）",
+      "package": "com.psyone.brainmusic",
+      "mi12": "pass",
+      "pad": "pass"
+    },
+    {
+      "app": "轻听英语 2.7.18（211）",
+      "package": "cn.com.langeasy.EasyListen",
+      "mi12": "pass",
+      "pad": "pass"
+    },
+    {
+      "app": "车来了 7.6.3（432）",
+      "package": "com.ygkj.chelaile.standard",
+      "mi12": "pass",
+      "pad": "pass"
+    },
+    {
+      "app": "京东 16.0.50（102810）",
+      "package": "com.jingdong.app.mall",
+      "mi12": "pass",
+      "pad": "pass"
+    },
+    {
+      "app": "百度 CarLife+ 8.9.0（278）",
+      "package": "com.baidu.carlife",
+      "mi12": "pass",
+      "pad": "permission"
+    },
+    {
+      "app": "汽水音乐 21.1.0（100211030）",
+      "package": "com.luna.music",
+      "mi12": "pass",
+      "pad": "permission"
+    },
+    {
+      "app": "中国工商银行 11.1.0.8.0（1110800）",
+      "package": "com.icbc",
+      "mi12": "anr",
+      "pad": "anr"
+    },
+    {
+      "app": "配音助手 2.1.8（218）",
+      "package": "com.android.peiyin.mfpyzs",
+      "mi12": "classes",
+      "pad": "pass"
+    },
+    {
+      "app": "录音神器转文字助手 2.1.16（99）",
+      "package": "com.android.lysq",
+      "mi12": "classes",
+      "pad": "pass"
+    },
+    {
+      "app": "配音神器 2.2.41（441）",
+      "package": "com.yz.studio.pysq",
+      "mi12": "classes",
+      "pad": "pass"
+    },
+    {
+      "app": "文字转语音工具 2.2.28（99）",
+      "package": "com.yz.studio.tts",
+      "mi12": "pass",
+      "pad": "pass"
+    },
+    {
+      "app": "Now 冥想 5.2.7（2026091301）",
+      "package": "com.imoblife.now",
+      "mi12": "classes",
+      "pad": "pass"
+    },
+    {
+      "app": "步步阅读 2.6.3（20094）",
+      "package": "com.putao.KidReading.bookbook",
+      "mi12": "failed",
+      "pad": "failed"
+    },
+    {
+      "app": "菠萝包轻小说 5.2.84（5284）",
+      "package": "com.sfacg",
+      "mi12": "failed",
+      "pad": "failed"
+    },
+    {
+      "app": "粤 TV 6.9.2（214）",
+      "package": "com.touchtv.touchtv",
+      "mi12": "pass",
+      "pad": "failed"
+    },
+    {
+      "app": "月亮到家 3.0.5（20260720）",
+      "package": "com.spa.magic_spa",
+      "mi12": "failed",
+      "pad": "failed"
+    },
+    {
+      "app": "快手极速版 14.8.20.11879（11879）",
+      "package": "com.kuaishou.nebula",
+      "mi12": "failed",
+      "pad": "pass"
+    },
+    {
+      "app": "快手 14.8.30.50423（50423）",
+      "package": "com.smile.gifmaker",
+      "mi12": "failed",
+      "pad": "pass"
+    },
+    {
+      "app": "飞卢小说 7.4.7（347）",
+      "package": "com.faloo.BookReader4Android",
+      "mi12": "failed",
+      "pad": "failed"
+    },
+    {
+      "app": "中国农业银行 11.2.0（116）",
+      "package": "com.android.bankabc",
+      "mi12": "failed",
+      "pad": "failed"
+    },
+    {
+      "app": "斯尔题库 1.13.0（278）",
+      "package": "com.sieredu.freetiku",
+      "mi12": "pass",
+      "pad": "pass"
+    },
+    {
+      "app": "点点穿书 3.9.9.3（20260916）",
+      "package": "com.cyclotron.in",
+      "mi12": "failed",
+      "pad": "failed"
+    },
+    {
+      "app": "遇球 1.0.6（106）",
+      "package": "com.gszc.yuqiu",
+      "mi12": "failed",
+      "pad": "failed"
+    },
+    {
+      "app": "企盟堡 6.0.2（601）",
+      "package": "com.adinnet.financialwaiter",
+      "mi12": "failed",
+      "pad": "failed"
+    },
+    {
+      "app": "支付宝 12.12.26.8100（212270）",
+      "package": "com.eg.android.AlipayGphone",
+      "mi12": "pass",
+      "pad": "pass"
+    }
+  ]
+}
