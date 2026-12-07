@@ -7,13 +7,31 @@ STATUS={'STARTUP_WINDOW_STABLE':('启动观察稳定','Stable startup window'),'
 SECTIONS={'观测边界与安全状态':'Observation scope and security state','身份与 Framework':'Identity and framework','Binder 与系统服务':'Binder and system services','文件、FD 与路径':'Files, file descriptors and paths','进程与 Procfs':'Processes and procfs','ART、Linker 与 Maps':'ART, linker and memory maps','CPU、ABI 与页大小':'CPU, ABI and page size','对象跨接口一致性':'Object consistency across interfaces'}
 def tx(lang,a,b):return a if lang=='zh'else b
 def report_link(lang):return 'compatibility'+('.en'if lang=='en'else'')+'.html'
+PASSED = {'PASS', 'HOME_VISIBLE', 'COMPANION_PASS', 'LOGIN_REQUIRED',
+          'PARENTAL_REQUIRED', 'ONBOARDING_REACHED', 'pass'}
+FAILED = {'LAUNCH_FAILED', 'HOME_NOT_REACHED', 'failed', 'anr', 'permission', 'classes'}
+RETEST = {a['package']: a for a in json.loads((ROOT/'data/startup-retest.json').read_text())['apps']}
+DEVICES = {'mi17': ('小米 17', 'Xiaomi 17'), 'pad': ('小米平板', 'Xiaomi Pad'), 'mi12': ('小米 12', 'Xiaomi 12')}
+
+def latest(app):
+ results = dict(app['results'])
+ if followup := RETEST.get(app['package']):
+  results.update(mi12=followup['mi12'], pad=followup['pad'])
+ return results
+
+def outcome(state):
+ return 'pass' if state in PASSED else 'fail' if state in FAILED else 'review'
+
+def totals():
+ results = [latest(app).values() for app in DATA['apps']]
+ return (sum(all(outcome(s)=='pass' for s in row) for row in results),
+         sum(any(outcome(s)=='fail' for s in row) for row in results))
+
 def progress(lang):
- home={'PASS','HOME_VISIBLE','COMPANION_PASS'}
- base=home|{'LOGIN_REQUIRED','PARENTAL_REQUIRED','ONBOARDING_REACHED'}
- passed=sum(set(a['results'].values())<=home for a in DATA['apps'])
- basic=sum(set(a['results'].values())<=base for a in DATA['apps'])
- total=len(DATA['apps'])
- return tx(lang,f'{passed} / {total} 款三台均进入首页，{basic} 款三机基础兼容。', f'{passed} of {total} apps reached home on all three devices, and {basic} met basic compatibility on all three.')
+ passed, _ = totals()
+ total = len(DATA['apps'])
+ return tx(lang, f'{passed} / {total} 款三机启动通过。', f'{passed} of {total} apps passed startup on all three devices.')
+
 def teaser(lang):
  t=lambda a,b:tx(lang,a,b);link=report_link(lang)
  out=f'<section class="app-showcase"><div class="app-showcase-top"><div><p class="eyebrow">APP COMPATIBILITY</p><h2>{t("176 款应用，14 个类别。","176 apps. 14 categories.")}</h2></div><p>{t("微信、抖音、京东、WPS，还有阅读、工具、医疗和出行应用。逐项查看版本和三机复测结果。","WeChat, Douyin, JD, WPS, plus reading, utilities, health and travel apps. Check the versions and three-device results for each.")}</p></div><div class="app-list real-icons">'
@@ -38,37 +56,59 @@ def compatibility(lang):
  s+=f'</tbody></table></div><p class="matrix-note">{t("固定记录：2026-10-29，小米 12 Pro / API 35，de35bed9，Probe 1a078569。48 项是按 SYSCALL / NATIVE / LIBC / LINKER / XVIEW 检测 ID 归类的子集；不是 48 个互相独立的功能。专项历史数据另列，不与 77 项相加。","Fixed record: October 29, 2026, Xiaomi 12 Pro / API 35, de35bed9, Probe 1a078569. The 48-check subset uses SYSCALL / NATIVE / LIBC / LINKER / XVIEW IDs; it is not 48 independent features. Historical specialized suites are separate and are not added to the 77 checks.")}</p><a class="text-link" href="{link}#native-checklist">{t("查看全部 77 项及 9 项未通过结果","Inspect all 77 checks and the 9 failures")} ↗</a></article>'
  s+=f'<aside class="terminology"><p class="eyebrow">TERMINOLOGY</p><h3>{t("“影子模式”对应什么技术？","What does “Shadow Mode” refer to?")}</h3><p>{t("官网采用“Native 系统调用兼容层”描述原产品中的“影子模式”：通过系统调用拦截、路径与 procfs 视图投影、文件描述符语义适配，处理原生调用的兼容性。原生代码完整性与跨接口一致性是另外需要验证的性质。","This site calls the original product’s “Shadow Mode” the native system-call compatibility layer: system-call interposition, path and procfs view projection, and file-descriptor semantic adaptation. Native-code integrity and consistency across interfaces are properties that require separate validation.")}</p><div class="term-chips"><span>System-call interposition</span><span>Procfs view consistency</span><span>FD / OFD semantics</span><span>Native code integrity</span></div><p class="matrix-note">{t("Seccomp-BPF 是系统调用过滤机制，不等于完整虚拟机或完整安全沙箱；此处也不宣称拥有独立的内核 mount namespace。","Seccomp-BPF is a system-call filtering mechanism, not a full virtual machine or complete security sandbox. This does not claim an independent kernel mount namespace.")} <a href="https://docs.kernel.org/userspace-api/seccomp_filter.html">Linux Seccomp</a> · <a href="https://man7.org/linux/man-pages/man5/proc.5.html">proc(5)</a></p></aside><div class="compat-details"><article><span class="mini-label">TIKTOK</span><h3>{t("TikTok，不插卡也能看。","TikTok, without a SIM card.")}</h3><p>{t("已在无蜂窝模块的小米 Wi-Fi 平板上实测：无需 SIM 卡，访客模式加载、切换并播放推荐视频。使用时仍需可访问 TikTok 的网络；未验证国内网络直连。","Verified on a Wi-Fi-only Xiaomi tablet with no cellular radio: guest recommendations loaded, switched, and played without a SIM. A network that can reach TikTok is still required; direct mainland connectivity has not been verified.")}</p></article><article><span class="mini-label">READ THE RECORDS</span><h3>{t("历史矩阵与专项结果都保留。","Keep the matrix and targeted results.")}</h3><p><a href="{link}">{t("完整兼容性目录与检测清单","Full compatibility catalog and check list")} ↗</a></p><p><a href="{evidence}">{t("Agent、手机和平板实拍说明","Agent, phone and tablet capture notes")} ↗</a></p></article></div></section>'
  return s
-def startup_retest(lang):
- t=lambda a,b:tx(lang,a,b)
- retest=json.loads((ROOT/'data/startup-retest.json').read_text())
- labels={'pass':('通过','Pass'),'failed':('未通过','Failed'),'anr':('ANR','ANR'),
-         'permission':('系统权限拒绝','System permission denied'),'classes':('类加载闪退','Class-loading crash')}
- rows=''.join(f'<tr><td>{e(a["app"])}<br><code>{e(a["package"])}</code></td><td>{t(*labels[a["mi12"]])}</td><td>{t(*labels[a["pad"]])}</td></tr>' for a in retest['apps'])
- return (f'<section id="startup-retest"><h2>{t("小米 12 与小米平板专项复测","Xiaomi 12 and Xiaomi Pad follow-up")}</h2>'
-         f'<p>{t("2026-12-07 · 30 款中 12 款两机通过，18 款至少一台未通过。到达首页、登录页、新手问卷或家长确认页且主进程稳定即通过。","2026-12-07 · 12 of 30 apps passed on both devices. 18 failed on at least one device. A stable home, sign-in, onboarding or parental-confirmation screen counts as a pass.")}</p>'
-         f'<p class="matrix-note">{t("专项复测使用后续宿主候选。vfork 默认关闭，仅京东主包默认开启。京东、轻听英语和文字转语音工具保留历史间歇失败记录。","The follow-up uses later host builds. vfork is off by default except for the main JD app. Earlier intermittent failures remain on record for JD, EasyListen and the text-to-speech tool.")}</p>'
-         f'<div class="table-wrap"><table><thead><tr><th>{t("应用及版本","App and version")}</th><th>{t("小米 12","Xiaomi 12")}</th><th>{t("小米平板","Xiaomi Pad")}</th></tr></thead><tbody>{rows}</tbody></table></div></section>')
-
 def appendix(lang):
- t=lambda a,b:tx(lang,a,b);home='index'+('.en'if lang=='en'else'')+'.html'
- switch=''.join(f'<a href="compatibility{(".en"if k=="en"else"")}.html?lang={k}" data-language="{k}"'+(' aria-current="true"'if k==lang else'')+'>'+label+'</a>'for k,label in [('zh','中文'),('en','EN')])
- s=f'<!doctype html><html lang="{t("zh-CN","en")}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><script src="assets/locale.js?v=20261031-compat"></script><title>{t("Orbit · 应用兼容目录与原生检测","Orbit · App compatibility and native checks")}</title><meta name="description" content="{t("176款应用三机复测目录，真实图标、分设备结果和77项一致性检查。","176-app three-device test catalog with real icons, device-specific results, and 77 consistency checks.")}"><link rel="icon" href="assets/favicon.svg"><link rel="stylesheet" href="assets/style.css?v=20261031-compat"><link rel="stylesheet" href="assets/refresh.css?v=20261031-compat"><link rel="stylesheet" href="assets/compatibility.css?v=20261031-compat"><script defer src="assets/compatibility.js?v=20261031-compat"></script></head><body><header><a class="brand" href="{home}"><span class="logo"></span>orbit</a><nav><div class="language-switch" aria-label="Language">{switch}</div><a class="nav-contact" href="{home}#compatibility">{t("返回官网","Back to Orbit")} ↗</a></nav></header><main class="compat-report"><p class="eyebrow">THE COMPATIBILITY RECORD</p><h1>{t("应用兼容目录与检测记录。","App compatibility and test records.")}</h1><p class="report-lead">{progress(lang)}</p><p class="matrix-note">{t("2026-12-05–06 · All-in-One 4.0.0（400）· b1db5e27。增强文件映射、影子模式和原生代码一致性已开启。","2026-12-05–06 · All-in-One 4.0.0 (400) · b1db5e27. Enhanced file mapping, shadow mode and native consistency enabled.")}</p><div class="report-jumps"><a href="#app-catalog">{t("应用目录","App catalog")} ↓</a><a href="#native-checklist">{t("77项检测","77 checks")} ↓</a><a href="data/apps.json">{t("下载应用数据","App data")} ↗</a></div>{startup_retest(lang)}<section id="app-catalog"><h2>{t("应用目录","App catalog")}</h2><div class="catalog-controls"><label>{t("搜索应用或包名","Search app or package")}<input type="search" id="app-search" placeholder="{t("例如：微信、WPS、com.tencent","For example: WeChat, WPS, com.tencent")}"></label><label>{t("类别","Category")}<select id="app-category"><option value="">{t("全部类别","All categories")}</option>'
- for zh,en in sorted({(a['category'],a['categoryEn'])for a in DATA['apps']}):s+=f'<option value="{e(zh)}">{t(zh,en)}</option>'
- s+=f'</select></label><label>{t("三机结果","Three-device result")}<select id="app-status"><option value="">{t("全部结果","All results")}</option><option value="stable">{t("三机基础兼容","Basic compatibility on all three")}</option><option value="review">{t("未通过或待复核","Incomplete or blocked")}</option><option value="missing">{t("待测","Pending")}</option></select></label></div><p id="catalog-count" role="status" class="matrix-note">178 {t("款样本","samples")}</p><div class="compat-app-grid">'
- for a in DATA['apps']:
-  states=set(a['results'].values());bucket='stable' if states<={'PASS','HOME_VISIBLE','COMPANION_PASS','LOGIN_REQUIRED','PARENTAL_REQUIRED','ONBOARDING_REACHED'} else 'missing' if states=={'PENDING'} else 'review'
-  keywords=' '.join([a['name'],a['package'],a.get('alias',''),a['category'],a['categoryEn']])
-  s+=f'<details id="app-{e(a["package"])}" class="compat-app" data-keywords="{e(keywords)}" data-category="{e(a["category"])}" data-bucket="{bucket}"><summary><img src="{a["icon"]}" width="56" height="56" loading="lazy" alt=""><span><strong>{e(a["name"])}</strong><small>{t(a["category"],a["categoryEn"])}</small></span><b>＋</b></summary><div class="app-record-detail"><code>{e(a["package"])}</code>'
-  for key,device in DATA['devices'].items():
-   state=a['results'][key];label={'PASS':t('通过','Passed'),'COMPANION_PASS':t('通过（伴随模式）','Passed in companion mode'),'UI_LAYOUT_ONLY':t('UI 布局受限','UI layout limitation'),'HOME_VISIBLE':t('已到首页（弹窗遮挡）','Home reached under overlay'),'PARENTAL_REQUIRED':t('启动成功（待家长确认）','Launched to parental confirmation'),'ONBOARDING_REACHED':t('启动成功（新手问卷）','Launched to onboarding'),'PENDING':t('待测','Pending'),'LOGIN_REQUIRED':t('停在登录页','Sign-in required'),'HOME_UNVERIFIED':t('首页未核实','Home unverified'),'INSTALL_FAILED':t('导入失败','Import failed'),'LAUNCH_FAILED':t('启动未就绪','Launch did not reach ready'),'HOME_NOT_REACHED':t('未到首页','Home not reached'),'AGE_CHOICE_REQUIRED':t('停在年龄确认','Age declaration required'),'RELAUNCH_REQUIRED':t('重新打开后进入首页','Home reached on relaunch')}.get(state,state)
-   s+=f'<p><span>{e(device["model"])} · API {device["api"]}</span><strong>{e(label)}</strong><small>v{e(a["version"])} ({e(a["versionCode"])})</small></p>'
-  if a.get('mainScreen'):s+=f'<small>{e(t(a["mainScreen"],a["mainScreenEn"]))}</small>'
-  s+='</div></details>'
- s+=f'</div><button id="catalog-expand" class="button primary" hidden>{t("显示全部匹配应用","Show all matching apps")}</button><p class="matrix-note">{t("未取得记录不等于应用不兼容。具体App的新修复、设备差异与已知问题仍需另看专项结果。","A missing record does not mean an app is incompatible. Later fixes, device differences and known issues require their own targeted results.")}</p></section><section id="native-checklist"><p class="eyebrow">NATIVE / FRAMEWORK CONSISTENCY</p><h2>{t("固定77项，保留每种状态。","77 fixed checks. Every status retained.")}</h2><p>{t("2026-10-29 · 小米12 Pro / API35 · de35bed9 · Probe 1a078569。克隆安装、系统调用兼容层和原生代码一致性同时开启。58 PASS / 9 FAIL / 7 INCONCLUSIVE / 2 NOT_SUPPORTED / 1 INFO。","October 29, 2026 · Xiaomi 12 Pro / API 35 · de35bed9 · Probe 1a078569. Clone installation, syscall compatibility and native-code consistency were enabled together. 58 PASS / 9 FAIL / 7 INCONCLUSIVE / 2 NOT_SUPPORTED / 1 INFO.")}</p><p class="matrix-note">{t("Native子集按SYSCALL、NATIVE、LIBC、LINKER、XVIEW前缀统计：48项，31通过、9未通过、6不可判定、2不支持。它是官网的明确归类口径，不是新增测试或独立功能计数。英文页面保留原始检测ID，以便与原件对应。","The native subset uses SYSCALL, NATIVE, LIBC, LINKER and XVIEW prefixes: 48 checks, with 31 passes, 9 failures, 6 inconclusive and 2 unsupported. This is an explicit website grouping, not a new test or a count of independent features. Original check IDs are retained for traceability.")}</p><label class="native-filter-label">{t("筛选检查","Filter checks")} <select id="native-filter"><option value="all">{t("全部77项","All 77")}</option><option value="native">{t("原生相关48项","48 native-related")}</option><option value="FAIL">{t("9项未通过","9 failures")}</option><option value="PASS">{t("58项通过","58 passes")}</option></select></label><div class="table-wrap native-full-table"><table><thead><tr><th>{t("检测ID／名称","Check ID")}</th><th>{t("方向","Area")}</th><th>{t("结果","Result")}</th></tr></thead><tbody>'
- for c in NATIVE['checks']:
-  s+=f'<tr data-check-status="{c["status"]}" data-native="{str(c["nativeRelated"]).lower()}"><td><code>{c["id"]}</code>'+ (f'<small>{e(c["title"])}</small>'if lang=='zh'else'')+f'</td><td>{t(c["section"],SECTIONS[c["section"]])}</td><td class="check-{c["status"].lower()}">{c["status"]}</td></tr>'
- s+=f'</tbody></table></div><p><a href="data/native-checks.json">{t("下载脱敏检测清单","Download the sanitized check list")} ↗</a></p><h3>{t("专项历史结果，单独计数。","Specialized historical results are separate.")}</h3><p>{t("代码读取与映射专项：libc与linker64的pread、private/shared mmap、raw shared mmap，在API35/36两机的物理与虚拟域分别8/8通过。文件与FD专项：API35两次虚拟冷进程6/6通过，含共享偏移、pread位置、FD复用、只读写入失败和并发读取；第6项为清理断言。它们来自2026-10-13/18的独立制品与套件，不与当前77项相加，也不代表任意竞争或阻塞情形均正确。","A code-read/mapping suite covered libc and linker64 pread, private/shared mmap and raw shared mmap, passing 8/8 in physical and virtual contexts on the API 35/36 test devices. A file/FD suite passed 6/6 in two API 35 virtual cold processes, covering shared offsets, pread position, FD reuse, rejected read-only writes and concurrent reads; its sixth assertion checks cleanup. These are separate October 13/18 builds and suites, not additions to the current 77 checks or proof for every race or blocking condition.")}</p><p class="matrix-note">{t("静态代码一致不等于并发原子性。当前已知缺口包括UID/procfs视图、宿主映射信息、map_files和smaps等，均保留为未通过或不可判定。","Static code consistency does not prove concurrent atomicity. Known gaps include UID/procfs views, host mapping information, map_files and smaps; failures and inconclusive results are retained.")}</p></section><section class="report-sources"><h2>{t("资料与术语","Sources and terminology")}</h2><p>{t("应用图标来自178包历史网页的APK声明图标及自适应图标资源：143项声明位图、22项自适应位图回退、9项前景位图、4项由原矢量资源导出。没有用字母或生成图替代应用标识。","The historical 178-app report supplies icons from APK declarations and adaptive resources: 143 declared bitmaps, 22 adaptive bitmap fallbacks, 9 foreground bitmaps and 4 exports from original vector resources. Letters or generated logos are not used as substitutes.")}</p><p>{t("记录索引：app-matrix-history；2026-10-29-proc-slot-candidate；2026-10-13-code-mapping-integration；2026-10-18-miniapk-shadow-suites。公开页仅包含汇总、检测ID和图标，不发布原始日志、设备标识或私有路径。","Record identifiers: app-matrix-history; 2026-10-29-proc-slot-candidate; 2026-10-13-code-mapping-integration; 2026-10-18-miniapk-shadow-suites. Public files contain summaries, check IDs and icons, excluding raw logs, device identifiers and private paths.")}</p><p><a href="https://docs.kernel.org/userspace-api/seccomp_filter.html">Linux: Seccomp BPF</a> · <a href="https://man7.org/linux/man-pages/man5/proc.5.html">Linux: proc(5)</a> · <a href="https://developer.android.com/guide/practices/page-sizes">Android: 16 KB page sizes</a></p><p><a href="{home}#compatibility">← {t("回到官网兼容性介绍","Back to the compatibility overview")}</a></p></section></main></body></html>'
+ t=lambda a,b:tx(lang,a,b)
+ home='index'+('.en' if lang=='en' else '')+'.html'
+ passed, failed = totals()
+ title=t("应用兼容性","App compatibility")
+ switch=''.join(f'<a href="{report_link(k)}?lang={k}" data-language="{k}"'
+                + (' aria-current="true"' if k==lang else '') + f'>{label}</a>'
+                for k,label in [('zh','中文'),('en','English')])
+ labels={'pass':t("通过","Passed"),'fail':t("未通过","Failed"),'review':t("待复核","Needs review")}
+ reasons={'anr':t("启动无响应","Not responding"),'permission':t("系统权限拒绝","Permission denied"),
+          'classes':t("类加载闪退","Class-loading crash")}
+ s=f"""<!doctype html><html lang="{t("zh-CN","en")}"><head><meta charset="utf-8">
+ <meta name="viewport" content="width=device-width,initial-scale=1">
+ <script src="assets/locale.js"></script><title>Orbit · {title}</title>
+ <link rel="icon" href="assets/favicon.svg"><link rel="stylesheet" href="assets/style.css">
+ <link rel="stylesheet" href="assets/compatibility.css?v=20261207-2">
+ <script defer src="assets/compatibility.js?v=20261207-2"></script></head><body>
+ <main class="compat-results"><nav class="results-nav"><a href="{home}#compatibility">← Orbit</a><div>{switch}</div></nav>
+ <div class="results-intro"><h1>{title}</h1><p>{t("更新于 2026-12-07 · 各设备显示最近一次已验证结果。","Updated December 7, 2026 · Latest verified result for each device.")}</p>
+ <p>{t("同意隐私协议后，进入首页、登录页、新手问卷或家长确认页，且稳定运行，即视为通过。","Startup passes when the app stays open on its home, sign-in, onboarding or parental-confirmation screen after privacy consent when prompted.")}</p></div>
+ <div class="results-totals"><div><strong>{passed}</strong>{t("三机通过","Passed on all three")}</div>
+ <a href="#startup-retest"><strong>{failed}</strong>{t("待修复","Need fixes")}</a>
+ </div>
+ <section id="startup-retest"><details class="repair-list"><summary>{t("待修复应用","Apps that need fixes")} · {failed}</summary><ul>"""
+ for app in DATA['apps']:
+  bad=[(key,state) for key,state in latest(app).items() if outcome(state)=='fail']
+  if bad:
+   affected=' · '.join(t(*DEVICES[key])+(f' ({reasons[state]})' if state in reasons else '') for key,state in bad)
+   s+=f'<li><a href="#app-{e(app["package"])}">{e(app["name"])}</a><span>{e(affected)}</span></li>'
+ s+=f"""</ul></details></section><section id="app-catalog"><h2>{t("全部应用","All apps")} · {len(DATA['apps'])}</h2>
+ <div class="catalog-controls"><label>{t("应用名或包名","App name or package")}<input type="search" id="app-search"></label>
+ <label>{t("结果","Result")}<select id="app-status"><option value="">{t("全部","All")}</option>
+ <option value="stable">{t("三机通过","Passed on all three")}</option><option value="repair">{t("待修复","Needs fixes")}</option>
+ <option value="review">{t("待复核","Needs review")}</option></select></label></div>
+ <p id="catalog-count" aria-live="polite"></p><div class="results-grid">"""
+ for app in DATA['apps']:
+  results=latest(app)
+  states=[outcome(state) for state in results.values()]
+  bucket='repair' if 'fail' in states else 'review' if 'review' in states else 'stable'
+  keywords=' '.join((app['name'],app['package'],app.get('alias','')))
+  s+=f"""<article class="compat-app result-card" id="app-{e(app['package'])}" data-keywords="{e(keywords)}" data-bucket="{bucket}">
+  <div class="result-card-head"><img src="{e(app['icon'])}" width="40" height="40" loading="lazy" alt=""><div><h3>{e(app['name'])}</h3>
+  <small>{e(app['version'])} · {e(app['versionCode'])}</small><code>{e(app['package'])}</code></div></div><dl>"""
+  for key, device in DEVICES.items():
+   state=results[key]
+   kind=outcome(state)
+   s+=f'<div><dt>{t(*device)}</dt><dd><span class="result-pill result-{kind}">{labels[kind]}</span></dd></div>'
+  s+='</dl></article>'
+ s+=f'</div><button id="catalog-expand" class="button primary" hidden>{t("显示更多","Show more")}</button></section>'
+ s+=f'<p id="native-checklist"><a href="data/native-checks.json">{t("原生检测清单","Native check data")} ↗</a></p></main></body></html>'
  return s
+
 if __name__=='__main__':
- for lang in ('zh','en'):(ROOT/('compatibility.html'if lang=='zh'else'compatibility.en.html')).write_text(appendix(lang))
- print('Built full compatibility reports')
+ for lang in ('zh','en'):
+  (ROOT/report_link(lang)).write_text(appendix(lang))
+ print('Built compatibility reports')
