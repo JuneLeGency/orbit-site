@@ -35,7 +35,6 @@
     let id;
     try { id = decodeURIComponent(location.hash.slice(1)); } catch { return; }
     if (id === 'startup-retest') {
-      document.querySelector('.repair-list').open = true;
       return;
     }
     const target = document.getElementById(id);
