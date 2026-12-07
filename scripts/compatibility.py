@@ -1,6 +1,7 @@
 from pathlib import Path
 from html import escape as e
 import json,collections
+from site_header import site_header
 ROOT=Path(__file__).resolve().parents[1]
 DATA=json.loads((ROOT/'data/apps.json').read_text());NATIVE=json.loads((ROOT/'data/native-checks.json').read_text())
 STATUS={'STARTUP_WINDOW_STABLE':('启动观察稳定','Stable startup window'),'INCONCLUSIVE':('需复核','Inconclusive'),'OBSERVED_UNSTABLE':('观察到不稳定','Instability observed'),'NOT_SUPPORTED':('该样本不支持','Sample unsupported'),'NO_RECORD':('未取得记录','No record')}
@@ -113,22 +114,18 @@ def issue_list(lang):
 
 def appendix(lang):
  t=lambda a,b:tx(lang,a,b)
- home='index'+('.en' if lang=='en' else '')+'.html'
  passed, failed = totals()
  title=t("应用兼容性","App compatibility")
- switch=''.join(f'<a href="{report_link(k)}?lang={k}" data-language="{k}"'
-                + (' aria-current="true"' if k==lang else '') + f'>{label}</a>'
-                for k,label in [('zh','中文'),('en','English')])
  labels={'pass':t("通过","Passed"),'fail':t("未通过","Failed"),'review':t("待复核","Needs review")}
  reasons={'anr':t("启动无响应","Not responding"),'permission':t("系统权限拒绝","Permission denied"),
           'classes':t("类加载闪退","Class-loading crash")}
  s=f"""<!doctype html><html lang="{t("zh-CN","en")}"><head><meta charset="utf-8">
  <meta name="viewport" content="width=device-width,initial-scale=1">
  <script src="assets/locale.js"></script><title>Orbit · {title}</title>
- <link rel="icon" href="assets/favicon.svg"><link rel="stylesheet" href="assets/style.css">
- <link rel="stylesheet" href="assets/compatibility.css?v=20261207-3">
- <script defer src="assets/compatibility.js?v=20261207-3"></script></head><body>
- <main class="compat-results"><nav class="results-nav"><a href="{home}#compatibility">← Orbit</a><div>{switch}</div></nav>
+ <link rel="icon" href="assets/favicon.svg"><link rel="stylesheet" href="assets/style.css"><link rel="stylesheet" href="assets/refresh.css">
+ <link rel="stylesheet" href="assets/compatibility.css?v=20261207-4">
+ <script defer src="assets/compatibility.js?v=20261207-4"></script></head><body>
+ {site_header(lang,"compatibility")}<main class="compat-results">
  <div class="results-intro"><h1>{title}</h1><p>{t("更新于 2026-12-07 · 各设备显示最近一次已验证结果。","Updated December 7, 2026 · Latest verified result for each device.")}</p>
  <p>{t("同意隐私协议后，进入首页、登录页、新手问卷或家长确认页，且稳定运行，即视为通过。","Startup passes when the app stays open on its home, sign-in, onboarding or parental-confirmation screen after privacy consent when prompted.")}</p></div>
  <div class="results-totals"><div><strong>{passed}<small> / {len(DATA['apps'])}</small></strong>{t("三机启动通过","Passed on all three")}</div>
