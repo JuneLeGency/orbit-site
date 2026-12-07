@@ -17,6 +17,7 @@
     cards.forEach(card => { card.hidden = !visible.has(card); });
     count.textContent = en ? `Showing ${visible.size} of ${matching.length}` : `显示 ${visible.size} / ${matching.length} 款`;
     expand.hidden = visible.size === matching.length;
+    return matching;
   }
 
   for (const control of [search, status]) {
@@ -27,23 +28,24 @@
   }
 
   expand.addEventListener('click', () => {
+    const previousLimit = limit;
     limit += 36;
-    render();
+    render()[previousLimit]?.focus();
   });
 
   function revealHash() {
     let id;
     try { id = decodeURIComponent(location.hash.slice(1)); } catch { return; }
-    if (id === 'startup-retest') {
-      return;
-    }
     const target = document.getElementById(id);
     if (!target || !target.classList.contains('result-card')) return;
     search.value = '';
     status.value = '';
     limit = Math.max(limit, cards.indexOf(target) + 1);
     render();
-    requestAnimationFrame(() => target.scrollIntoView({block: 'center'}));
+    requestAnimationFrame(() => {
+      target.focus({preventScroll: true});
+      target.scrollIntoView({block: 'center'});
+    });
   }
 
   render();

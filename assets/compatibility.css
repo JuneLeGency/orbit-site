@@ -21,13 +21,14 @@
 .issue-group summary { display: flex; align-items: center; gap: 8px; padding: 12px 14px; cursor: pointer; font-weight: 700; list-style: none; }
 .issue-group summary::-webkit-details-marker { display: none; }
 .issue-group summary::before { content: "+"; color: var(--green); }
+.issue-group summary:hover { color: var(--green); }
 .issue-group[open] summary::before { content: "−"; }
 .issue-group summary small { margin-left: auto; white-space: nowrap; color: var(--secondary); font-weight: 500; }
 .issue-group ul { list-style: none; padding: 0 14px 8px; margin: 0; }
 .issue-group li { border-top: 1px solid var(--edge); padding: 7px 0; }
 .issue-group li a { font-weight: 700; text-decoration: underline; text-underline-offset: 2px; }
 .issue-group li span { display: block; color: var(--secondary); font-size: .78rem; }
-.compat-results .catalog-controls { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); gap: 10px; max-width: 650px; }
+.compat-results .catalog-controls { color-scheme: dark; display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); gap: 10px; max-width: 650px; }
 .compat-results .catalog-controls label { grid-column: auto; color: var(--secondary); font-size: .82rem; }
 .compat-results .catalog-controls input, .compat-results .catalog-controls select { width: 100%; min-width: 0; min-height: 44px; border-color: #ffffff38; color: var(--ink); background: var(--paper); font-size: .9rem; }
 .compat-results :focus-visible { outline: 2px solid var(--green); outline-offset: 3px; }
@@ -43,11 +44,12 @@
 .result-card dl { border-top: 1px solid var(--edge); display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 4px; margin: 11px 0 0; padding-top: 9px; }
 .result-card dt { color: var(--secondary); font-size: .72rem; margin-bottom: 4px; }
 .result-card dd { margin: 0; }
-.result-pill { display: inline-block; border-radius: 5px; padding: 2px 6px; font-weight: 700; font-size: .72rem; }
+.result-pill { display: inline-block; border-radius: 99px; padding: 2px 6px; font-weight: 700; font-size: .72rem; }
 .result-pass { background: #193629; color: #a5e7b7; }
 .result-fail { background: #42232d; color: #ffb4b5; }
 .result-review { background: #3d3120; color: #f4d08a; }
 .compat-results [hidden] { display: none !important; }
-.compat-results #catalog-expand { color: var(--bg); background: var(--green); margin-top: 14px; }
+.catalog-actions { display: flex; justify-content: center; }
+.catalog-actions button { appearance: none; border: 0; font-family: inherit; line-height: inherit; cursor: pointer; margin: 20px 0 0; }
 
 .results-links { display: flex; flex-wrap: wrap; gap: 6px 16px; }

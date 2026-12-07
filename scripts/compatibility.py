@@ -123,13 +123,13 @@ def appendix(lang):
  <meta name="viewport" content="width=device-width,initial-scale=1">
  <script src="assets/locale.js"></script><title>Orbit · {title}</title>
  <link rel="icon" href="assets/favicon.svg"><link rel="stylesheet" href="assets/style.css"><link rel="stylesheet" href="assets/refresh.css">
- <link rel="stylesheet" href="assets/compatibility.css?v=20261207-4">
- <script defer src="assets/compatibility.js?v=20261207-4"></script></head><body>
+ <link rel="stylesheet" href="assets/compatibility.css?v=20261207-5">
+ <script defer src="assets/compatibility.js?v=20261207-5"></script></head><body>
  {site_header(lang,"compatibility")}<main class="compat-results">
  <div class="results-intro"><h1>{title}</h1><p>{t("更新于 2026-12-07 · 各设备显示最近一次已验证结果。","Updated December 7, 2026 · Latest verified result for each device.")}</p>
  <p>{t("同意隐私协议后，进入首页、登录页、新手问卷或家长确认页，且稳定运行，即视为通过。","Startup passes when the app stays open on its home, sign-in, onboarding or parental-confirmation screen after privacy consent when prompted.")}</p></div>
  <div class="results-totals"><div><strong>{passed}<small> / {len(DATA['apps'])}</small></strong>{t("三机启动通过","Passed on all three")}</div>
- <div class="results-links"><a href="#app-catalog">{t("查应用","Find an app")}</a><a href="#startup-retest">{t("看问题分类","Browse issues")} <span aria-hidden="true">↓</span></a></div></div>
+ <div class="results-links"><a class="text-link" href="#app-catalog">{t("查应用","Find an app")}</a><a class="text-link" href="#startup-retest">{t("看问题分类","Browse issues")} <span aria-hidden="true">↓</span></a></div></div>
  {issue_list(lang)}<section id="app-catalog"><h2>{t("全部应用","All apps")} · {len(DATA['apps'])}</h2>
  <div class="catalog-controls"><label>{t("应用名或包名","App name or package")}<input type="search" id="app-search"></label>
  <label>{t("结果","Result")}<select id="app-status"><option value="">{t("全部","All")}</option>
@@ -141,7 +141,7 @@ def appendix(lang):
   states=[outcome(state) for state in results.values()]
   bucket='repair' if 'fail' in states else 'review' if 'review' in states else 'stable'
   keywords=' '.join((app['name'],app['package'],app.get('alias','')))
-  s+=f"""<article class="compat-app result-card" id="app-{e(app['package'])}" data-keywords="{e(keywords)}" data-bucket="{bucket}">
+  s+=f"""<article class="compat-app result-card" tabindex="-1" id="app-{e(app['package'])}" data-keywords="{e(keywords)}" data-bucket="{bucket}">
   <div class="result-card-head"><img src="{e(app['icon'])}" width="40" height="40" loading="lazy" alt=""><div><h3>{e(app['name'])}</h3>
   <small>{e(app['version'])} · {e(app['versionCode'])}</small><code>{e(app['package'])}</code></div></div><dl>"""
   for key, device in DEVICES.items():
@@ -149,7 +149,7 @@ def appendix(lang):
    kind=outcome(state)
    s+=f'<div><dt>{t(*device)}</dt><dd><span class="result-pill result-{kind}">{labels[kind]}</span></dd></div>'
   s+='</dl></article>'
- s+=f'</div><button id="catalog-expand" class="button primary" hidden>{t("显示更多","Show more")}</button></section>'
+ s+=f'</div><div class="catalog-actions"><button type="button" id="catalog-expand" class="button primary" hidden>{t("查看更多应用","Show more apps")} <span aria-hidden="true">↓</span></button></div></section>'
  s+=f'<p id="native-checklist"><a href="data/native-checks.json">{t("原生检测清单","Native check data")} ↗</a></p></main></body></html>'
  return s
 
