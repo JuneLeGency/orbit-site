@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-12",
   "apps": [
     {
       "app": "1号游戏 1.0.8（10850）",
@@ -65,7 +65,7 @@
       "app": "汽水音乐 21.1.0（100211030）",
       "package": "com.luna.music",
       "mi12": "pass",
-      "pad": "permission"
+      "pad": "pass"
     },
     {
       "app": "中国工商银行 11.1.0.8.0（1110800）",
@@ -131,13 +131,13 @@
       "app": "快手极速版 14.8.20.11879（11879）",
       "package": "com.kuaishou.nebula",
       "mi12": "failed",
-      "pad": "pass"
+      "pad": "failed"
     },
     {
       "app": "快手 14.8.30.50423（50423）",
       "package": "com.smile.gifmaker",
       "mi12": "failed",
-      "pad": "pass"
+      "pad": "failed"
     },
     {
       "app": "飞卢小说 7.4.7（347）",

@@ -126,7 +126,7 @@ def appendix(lang):
  <link rel="stylesheet" href="assets/compatibility.css?v=20261207-5">
  <script defer src="assets/compatibility.js?v=20261207-5"></script></head><body>
  {site_header(lang,"compatibility")}<main class="compat-results">
- <div class="results-intro"><h1>{title}</h1><p>{t("更新于 2026-12-07 · 各设备显示最近一次已验证结果。","Updated December 7, 2026 · Latest verified result for each device.")}</p>
+ <div class="results-intro"><h1>{title}</h1><p>{t("更新于 2026-12-12 · 各设备显示最近一次已验证结果。","Updated December 12, 2026 · Latest verified result for each device.")}</p>
  <p>{t("同意隐私协议后，进入首页、登录页、新手问卷或家长确认页，且稳定运行，即视为通过。","Startup passes when the app stays open on its home, sign-in, onboarding or parental-confirmation screen after privacy consent when prompted.")}</p></div>
  <div class="results-totals"><div><strong>{passed}<small> / {len(DATA['apps'])}</small></strong>{t("三机启动通过","Passed on all three")}</div>
  <div class="results-links"><a class="text-link" href="#app-catalog">{t("查应用","Find an app")}</a><a class="text-link" href="#startup-retest">{t("看问题分类","Browse issues")} <span aria-hidden="true">↓</span></a></div></div>
