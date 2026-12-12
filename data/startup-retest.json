@@ -410,8 +410,8 @@
       "version": "11.3.0",
       "versionCode": "118",
       "note": [
-        "三台设备均有冷启动退出记录。首次能到首页或登录页，完全关闭后重开可能退出。",
-        "Cold starts can fail on all three devices, even after a first launch reaches home or sign-in."
+        "小米 12 和平板用默认设置双开，首次打开就可能退出。三台设备即使首次进入首页或登录页，完全关闭后重开仍可能退出。",
+        "On Xiaomi 12 and Xiaomi Pad, a clone may close on first launch with default settings. On all three devices, it may close on reopening even if it reached home or sign-in the first time."
       ],
       "mi17": "unstable",
       "mi17Build": [
