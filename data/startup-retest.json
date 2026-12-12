@@ -299,19 +299,25 @@
     {
       "app": "粤TV 7.0.1（217）",
       "package": "com.touchtv.touchtv",
-      "mi12": "pass",
+      "mi12": "configured",
       "pad": "unstable",
       "version": "7.0.1",
       "versionCode": "217",
       "note": [
-        "小米 17 和平板打开后会退出。小米 12 可进首页。",
-        "The app exits shortly after opening on Xiaomi 17 and Pad. Xiaomi 12 reaches home."
+        "小米 12 请同时开启影子模式和原生代码一致性，默认设置下会闪退。小米平板和小米 17 启动后可能退出。",
+        "On Xiaomi 12, enable both Shadow Mode and native code consistency. The app crashes with the default settings. It can close shortly after launch on Xiaomi Pad and Xiaomi 17."
       ],
       "mi17": "unstable",
       "mi17Build": [
         "7.0.1",
         "217"
-      ]
+      ],
+      "limits": {
+        "exit": [
+          "mi12",
+          "pad"
+        ]
+      }
     },
     {
       "app": "月亮到家 3.0.5（20260720）",

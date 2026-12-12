@@ -10,7 +10,7 @@ SECTIONS={'观测边界与安全状态':'Observation scope and security state','
 def tx(lang,a,b):return a if lang=='zh'else b
 def report_link(lang):return 'compatibility'+('.en'if lang=='en'else'')+'.html'
 PASSED = {'PASS', 'HOME_VISIBLE', 'COMPANION_PASS', 'LOGIN_REQUIRED',
-          'PARENTAL_REQUIRED', 'ONBOARDING_REACHED', 'pass', 'clone', 'default', 'authorized'}
+          'PARENTAL_REQUIRED', 'ONBOARDING_REACHED', 'pass', 'clone', 'default', 'authorized', 'configured'}
 FAILED = {'LAUNCH_FAILED', 'HOME_NOT_REACHED', 'failed', 'anr', 'permission', 'classes', 'unstable'}
 RETEST_DATA = json.loads((ROOT/'data/startup-retest.json').read_text())
 UPDATED = date.fromisoformat(RETEST_DATA['date'])
@@ -155,6 +155,7 @@ def appendix(lang):
  reasons={'anr':t("无响应","ANR"),'permission':t("权限受限","Permission"),
           'unstable':t("不稳定","Unstable"),'clone':t("双开通过","Clone OK"),
           'authorized':t("授权通过","With permission"),
+          'configured':t("按设置通过","With settings"),
           'default':t("默认通过","Default OK"),'version_pending':t("待复测","Untested")}
  s=f"""<!doctype html><html lang="{t("zh-CN","en")}"><head><meta charset="utf-8">
  <meta name="viewport" content="width=device-width,initial-scale=1">
