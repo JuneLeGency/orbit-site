@@ -518,6 +518,24 @@
         "小米 12 和小米平板直接导入 17.3.2 后，打开几秒就会退出。小米 17 可切换底部导航，但页面内容空白。",
         "On Xiaomi 12 and Xiaomi Pad, an imported 17.3.2 APK closes a few seconds after launch. On Xiaomi 17, the tabs respond but the content area stays blank."
       ]
+    },
+    {
+      "app": "飞鸟租号 3.7.2（133）",
+      "package": "com.fnzh.fnzhapp",
+      "version": "3.7.2",
+      "versionCode": "133",
+      "mi12": "clone",
+      "pad": "clone",
+      "limits": {
+        "import": [
+          "mi12",
+          "pad"
+        ]
+      },
+      "note": [
+        "小米 12 和小米平板请先安装应用，再从已安装应用双开。直接导入 APK 会闪退。小米 17 可切换底部导航，但页面内容空白。",
+        "On Xiaomi 12 and Xiaomi Pad, install the app first, then clone it from the installed apps list. Direct APK imports crash. On Xiaomi 17, the tabs respond but the content area stays blank."
+      ]
     }
   ]
 }
