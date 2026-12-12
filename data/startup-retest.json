@@ -167,10 +167,15 @@
       "version": "11.1.0.8.0",
       "versionCode": "1110800",
       "note": [
-        "小米 17 和平板在首次同意协议后出现过无响应。平板已同意的分身可以启动，小米 12 可进首页但加载较慢。",
-        "Xiaomi 17 and Pad have frozen after first consent. Existing clones open on Pad. Xiaomi 12 reaches home after a slow start."
+        "小米 17 和平板首次同意后可能无响应。平板从已安装应用双开仍会遇到，关闭影子模式还可能在协议前闪退。小米 12 可进首页，加载较慢。",
+        "Xiaomi 17 and Pad can freeze after first consent. On Pad this also affects installed-app clones. With Shadow Mode off, the app can crash before consent. Xiaomi 12 reaches home after a slow start."
       ],
-      "mi17": "anr"
+      "mi17": "anr",
+      "limits": {
+        "exit": [
+          "pad"
+        ]
+      }
     },
     {
       "app": "配音助手 2.1.8（218）",
