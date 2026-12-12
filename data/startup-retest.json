@@ -336,14 +336,25 @@
     {
       "app": "快手极速版 14.8.20.11879（11879）",
       "package": "com.kuaishou.nebula",
-      "mi12": "unstable",
-      "pad": "unstable",
+      "mi12": "default",
+      "pad": "clone",
       "version": "14.8.20.11879",
       "versionCode": "11879",
       "note": [
-        "小米 12 和平板在启动后不久退出，首页无法稳定使用。",
-        "The app exits shortly after launch on Xiaomi 12 and Pad."
-      ]
+        "先在系统安装快手极速版，再从已安装应用双开。小米 17 和小米 12 保持默认设置，开启影子模式和原生代码一致性可能退出。平板开启这两项后可进入视频首页。",
+        "Install Kuaishou Lite on the device first, then clone the installed app. Keep the defaults on Xiaomi 17 and Xiaomi 12. Enabling both Shadow Mode and native code consistency can cause exits on these phones. The Pad reaches the video feed with both enabled."
+      ],
+      "mi17": "default",
+      "mi17Build": [
+        "14.8.20.11879",
+        "11879"
+      ],
+      "limits": {
+        "unstable": [
+          "mi17",
+          "mi12"
+        ]
+      }
     },
     {
       "app": "快手 14.8.30.50423（50423）",
