@@ -1,3 +1,4 @@
+from datetime import date
 from pathlib import Path
 from html import escape as e
 import json,collections
@@ -11,7 +12,9 @@ def report_link(lang):return 'compatibility'+('.en'if lang=='en'else'')+'.html'
 PASSED = {'PASS', 'HOME_VISIBLE', 'COMPANION_PASS', 'LOGIN_REQUIRED',
           'PARENTAL_REQUIRED', 'ONBOARDING_REACHED', 'pass', 'clone', 'default'}
 FAILED = {'LAUNCH_FAILED', 'HOME_NOT_REACHED', 'failed', 'anr', 'permission', 'classes', 'unstable'}
-RETEST = {a['package']: a for a in json.loads((ROOT/'data/startup-retest.json').read_text())['apps']}
+RETEST_DATA = json.loads((ROOT/'data/startup-retest.json').read_text())
+UPDATED = date.fromisoformat(RETEST_DATA['date'])
+RETEST = {a['package']: a for a in RETEST_DATA['apps']}
 DEVICES = {'mi17': ('小米 17', 'Xiaomi 17'), 'pad': ('小米平板', 'Xiaomi Pad'), 'mi12': ('小米 12', 'Xiaomi 12')}
 
 def version(app):
@@ -159,7 +162,7 @@ def appendix(lang):
  <link rel="stylesheet" href="assets/compatibility.css?v=20261212-1">
  <script defer src="assets/compatibility.js?v=20261212-1"></script></head><body>
  {site_header(lang,"compatibility")}<main class="compat-results">
- <div class="results-intro"><h1>{title}</h1><p>{t("更新于 2026-12-12 · 按所列应用版本汇总各设备实测结果，含最新候选版。","Updated December 12, 2026 · Results for the listed app versions include recent Orbit candidate builds.")}</p>
+ <div class="results-intro"><h1>{title}</h1><p>{t(f"更新于 {UPDATED.isoformat()} · 按所列应用版本汇总各设备实测结果，含最新候选版。",f"Updated {UPDATED:%B} {UPDATED.day}, {UPDATED.year} · Results for the listed app versions include recent Orbit candidate builds.")}</p>
  <p>{t("同意隐私协议后，进入首页、登录页、新手问卷或家长确认页，且稳定运行，即视为通过。双开通过表示先在系统中安装，再从 Orbit 选择该应用创建分身。","Startup passes when the app stays open on its home, sign-in, onboarding or parental-confirmation screen after privacy consent when prompted. Clone OK means the app was installed on the device first, then cloned in Orbit.")}</p></div>
  <div class="results-totals"><div><strong>{passed}<small> / {len(DATA['apps'])}</small></strong>{t("三机启动通过","Passed on all three")}</div>
  <div class="result-summary">{summary}</div>

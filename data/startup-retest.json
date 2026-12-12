@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "apps": [
     {
       "app": "1号游戏 1.0.8（10850）",
@@ -131,21 +131,28 @@
       "versionCode": "102810"
     },
     {
-      "app": "百度 CarLife+ 8.9.0（278）",
+      "app": "百度 CarLife+ 8.9.7（285）",
       "package": "com.baidu.carlife",
-      "mi12": "pass",
+      "mi12": "default",
       "pad": "permission",
-      "version": "8.9.0",
-      "versionCode": "278",
+      "version": "8.9.7",
+      "versionCode": "285",
       "note": [
-        "平板拒绝电话权限时会闪退，授权后仍有偶发退出。",
-        "On the Pad, denying phone permission causes a crash. Occasional exits also occur with permission granted."
+        "小米 17 和小米 12 在 Orbit 已有电话权限、使用默认设置时可进入导航首页。平板拒绝电话权限后会闪退。开启影子模式和原生代码一致性后，三台都出现闪退。",
+        "Xiaomi 17 and Xiaomi 12 reach navigation with default settings and phone permission granted to Orbit. The Pad crashes when phone permission is denied. All three exit with both Shadow Mode and native code consistency enabled."
       ],
       "limits": {
         "unstable": [
-          "pad"
+          "mi17",
+          "pad",
+          "mi12"
         ]
-      }
+      },
+      "mi17": "default",
+      "mi17Build": [
+        "8.9.7",
+        "285"
+      ]
     },
     {
       "app": "汽水音乐 21.1.0（100211030）",
