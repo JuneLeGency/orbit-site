@@ -263,8 +263,8 @@
       "version": "5.2.96",
       "versionCode": "5296",
       "note": [
-        "从已安装应用双开，保持影子和原生一致性关闭。开启影子后首次交互可能无响应。小米 12 直接导入 APK 会闪退。",
-        "Clone the installed app with Shadow Mode and native consistency off. Enabling Shadow Mode can freeze the first interaction. Direct APK import crashes on Xiaomi 12."
+        "三台设备均可从已安装应用双开，保持影子和原生一致性默认关闭。小米 12 和平板开启影子后可能无响应，小米 12 直接导入 APK 会闪退。",
+        "Use an installed app with Shadow Mode and native consistency off on all three devices. Shadow Mode can freeze startup on Xiaomi 12 and Pad. Direct imports crash on Xiaomi 12."
       ],
       "limits": {
         "anr": [
@@ -274,7 +274,12 @@
         "import": [
           "mi12"
         ]
-      }
+      },
+      "mi17": "default",
+      "mi17Build": [
+        "5.2.96",
+        "5296"
+      ]
     },
     {
       "app": "粤TV 7.0.1（217）",
@@ -284,8 +289,13 @@
       "version": "7.0.1",
       "versionCode": "217",
       "note": [
-        "小米 12 可进首页，平板打开后会退出。",
-        "Xiaomi 12 reaches home. The tablet app exits after opening."
+        "小米 17 和平板打开后会退出。小米 12 可进首页。",
+        "The app exits shortly after opening on Xiaomi 17 and Pad. Xiaomi 12 reaches home."
+      ],
+      "mi17": "unstable",
+      "mi17Build": [
+        "7.0.1",
+        "217"
       ]
     },
     {
@@ -296,15 +306,20 @@
       "version": "3.0.5",
       "versionCode": "20260720",
       "note": [
-        "小米 12 和平板请先在系统安装，再从 Orbit 选择已安装应用双开。直接导入 APK 仍会退出。",
-        "On Xiaomi 12 and Pad, install the app on the device first, then clone it in Orbit. Direct APK imports still exit."
+        "三台设备从已安装应用双开均可进入首页。小米 12 和平板直接导入 APK 仍会退出。",
+        "All three reach home when cloned from the installed app. Direct APK imports still exit on Xiaomi 12 and Pad."
       ],
       "limits": {
         "import": [
           "mi12",
           "pad"
         ]
-      }
+      },
+      "mi17": "clone",
+      "mi17Build": [
+        "3.0.5",
+        "20260720"
+      ]
     },
     {
       "app": "快手极速版 14.8.20.11879（11879）",
@@ -338,14 +353,19 @@
       "version": "7.5.2",
       "versionCode": "352",
       "note": [
-        "小米 12 从已安装应用双开可进书城，直接导入会退出。平板首次可开，重开仍会退出。",
-        "Xiaomi 12 reaches the bookstore from an installed app, but direct imports exit. On the Pad, reopening can fail after a successful first launch."
+        "小米 17 和小米 12 从已安装应用双开可进书城。平板重开后会退出，小米 12 直接导入也会退出。",
+        "Installed-app clones reach the bookstore on Xiaomi 17 and Xiaomi 12. The Pad exits on relaunch. Direct imports also exit on Xiaomi 12."
       ],
       "limits": {
         "import": [
           "mi12"
         ]
-      }
+      },
+      "mi17": "clone",
+      "mi17Build": [
+        "7.5.2",
+        "352"
+      ]
     },
     {
       "app": "中国农业银行 11.3.0（118）",
@@ -355,8 +375,13 @@
       "version": "11.3.0",
       "versionCode": "118",
       "note": [
-        "首次可进首页或登录页，完全关闭后重开仍可能退出。",
-        "The first launch can reach home or sign-in. Cold starts can still exit."
+        "三台设备均有冷启动退出记录。首次能到首页或登录页，完全关闭后重开可能退出。",
+        "Cold starts can fail on all three devices, even after a first launch reaches home or sign-in."
+      ],
+      "mi17": "unstable",
+      "mi17Build": [
+        "11.3.0",
+        "118"
       ]
     },
     {
@@ -375,8 +400,13 @@
       "version": "3.9.9.9",
       "versionCode": "20260928",
       "note": [
-        "小米 12 可进书城，平板可进新手问卷。",
-        "Xiaomi 12 reaches the bookstore and the Pad reaches onboarding."
+        "小米 17 在协议页出现前闪退。小米 12 可进书城，平板可进新手问卷。",
+        "On Xiaomi 17 the app crashes before consent. Xiaomi 12 reaches the bookstore and the Pad reaches onboarding."
+      ],
+      "mi17": "failed",
+      "mi17Build": [
+        "3.9.9.9",
+        "20260928"
       ]
     },
     {
@@ -387,15 +417,20 @@
       "version": "1.0.6",
       "versionCode": "106",
       "note": [
-        "小米 12 和平板请先在系统安装，再从 Orbit 选择已安装应用双开。直接导入 APK 仍会退出。",
-        "On Xiaomi 12 and Pad, install the app on the device first, then clone it in Orbit. Direct APK imports still exit."
+        "三台设备从已安装应用双开都能进入首页。更新提示可能遮挡页面。小米 12 和平板直接导入 APK 仍会退出。",
+        "All three open the home screen from an installed app. An update prompt may cover it. Direct APK imports still exit on Xiaomi 12 and Pad."
       ],
       "limits": {
         "import": [
           "mi12",
           "pad"
         ]
-      }
+      },
+      "mi17": "clone",
+      "mi17Build": [
+        "1.0.6",
+        "106"
+      ]
     },
     {
       "app": "企盟堡 6.0.2（601）",
@@ -405,15 +440,20 @@
       "version": "6.0.2",
       "versionCode": "601",
       "note": [
-        "小米 12 和平板请先在系统安装，再从 Orbit 选择已安装应用双开。直接导入 APK 仍会退出。",
-        "On Xiaomi 12 and Pad, install the app on the device first, then clone it in Orbit. Direct APK imports still exit."
+        "三台设备从已安装应用双开均可到登录页。小米 12 和平板直接导入 APK 仍会退出。",
+        "All three reach sign-in when cloned from the installed app. Direct APK imports still exit on Xiaomi 12 and Pad."
       ],
       "limits": {
         "import": [
           "mi12",
           "pad"
         ]
-      }
+      },
+      "mi17": "clone",
+      "mi17Build": [
+        "6.0.2",
+        "601"
+      ]
     },
     {
       "app": "支付宝 12.12.26.8100（212270）",
