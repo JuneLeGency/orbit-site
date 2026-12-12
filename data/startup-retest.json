@@ -506,6 +506,18 @@
       "pad": "pass",
       "version": "12.12.26.8100",
       "versionCode": "212270"
+    },
+    {
+      "app": "春秋旅游 17.3.2（1732）",
+      "package": "com.china3s.strip",
+      "version": "17.3.2",
+      "versionCode": "1732",
+      "mi12": "unstable",
+      "pad": "unstable",
+      "note": [
+        "小米 12 和小米平板直接导入 17.3.2 后，打开几秒就会退出。小米 17 可切换底部导航，但页面内容空白。",
+        "On Xiaomi 12 and Xiaomi Pad, an imported 17.3.2 APK closes a few seconds after launch. On Xiaomi 17, the tabs respond but the content area stays blank."
+      ]
     }
   ]
 }
