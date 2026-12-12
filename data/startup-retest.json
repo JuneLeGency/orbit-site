@@ -133,22 +133,25 @@
     {
       "app": "百度 CarLife+ 8.9.7（285）",
       "package": "com.baidu.carlife",
-      "mi12": "default",
-      "pad": "permission",
+      "mi12": "authorized",
+      "pad": "authorized",
       "version": "8.9.7",
       "versionCode": "285",
       "note": [
-        "小米 17 和小米 12 在 Orbit 已有电话权限、使用默认设置时可进入导航首页。平板拒绝电话权限后会闪退。开启影子模式和原生代码一致性后，三台都出现闪退。",
-        "Xiaomi 17 and Xiaomi 12 reach navigation with default settings and phone permission granted to Orbit. The Pad crashes when phone permission is denied. All three exit with both Shadow Mode and native code consistency enabled."
+        "保持默认设置，允许 Orbit 使用电话权限，三台都能进入导航首页。平板拒绝电话权限会闪退。同时开启影子模式和原生代码一致性时，三台都出现过闪退。",
+        "All three devices reach the navigation screen with default settings and Phone permission granted to Orbit. Denying that permission on Xiaomi Pad causes a crash. All three have crashed with both Shadow Mode and native code consistency on."
       ],
       "limits": {
         "unstable": [
           "mi17",
           "pad",
           "mi12"
+        ],
+        "permission": [
+          "pad"
         ]
       },
-      "mi17": "default",
+      "mi17": "authorized",
       "mi17Build": [
         "8.9.7",
         "285"
