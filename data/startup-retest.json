@@ -204,13 +204,18 @@
     {
       "app": "配音神器 2.2.41（441）",
       "package": "com.yz.studio.pysq",
-      "mi12": "unstable",
+      "mi12": "pass",
       "pad": "pass",
       "version": "2.2.41",
       "versionCode": "441",
+      "mi17": "pass",
+      "mi17Build": [
+        "2.2.41",
+        "441"
+      ],
       "note": [
-        "小米 12 重新导入后首次启动偶发退出。平板可进入新手问卷。",
-        "On Xiaomi 12, the first launch after reimport sometimes exits. The Pad reaches onboarding."
+        "小米 17 和小米 12 可进入配音首页，平板可进入新手问卷。",
+        "Xiaomi 17 and Xiaomi 12 reach the dubbing home screen. The Pad reaches the onboarding questionnaire."
       ]
     },
     {
