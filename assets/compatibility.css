@@ -53,3 +53,16 @@
 .catalog-actions button { appearance: none; border: 0; font-family: inherit; line-height: inherit; cursor: pointer; margin: 20px 0 0; }
 
 .results-links { display: flex; flex-wrap: wrap; gap: 6px 16px; }
+
+.compat-results .result-summary, .compat-results .issue-scope,
+.compat-results .issue-note, .compat-results .result-note {
+  color: var(--secondary);
+  font-size: .84rem;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+.compat-results .issue-scope { margin: -6px 0 16px; }
+.compat-results .issue-note { margin: 4px 0; }
+.compat-results .result-note { margin: 10px 0 0; }
+.compat-results .result-summary { align-self: center; }
+.compat-results .result-pill { max-width: 100%; overflow-wrap: anywhere; }

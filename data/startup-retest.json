@@ -5,181 +5,363 @@
       "app": "1号游戏 1.0.8（10850）",
       "package": "com.zszyysc.game",
       "mi12": "pass",
-      "pad": "pass"
+      "pad": "pass",
+      "version": "1.0.8",
+      "versionCode": "10850"
     },
     {
       "app": "闲鱼 7.28.40（521）",
       "package": "com.taobao.idlefish",
       "mi12": "pass",
-      "pad": "pass"
+      "pad": "pass",
+      "version": "7.28.40",
+      "versionCode": "521"
     },
     {
       "app": "氢离子 1.2.54（1002031）",
       "package": "com.alihealth.llm.assistant",
       "mi12": "pass",
-      "pad": "pass"
+      "pad": "pass",
+      "version": "1.2.54",
+      "versionCode": "1002031"
     },
     {
       "app": "安居客 17.42.0（322404）",
       "package": "com.anjuke.android.app",
       "mi12": "pass",
-      "pad": "pass"
+      "pad": "pass",
+      "version": "17.42.0",
+      "versionCode": "322404"
     },
     {
       "app": "嘉铭宝宝起名平台 5.5.4（5540）",
       "package": "com.jiaming.qiming",
       "mi12": "pass",
-      "pad": "pass"
+      "pad": "pass",
+      "version": "5.5.4",
+      "versionCode": "5540"
     },
     {
       "app": "小睡眠 7.0.7（257）",
       "package": "com.psyone.brainmusic",
       "mi12": "pass",
-      "pad": "pass"
+      "pad": "pass",
+      "version": "7.0.7",
+      "versionCode": "257"
     },
     {
       "app": "轻听英语 2.7.18（211）",
       "package": "cn.com.langeasy.EasyListen",
       "mi12": "pass",
-      "pad": "pass"
+      "pad": "pass",
+      "version": "2.7.18",
+      "versionCode": "211",
+      "note": [
+        "小米 12 和平板可进入登录页。小米 17 的启动无响应仍待复测。",
+        "Xiaomi 12 and Pad reach sign-in. A startup freeze on Xiaomi 17 still needs a retest."
+      ]
     },
     {
       "app": "车来了 7.6.3（432）",
       "package": "com.ygkj.chelaile.standard",
       "mi12": "pass",
-      "pad": "pass"
+      "pad": "pass",
+      "version": "7.6.3",
+      "versionCode": "432",
+      "note": [
+        "小米 12 和平板默认可用。小米 12 手动开启 vfork 可能导致无响应，请保持默认关闭。",
+        "Default settings work on Xiaomi 12 and Pad. Leave vfork off on Xiaomi 12 to avoid a possible freeze."
+      ],
+      "limits": {
+        "anr": [
+          "mi12"
+        ]
+      }
     },
     {
       "app": "京东 16.0.50（102810）",
       "package": "com.jingdong.app.mall",
       "mi12": "pass",
-      "pad": "pass"
+      "pad": "pass",
+      "version": "16.0.50",
+      "versionCode": "102810"
     },
     {
       "app": "百度 CarLife+ 8.9.0（278）",
       "package": "com.baidu.carlife",
       "mi12": "pass",
-      "pad": "permission"
+      "pad": "permission",
+      "version": "8.9.0",
+      "versionCode": "278",
+      "note": [
+        "平板拒绝电话权限时会闪退，授权后仍有偶发退出。",
+        "On the Pad, denying phone permission causes a crash. Occasional exits also occur with permission granted."
+      ],
+      "limits": {
+        "unstable": [
+          "pad"
+        ]
+      }
     },
     {
       "app": "汽水音乐 21.1.0（100211030）",
       "package": "com.luna.music",
       "mi12": "pass",
-      "pad": "pass"
+      "pad": "pass",
+      "version": "21.1.0",
+      "versionCode": "100211030",
+      "note": [
+        "平板拒绝电话权限时仍可启动，通话状态监听不可用。",
+        "The Pad can launch without phone permission. Call-state monitoring is unavailable."
+      ]
     },
     {
       "app": "中国工商银行 11.1.0.8.0（1110800）",
       "package": "com.icbc",
-      "mi12": "anr",
-      "pad": "anr"
+      "mi12": "pass",
+      "pad": "anr",
+      "version": "11.1.0.8.0",
+      "versionCode": "1110800",
+      "note": [
+        "平板首次同意协议后可能无响应，已同意的分身可以启动。小米 12 可进首页，加载较慢。",
+        "On the Pad, first consent can trigger a freeze. Existing clones open. Xiaomi 12 reaches home after a slow start."
+      ]
     },
     {
       "app": "配音助手 2.1.8（218）",
       "package": "com.android.peiyin.mfpyzs",
-      "mi12": "classes",
-      "pad": "pass"
+      "mi12": "pass",
+      "pad": "pass",
+      "version": "2.1.8",
+      "versionCode": "218",
+      "note": [
+        "两台设备均可进入首页，平板横屏时部分提示可能被裁切。",
+        "Both devices open the home screen. Some prompts may be clipped in landscape on the tablet."
+      ]
     },
     {
       "app": "录音神器转文字助手 2.1.16（99）",
       "package": "com.android.lysq",
-      "mi12": "classes",
-      "pad": "pass"
+      "mi12": "pass",
+      "pad": "pass",
+      "version": "2.1.16",
+      "versionCode": "99",
+      "note": [
+        "小米 12 和平板均可进入录音首页。小米 12 也已验证从小窗重新打开分身。",
+        "The recorder home opens on Xiaomi 12 and Pad. Reopening from a floating window also works on Xiaomi 12."
+      ]
     },
     {
       "app": "配音神器 2.2.41（441）",
       "package": "com.yz.studio.pysq",
-      "mi12": "classes",
-      "pad": "pass"
+      "mi12": "unstable",
+      "pad": "pass",
+      "version": "2.2.41",
+      "versionCode": "441",
+      "note": [
+        "小米 12 重新导入后首次启动偶发退出。平板可进入新手问卷。",
+        "On Xiaomi 12, the first launch after reimport sometimes exits. The Pad reaches onboarding."
+      ]
     },
     {
       "app": "文字转语音工具 2.2.28（99）",
       "package": "com.yz.studio.tts",
       "mi12": "pass",
-      "pad": "pass"
+      "pad": "pass",
+      "version": "2.2.28",
+      "versionCode": "99"
     },
     {
       "app": "Now 冥想 5.2.7（2026091301）",
       "package": "com.imoblife.now",
-      "mi12": "classes",
-      "pad": "pass"
+      "mi12": "pass",
+      "pad": "pass",
+      "version": "5.2.7",
+      "versionCode": "2026091301",
+      "note": [
+        "两台设备均可进入新手问卷。",
+        "Both retested devices reach onboarding."
+      ]
     },
     {
-      "app": "步步阅读 2.6.3（20094）",
+      "app": "步步阅读 2.6.5（20096）",
       "package": "com.putao.KidReading.bookbook",
-      "mi12": "failed",
-      "pad": "failed"
+      "mi12": "pass",
+      "pad": "pass",
+      "version": "2.6.5",
+      "versionCode": "20096",
+      "note": [
+        "建议升级至 2.6.5。小米 12 和平板均可进入登录页，2.6.3 仍有闪退。",
+        "Use 2.6.5 to reach sign-in on Xiaomi 12 and Pad. Version 2.6.3 can still crash."
+      ]
     },
     {
-      "app": "菠萝包轻小说 5.2.84（5284）",
+      "app": "菠萝包轻小说 5.2.96（5296）",
       "package": "com.sfacg",
-      "mi12": "failed",
-      "pad": "failed"
+      "mi12": "default",
+      "pad": "default",
+      "version": "5.2.96",
+      "versionCode": "5296",
+      "note": [
+        "从已安装应用双开，保持影子和原生一致性关闭。开启影子后首次交互可能无响应。小米 12 直接导入 APK 会闪退。",
+        "Clone the installed app with Shadow Mode and native consistency off. Enabling Shadow Mode can freeze the first interaction. Direct APK import crashes on Xiaomi 12."
+      ],
+      "limits": {
+        "anr": [
+          "mi12",
+          "pad"
+        ],
+        "import": [
+          "mi12"
+        ]
+      }
     },
     {
-      "app": "粤 TV 6.9.2（214）",
+      "app": "粤TV 7.0.1（217）",
       "package": "com.touchtv.touchtv",
       "mi12": "pass",
-      "pad": "failed"
+      "pad": "unstable",
+      "version": "7.0.1",
+      "versionCode": "217",
+      "note": [
+        "小米 12 可进首页，平板打开后会退出。",
+        "Xiaomi 12 reaches home. The tablet app exits after opening."
+      ]
     },
     {
       "app": "月亮到家 3.0.5（20260720）",
       "package": "com.spa.magic_spa",
-      "mi12": "failed",
-      "pad": "failed"
+      "mi12": "clone",
+      "pad": "clone",
+      "version": "3.0.5",
+      "versionCode": "20260720",
+      "note": [
+        "小米 12 和平板请先在系统安装，再从 Orbit 选择已安装应用双开。直接导入 APK 仍会退出。",
+        "On Xiaomi 12 and Pad, install the app on the device first, then clone it in Orbit. Direct APK imports still exit."
+      ],
+      "limits": {
+        "import": [
+          "mi12",
+          "pad"
+        ]
+      }
     },
     {
       "app": "快手极速版 14.8.20.11879（11879）",
       "package": "com.kuaishou.nebula",
-      "mi12": "failed",
-      "pad": "failed"
+      "mi12": "unstable",
+      "pad": "unstable",
+      "version": "14.8.20.11879",
+      "versionCode": "11879",
+      "note": [
+        "小米 12 和平板在启动后不久退出，首页无法稳定使用。",
+        "The app exits shortly after launch on Xiaomi 12 and Pad."
+      ]
     },
     {
       "app": "快手 14.8.30.50423（50423）",
       "package": "com.smile.gifmaker",
-      "mi12": "failed",
-      "pad": "failed"
+      "mi12": "unstable",
+      "pad": "unstable",
+      "version": "14.8.30.50423",
+      "versionCode": "50423",
+      "note": [
+        "小米 12 和平板能显示视频首页，随后会退出。",
+        "The video feed opens on Xiaomi 12 and Pad, then the app exits."
+      ]
     },
     {
-      "app": "飞卢小说 7.4.7（347）",
+      "app": "飞卢小说 7.5.2（352）",
       "package": "com.faloo.BookReader4Android",
-      "mi12": "failed",
-      "pad": "failed"
+      "mi12": "clone",
+      "pad": "unstable",
+      "version": "7.5.2",
+      "versionCode": "352",
+      "note": [
+        "小米 12 从已安装应用双开可进书城，直接导入会退出。平板首次可开，重开仍会退出。",
+        "Xiaomi 12 reaches the bookstore from an installed app, but direct imports exit. On the Pad, reopening can fail after a successful first launch."
+      ],
+      "limits": {
+        "import": [
+          "mi12"
+        ]
+      }
     },
     {
-      "app": "中国农业银行 11.2.0（116）",
+      "app": "中国农业银行 11.3.0（118）",
       "package": "com.android.bankabc",
-      "mi12": "failed",
-      "pad": "failed"
+      "mi12": "unstable",
+      "pad": "unstable",
+      "version": "11.3.0",
+      "versionCode": "118",
+      "note": [
+        "首次可进首页或登录页，完全关闭后重开仍可能退出。",
+        "The first launch can reach home or sign-in. Cold starts can still exit."
+      ]
     },
     {
       "app": "斯尔题库 1.13.0（278）",
       "package": "com.sieredu.freetiku",
       "mi12": "pass",
-      "pad": "pass"
+      "pad": "pass",
+      "version": "1.13.0",
+      "versionCode": "278"
     },
     {
-      "app": "点点穿书 3.9.9.3（20260916）",
+      "app": "点点穿书 3.9.9.9（20260928）",
       "package": "com.cyclotron.in",
-      "mi12": "failed",
-      "pad": "failed"
+      "mi12": "pass",
+      "pad": "pass",
+      "version": "3.9.9.9",
+      "versionCode": "20260928",
+      "note": [
+        "小米 12 可进书城，平板可进新手问卷。",
+        "Xiaomi 12 reaches the bookstore and the Pad reaches onboarding."
+      ]
     },
     {
       "app": "遇球 1.0.6（106）",
       "package": "com.gszc.yuqiu",
-      "mi12": "failed",
-      "pad": "failed"
+      "mi12": "clone",
+      "pad": "clone",
+      "version": "1.0.6",
+      "versionCode": "106",
+      "note": [
+        "小米 12 和平板请先在系统安装，再从 Orbit 选择已安装应用双开。直接导入 APK 仍会退出。",
+        "On Xiaomi 12 and Pad, install the app on the device first, then clone it in Orbit. Direct APK imports still exit."
+      ],
+      "limits": {
+        "import": [
+          "mi12",
+          "pad"
+        ]
+      }
     },
     {
       "app": "企盟堡 6.0.2（601）",
       "package": "com.adinnet.financialwaiter",
-      "mi12": "failed",
-      "pad": "failed"
+      "mi12": "clone",
+      "pad": "clone",
+      "version": "6.0.2",
+      "versionCode": "601",
+      "note": [
+        "小米 12 和平板请先在系统安装，再从 Orbit 选择已安装应用双开。直接导入 APK 仍会退出。",
+        "On Xiaomi 12 and Pad, install the app on the device first, then clone it in Orbit. Direct APK imports still exit."
+      ],
+      "limits": {
+        "import": [
+          "mi12",
+          "pad"
+        ]
+      }
     },
     {
       "app": "支付宝 12.12.26.8100（212270）",
       "package": "com.eg.android.AlipayGphone",
       "mi12": "pass",
-      "pad": "pass"
+      "pad": "pass",
+      "version": "12.12.26.8100",
+      "versionCode": "212270"
     }
   ]
 }
