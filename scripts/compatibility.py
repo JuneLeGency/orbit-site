@@ -72,6 +72,7 @@ ISSUE_GROUPS = {
  'unstable': ('启动稳定性', 'Launch stability'),
  'anr': ('无响应（ANR）', 'Not responding (ANR)'),
  'import': ('APK 导入限制', 'APK import limitations'),
+ 'content': ('首页内容未显示', 'Missing home screen content'),
  'classes': ('类加载异常', 'Class-loading errors'),
  'permission': ('系统权限拒绝', 'System permission denials'),
  'exit': ('闪退或异常退出', 'Crashes and exits'),
@@ -132,7 +133,7 @@ def issue_list(lang):
    continue
   s+=f'<details class="issue-group" id="issue-{key}"><summary><span>{t(*ISSUE_GROUPS[key])}</span><small>{len(apps)} {t("款","apps")}</small></summary><ul>'
   for app,names in apps:
-   detail=note(app,lang) if key in ('anr','unstable','import','permission') else ''
+   detail=note(app,lang) if key in ('anr','unstable','import','permission','content') else ''
    if key=='review':
     detail=t("该版本尚未复测","This version is untested") if 'version_pending' in latest(app).values() else t("页面显示待确认","Screen content unverified")
    s+=f'<li><a href="#app-{e(app["package"])}">{e(app["name"])}</a><span>{e(" · ".join(names))}</span>'
@@ -165,7 +166,7 @@ def appendix(lang):
  <script defer src="assets/compatibility.js?v=20261212-1"></script></head><body>
  {site_header(lang,"compatibility")}<main class="compat-results">
  <div class="results-intro"><h1>{title}</h1><p>{t(f"更新于 {UPDATED.isoformat()} · 按所列应用版本汇总各设备实测结果，含最新候选版。",f"Updated {UPDATED:%B} {UPDATED.day}, {UPDATED.year} · Results for the listed app versions include recent Orbit candidate builds.")}</p>
- <p>{t("同意隐私协议后，进入首页、登录页、新手问卷或家长确认页，且稳定运行，即视为通过。双开通过表示先在系统中安装，再从 Orbit 选择该应用创建分身。","Startup passes when the app stays open on its home, sign-in, onboarding or parental-confirmation screen after privacy consent when prompted. Clone OK means the app was installed on the device first, then cloned in Orbit.")}</p></div>
+ <p>{t("同意隐私协议后，进入首页、登录页、新手问卷或家长确认页，且稳定运行，即视为通过。仅显示导航的应用也计入启动通过，具体限制见“首页内容未显示”。双开通过表示先在系统中安装，再从 Orbit 选择该应用创建分身。","Startup passes when the app stays open on its home, sign-in, onboarding or parental-confirmation screen after privacy consent when prompted. A stable navigation bar counts as a startup pass even when content is missing. See “Missing home screen content” for details. Clone OK means the app was installed on the device first, then cloned in Orbit.")}</p></div>
  <div class="results-totals"><div><strong>{passed}<small> / {len(DATA['apps'])}</small></strong>{t("三机启动通过","Passed on all three")}</div>
  <div class="result-summary">{summary}</div>
  <div class="results-links"><a class="text-link" href="#app-catalog">{t("查应用","Find an app")}</a><a class="text-link" href="#startup-retest">{t("看问题分类","Browse issues")} <span aria-hidden="true">↓</span></a></div></div>
@@ -187,7 +188,10 @@ def appendix(lang):
   for key, device in DEVICES.items():
    state=results[key]
    kind=outcome(state)
-   s+=f'<div><dt>{t(*device)}</dt><dd><span class="result-pill result-{kind}">{reasons.get(state,labels[kind])}</span></dd></div>'
+   label=reasons.get(state,labels[kind])
+   if kind=='pass' and key in RETEST.get(app['package'],{}).get('limits',{}).get('content',[]):
+    label=t('仅启动通过','Startup only')
+   s+=f'<div><dt>{t(*device)}</dt><dd><span class="result-pill result-{kind}">{label}</span></dd></div>'
   s+='</dl>'
   if detail:=note(app,lang):
    s+=f'<p class="result-note">{e(detail)}</p>'

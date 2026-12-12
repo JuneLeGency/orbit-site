@@ -512,12 +512,23 @@
       "package": "com.china3s.strip",
       "version": "17.3.2",
       "versionCode": "1732",
-      "mi12": "unstable",
-      "pad": "unstable",
+      "mi12": "configured",
+      "pad": "configured",
       "note": [
-        "小米 12 和小米平板直接导入 17.3.2 后，打开几秒就会退出。小米 17 可切换底部导航，但页面内容空白。",
-        "On Xiaomi 12 and Xiaomi Pad, an imported 17.3.2 APK closes a few seconds after launch. On Xiaomi 17, the tabs respond but the content area stays blank."
-      ]
+        "小米 12 和小米平板关闭影子模式后可进入首页，开启时会退出。三台均能看到导航，但页面内容空白。",
+        "On Xiaomi 12 and Xiaomi Pad, turn off Shadow Mode to reach home. The app exits with it on. All three devices show the tabs but no page content."
+      ],
+      "limits": {
+        "unstable": [
+          "mi12",
+          "pad"
+        ],
+        "content": [
+          "mi17",
+          "pad",
+          "mi12"
+        ]
+      }
     },
     {
       "app": "飞鸟租号 3.7.2（133）",
@@ -530,11 +541,81 @@
         "import": [
           "mi12",
           "pad"
+        ],
+        "content": [
+          "mi17"
         ]
       },
       "note": [
         "小米 12 和小米平板请先安装应用，再从已安装应用双开。直接导入 APK 会闪退。小米 17 可切换底部导航，但页面内容空白。",
         "On Xiaomi 12 and Xiaomi Pad, install the app first, then clone it from the installed apps list. Direct APK imports crash. On Xiaomi 17, the tabs respond but the content area stays blank."
+      ]
+    },
+    {
+      "app": "泰到位按摩 3.2.20（3220）",
+      "package": "com.yuesheng.taidaowei",
+      "version": "3.2.20",
+      "versionCode": "3220",
+      "mi12": "configured",
+      "pad": "configured",
+      "limits": {
+        "unstable": [
+          "mi12",
+          "pad"
+        ],
+        "content": [
+          "mi17",
+          "pad",
+          "mi12"
+        ]
+      },
+      "note": [
+        "小米 12 和小米平板开启影子模式会退出。关闭后可启动，但和小米 17 一样，只显示底部导航。",
+        "On Xiaomi 12 and Xiaomi Pad, turn off Shadow Mode to avoid an exit at launch. As on Xiaomi 17, only the bottom tabs appear."
+      ]
+    },
+    {
+      "app": "伊雅到家 1.1.8（125）",
+      "package": "uni.UNI3F3F8C0",
+      "version": "1.1.8",
+      "versionCode": "125",
+      "mi12": "clone",
+      "pad": "clone",
+      "limits": {
+        "unstable": [
+          "mi12",
+          "pad"
+        ],
+        "import": [
+          "mi12",
+          "pad"
+        ],
+        "content": [
+          "mi17",
+          "pad",
+          "mi12"
+        ]
+      },
+      "note": [
+        "小米 12 和小米平板请从已安装应用双开。直接导入 APK 后开启影子模式会退出，关闭后只见导航。未授权定位时，双开和实体应用都未显示附近内容。小米 17 只见导航。",
+        "On Xiaomi 12 and Xiaomi Pad, clone the installed app. Direct imports exit with Shadow Mode on and show only tabs with it off. Without location access, neither the clone nor the original showed nearby listings. Xiaomi 17 showed only tabs."
+      ]
+    },
+    {
+      "app": "熊猫签证 3.22.5（912）",
+      "package": "com.pandavisa",
+      "version": "3.22.5",
+      "versionCode": "912",
+      "mi12": "pass",
+      "pad": "pass",
+      "limits": {
+        "content": [
+          "mi17"
+        ]
+      },
+      "note": [
+        "小米 12 和小米平板可正常显示签证卡片和价格。小米 17 显示搜索栏和导航，内容区空白。",
+        "Visa cards and prices appear on Xiaomi 12 and Xiaomi Pad. Xiaomi 17 shows the search bar and tabs without page content."
       ]
     }
   ]
