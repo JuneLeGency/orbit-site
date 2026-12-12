@@ -361,12 +361,12 @@
       "app": "飞卢小说 7.5.2（352）",
       "package": "com.faloo.BookReader4Android",
       "mi12": "clone",
-      "pad": "unstable",
+      "pad": "clone",
       "version": "7.5.2",
       "versionCode": "352",
       "note": [
-        "小米 17 和小米 12 从已安装应用双开可进书城。平板重开后会退出，小米 12 直接导入也会退出。",
-        "Installed-app clones reach the bookstore on Xiaomi 17 and Xiaomi 12. The Pad exits on relaunch. Direct imports also exit on Xiaomi 12."
+        "三台从已安装应用双开均可进入书城。小米 12 直接导入 APK 会退出。平板冷启动时推送进程有退出记录，消息送达未验证。",
+        "Installed-app clones reach the bookstore on all three devices. Direct APK imports exit on Xiaomi 12. The push process exited during cold starts on the Pad. Notification delivery was not tested."
       ],
       "limits": {
         "import": [
