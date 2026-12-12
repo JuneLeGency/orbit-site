@@ -360,13 +360,25 @@
       "app": "快手 14.8.30.50423（50423）",
       "package": "com.smile.gifmaker",
       "mi12": "unstable",
-      "pad": "unstable",
+      "pad": "default",
       "version": "14.8.30.50423",
       "versionCode": "50423",
       "note": [
-        "小米 12 和平板能显示视频首页，随后会退出。",
-        "The video feed opens on Xiaomi 12 and Pad, then the app exits."
-      ]
+        "平板请从已安装应用双开，保持默认设置。同时开启影子和原生代码一致性可能退出。小米 12 本版重开不稳定，升级快手到 14.9.20 后用默认设置双开可进首页。小米 17 直接导入本版时在协议页退出。",
+        "On the Pad, clone the installed app and keep the defaults. Enabling both Shadow Mode and native code consistency can cause exits. This version can exit on relaunch on Xiaomi 12. The installed-app clone opened with default settings after updating to 14.9.20. On Xiaomi 17, the imported 14.8.30 APK exited at the privacy notice."
+      ],
+      "mi17": "unstable",
+      "mi17Build": [
+        "14.8.30.50423",
+        "50423"
+      ],
+      "limits": {
+        "unstable": [
+          "mi17",
+          "pad",
+          "mi12"
+        ]
+      }
     },
     {
       "app": "飞卢小说 7.5.2（352）",
