@@ -21,12 +21,10 @@ def version(app):
 def latest(app):
  results = dict(app['results'])
  if followup := RETEST.get(app['package']):
-  # Never transfer the Xiaomi 17 result to a different app build.
-  if version(app) != (app['version'], app['versionCode']):
-   results['mi17'] = 'version_pending'
-  elif 'mi17' in followup:
-   # Same baseline verdict, with the failure type confirmed by the system event.
-   results['mi17'] = followup['mi17']
+  # A device verdict belongs to the exact version and build tested.
+  tested = tuple(followup.get('mi17Build', [app['version'], app['versionCode']]))
+  results['mi17'] = (followup.get('mi17', results['mi17'])
+                     if tested == version(app) else 'version_pending')
   results.update(mi12=followup['mi12'], pad=followup['pad'])
  return results
 

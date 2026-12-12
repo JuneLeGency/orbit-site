@@ -7,7 +7,12 @@
       "mi12": "pass",
       "pad": "pass",
       "version": "1.0.8",
-      "versionCode": "10850"
+      "versionCode": "10850",
+      "mi17": "pass",
+      "mi17Build": [
+        "1.0.8",
+        "10850"
+      ]
     },
     {
       "app": "闲鱼 7.28.40（521）",
@@ -15,7 +20,12 @@
       "mi12": "pass",
       "pad": "pass",
       "version": "7.28.40",
-      "versionCode": "521"
+      "versionCode": "521",
+      "mi17": "pass",
+      "mi17Build": [
+        "7.28.40",
+        "521"
+      ]
     },
     {
       "app": "氢离子 1.2.54（1002031）",
@@ -23,7 +33,16 @@
       "mi12": "pass",
       "pad": "pass",
       "version": "1.2.54",
-      "versionCode": "1002031"
+      "versionCode": "1002031",
+      "mi17": "pass",
+      "mi17Build": [
+        "1.2.54",
+        "1002031"
+      ],
+      "note": [
+        "小米 17 首次可到登录页，冷启可进首页。登录页有截图保护。",
+        "Xiaomi 17 opens sign-in on the first launch and home on a cold start. Sign-in blocks screenshots."
+      ]
     },
     {
       "app": "安居客 17.42.0（322404）",
@@ -31,7 +50,12 @@
       "mi12": "pass",
       "pad": "pass",
       "version": "17.42.0",
-      "versionCode": "322404"
+      "versionCode": "322404",
+      "mi17": "pass",
+      "mi17Build": [
+        "17.42.0",
+        "322404"
+      ]
     },
     {
       "app": "嘉铭宝宝起名平台 5.5.4（5540）",
@@ -39,7 +63,12 @@
       "mi12": "pass",
       "pad": "pass",
       "version": "5.5.4",
-      "versionCode": "5540"
+      "versionCode": "5540",
+      "mi17": "pass",
+      "mi17Build": [
+        "5.5.4",
+        "5540"
+      ]
     },
     {
       "app": "小睡眠 7.0.7（257）",
@@ -47,7 +76,12 @@
       "mi12": "pass",
       "pad": "pass",
       "version": "7.0.7",
-      "versionCode": "257"
+      "versionCode": "257",
+      "mi17": "pass",
+      "mi17Build": [
+        "7.0.7",
+        "257"
+      ]
     },
     {
       "app": "轻听英语 2.7.18（211）",
@@ -57,8 +91,13 @@
       "version": "2.7.18",
       "versionCode": "211",
       "note": [
-        "小米 12 和平板可进入登录页。小米 17 的启动无响应仍待复测。",
-        "Xiaomi 12 and Pad reach sign-in. A startup freeze on Xiaomi 17 still needs a retest."
+        "三台设备均可启动。小米 17 已通过登录页、新手引导和冷启动首页验证。",
+        "All three devices launch. Xiaomi 17 reached sign-in, onboarding and the home screen on a cold start."
+      ],
+      "mi17": "pass",
+      "mi17Build": [
+        "2.7.18",
+        "211"
       ]
     },
     {
@@ -69,14 +108,19 @@
       "version": "7.6.3",
       "versionCode": "432",
       "note": [
-        "小米 12 和平板默认可用。小米 12 手动开启 vfork 可能导致无响应，请保持默认关闭。",
-        "Default settings work on Xiaomi 12 and Pad. Leave vfork off on Xiaomi 12 to avoid a possible freeze."
+        "三台设备请保持 vfork 默认关闭。小米 12 手动开启时可能无响应。",
+        "Keep vfork off by default on all three devices. Enabling it can cause a freeze on Xiaomi 12."
       ],
       "limits": {
         "anr": [
           "mi12"
         ]
-      }
+      },
+      "mi17": "pass",
+      "mi17Build": [
+        "7.6.3",
+        "432"
+      ]
     },
     {
       "app": "京东 16.0.50（102810）",
@@ -170,7 +214,12 @@
       "mi12": "pass",
       "pad": "pass",
       "version": "2.2.28",
-      "versionCode": "99"
+      "versionCode": "99",
+      "mi17": "pass",
+      "mi17Build": [
+        "2.2.28",
+        "99"
+      ]
     },
     {
       "app": "Now 冥想 5.2.7（2026091301）",
@@ -192,8 +241,13 @@
       "version": "2.6.5",
       "versionCode": "20096",
       "note": [
-        "建议升级至 2.6.5。小米 12 和平板均可进入登录页，2.6.3 仍有闪退。",
-        "Use 2.6.5 to reach sign-in on Xiaomi 12 and Pad. Version 2.6.3 can still crash."
+        "三台设备均可进入登录页。建议使用 2.6.5，旧版 2.6.3 有闪退记录。",
+        "All three devices reach sign-in. Use 2.6.5. Version 2.6.3 has crashed in tests."
+      ],
+      "mi17": "pass",
+      "mi17Build": [
+        "2.6.5",
+        "20096"
       ]
     },
     {
