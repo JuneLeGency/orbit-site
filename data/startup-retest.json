@@ -367,8 +367,8 @@
       "version": "14.8.30.50423",
       "versionCode": "50423",
       "note": [
-        "平板请从已安装应用双开，保持默认设置。同时开启影子和原生代码一致性可能退出。小米 12 本版重开不稳定，升级快手到 14.9.20 后用默认设置双开可进首页。小米 17 直接导入本版时在协议页退出。",
-        "On the Pad, clone the installed app and keep the defaults. Enabling both Shadow Mode and native code consistency can cause exits. This version can exit on relaunch on Xiaomi 12. The installed-app clone opened with default settings after updating to 14.9.20. On Xiaomi 17, the imported 14.8.30 APK exited at the privacy notice."
+        "请保持默认设置。小米 12 的 14.8.30 重开不稳定，建议升级到 14.9.20 再从已安装应用双开。平板可双开 14.8.30，也可导入 14.9.20。小米 17 导入旧版会退出，新版仅验证到隐私页。",
+        "Keep the default settings. On Xiaomi 12, 14.8.30 may exit on relaunch. Update to 14.9.20 and clone the installed app. On Xiaomi Pad, clone 14.8.30 or import the 14.9.20 APK. On Xiaomi 17, the older import exits and only the privacy screen was verified on 14.9.20."
       ],
       "mi17": "unstable",
       "mi17Build": [
