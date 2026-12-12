@@ -24,6 +24,9 @@ def latest(app):
   # Never transfer the Xiaomi 17 result to a different app build.
   if version(app) != (app['version'], app['versionCode']):
    results['mi17'] = 'version_pending'
+  elif 'mi17' in followup:
+   # Same baseline verdict, with the failure type confirmed by the system event.
+   results['mi17'] = followup['mi17']
   results.update(mi12=followup['mi12'], pad=followup['pad'])
  return results
 
@@ -94,8 +97,6 @@ def issue_group(package, device, state):
   return 'anr'
  if package in {'com.yz.studio.pysq', 'com.yz.studio.tts'}:
   return 'classes'
- if package == 'com.icbc':
-  return 'exit'
  if package in EXIT_APPS and not (device == 'mi17' and package in {
      'com.android.bankabc', 'com.faloo.BookReader4Android'}):
   return 'exit'
