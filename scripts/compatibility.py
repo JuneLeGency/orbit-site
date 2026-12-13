@@ -54,9 +54,10 @@ def compatibility(lang):
  s=f'<section class="section compat-section four-dimensions" id="compatibility"><div class="section-heading"><p class="eyebrow">COMPATIBILITY / FOUR DIMENSIONS</p><h2>{t("系统、应用、加固，","Android, apps, hardening,")}<br>{t("还有原生一致性。","and native consistency.")}</h2><p>{t("能装在哪个 Android 版本，哪些应用跑过，遇到加固时表现如何，原生接口是否一致。四个维度分别验证。","Which Android versions have been tested? Which apps run? How do protection mechanisms behave? Are native interfaces consistent? We track these separately.")}</p></div><nav class="compat-dimension-nav" aria-label="{t("兼容性维度","Compatibility dimensions")}">'
  for num,anchor,zh,en in [('01','android-support','Android 版本','Android versions'),('02','app-coverage','应用覆盖面','App coverage'),('03','hardening','加固场景','App hardening'),('04','native-consistency','原生一致性','Native consistency')]:s+=f'<a href="#{anchor}"><span>{num}</span>{t(zh,en)} <b>↘</b></a>'
  s+=f'</nav><article class="compat-panel" id="android-support"><div class="compat-panel-title"><span>01 / ANDROID</span><h3>{t("版本和设备，分别列清楚。","Versions and devices, listed separately.")}</h3></div><div class="table-wrap"><table><thead><tr><th>Android</th><th>{t("验证环境","Environment")}</th><th>{t("已核对的范围","Reviewed scope")}</th></tr></thead><tbody>'
- for ver,zz,ee,zz2,ee2 in [('13 / API 33','小米 10 · 真机','Xiaomi 10 · Physical device','JNI 初始化、状态隔离、基础网络与定位','JNI initialization, state isolation, basic network and location'),('15 / API 35','小米 12 Pro · 真机','Xiaomi 12 Pro · Physical device','核心组件、Agent、内存与流量检查','Core components, agent, memory and traffic inspection'),('16 / API 36','小米 17 Pro、平板 · 真机','Xiaomi 17 Pro and tablet · Physical devices','基础组件；平板另有横屏与小窗实拍','Core components; separate tablet landscape and floating-window capture'),('17 / API 37','ARM64 模拟器 · 4 KB / 16 KB','ARM64 emulator · 4 KB / 16 KB','应用启动、Guest native 加载与 Agent UI','App startup, guest native loading and Agent UI')]:s+=f'<tr><td><strong>{ver}</strong></td><td>{t(zz,ee)}</td><td>{t(zz2,ee2)}</td></tr>'
+ for ver,zz,ee,zz2,ee2 in [('13 / API 33','小米 10 · 真机','Xiaomi 10 · Physical device','JNI 初始化、状态隔离、基础网络与定位','JNI initialization, state isolation, basic network and location'),('15 / API 35','小米 12 Pro · 真机','Xiaomi 12 Pro · Physical device','核心组件、Agent、内存与流量检查','Core components, agent, memory and traffic inspection'),('16 / API 36','小米 17 Pro（早期验证）、小米平板 6S Pro 12.4 · 真机','Xiaomi 17 Pro (earlier tests) and Xiaomi Pad 6S Pro 12.4 · Physical devices','基础组件；平板另有横屏与小窗实拍','Core components; separate tablet landscape and floating-window capture'),('17 / API 37','小米 17 Pro Max · 真机，另测 ARM64 模拟器','Xiaomi 17 Pro Max · Physical device, plus ARM64 emulator','真机验证应用启动。模拟器验证 4 KB / 16 KB、原生库加载和 Agent UI','App startup on the phone. The emulator covers 4 KB and 16 KB pages, native library loading and Agent UI')]:s+=f'<tr><td><strong>{ver}</strong></td><td>{t(zz,ee)}</td><td>{t(zz2,ee2)}</td></tr>'
  s+=f'</tbody></table></div><p class="matrix-note">{t("以上为不同制品的限定场景记录，模拟器与真机分列。Android 14 未纳入本次已核对档案；16 KB 验证不等于所有旧版 SO 都兼容。","These are scoped records from different builds. Emulator and device results are separate. Android 14 is not in this reviewed archive; 16 KB tests do not establish compatibility with every legacy SO.")} <a href="{evidence}">{t("详细范围","Details")} ↗</a></p></article>'
- s+=f'<article class="compat-panel" id="app-coverage"><h3>{t("三机应用复测","Three-device app tests")}</h3><p>{progress(lang)}</p><a class="text-link" href="{link}#app-catalog">{t("逐款查看","View app results")} ↗</a></article>'
+ models=' · '.join(f'{model(key,lang)} / Android {ENV["devices"][key]["android"]}' for key in DEVICES)
+ s+=f'<article class="compat-panel" id="app-coverage"><h3>{t("三机应用复测","Three-device app tests")}</h3><p>{progress(lang)} {t("首轮开启增强文件映射、影子模式和原生代码一致性，部分应用按设备调整设置后通过。","Initial tests enabled enhanced file mapping, Shadow Mode and native code consistency. Some apps passed with device-specific settings.")}</p><p>{models}</p><a class="text-link" href="{link}#test-environment">{t("测试环境与通过条件","Test environment and conditions")} ↗</a> · <a class="text-link" href="{link}#app-catalog">{t("逐款查看","View app results")} ↗</a></article>'
  s+=f'<article class="compat-panel" id="hardening"><div class="compat-panel-title"><span>03 / APP HARDENING</span><h3>{t("按保护机制验证，不只看壳的名字。","Test the mechanism, not just the packer name.")}</h3></div><div class="hardening-grid">'
  hard=[('Native code integrity','原生代码完整性','libc / linker 文件与内存代码视图；工行、每日记有特定版本启动修复记录。','File and memory code views for libc / linker. Specific ICBC and Daily Diary versions have startup-fix records.','限定场景有正例','Scoped positive results'),('ELF / JNI / dynamic loading','ELF、JNI 与动态加载','APK 内 SO、动态库依赖与动态代码路径；按实际 APK、ABI 和页大小核对。','Embedded SO files, native dependencies and dynamic-code paths, checked against the APK, ABI and page size.','按样本验证','Sample-specific validation'),('Direct system calls / procfs','直接系统调用与 procfs','覆盖常规 libc 调用之外的接口与进程视图；当前基础检测仍有 9 项差异。','Interfaces beyond conventional libc calls and process views; the current baseline still has 9 failed checks.','仍有已知差异','Known differences remain'),('ART / class loading','ART 与类加载','原调用、类加载与线程栈适配；微信有特定版本启动修复记录。','Original-call, class-loading and thread-stack adaptation; a specific WeChat version has a startup-fix record.','限定场景有正例','Scoped positive results'),('Multi-process / signals','多进程与信号处理','服务重建、子进程与信号语义分别验证；财联社受控崩溃重建通过不等于长期稳定。','Service recovery, child processes and signal semantics are checked separately. Controlled CLS crash recovery is not an endurance pass.','按具体合同验证','Contract-specific validation'),('RASP / anti-tampering','运行时自保护与防篡改','包括 Promon Shield 相关样本研究。汇丰香港仍有未解决场景。点点穿书 3.9.9.9 在小米 12 和平板启动通过，小米 17 仍会闪退。','Includes research on Promon Shield samples. HSBC Hong Kong still has unresolved issues. Diandian Chuanshu 3.9.9.9 launches on Xiaomi 12 and Pad, but crashes on Xiaomi 17.','未全面通过','Not fully validated')]
  for term,title,zh,en,status,statuse in hard:s+=f'<div class="hardening-item"><span class="mini-label">{term}</span><h4>{t(title,term)}</h4><p>{t(zh,en)}</p><span class="scope-tag">{t(status,statuse)}</span></div>'
@@ -120,6 +121,89 @@ def note(app,lang):
  text=RETEST.get(app['package'],{}).get('note')
  return tx(lang,*text) if text else ''
 
+ENV = RETEST_DATA['testEnvironment']
+
+def model(key,lang):
+ name=ENV['devices'][key]['model']
+ return name if lang=='en' else name.replace('Xiaomi Pad','小米平板').replace('Xiaomi','小米')
+
+def setup_info(app,key):
+ return RETEST.get(app['package'],{}).get('testSetup',{}).get(key)
+
+def conditions(app):
+ results=latest(app)
+ if any(state not in PASSED for state in results.values()):
+  return []
+ if 'COMPANION_PASS' in results.values():
+  return ['companion']
+ if not any(state in ('configured','clone','default','authorized') for state in results.values()):
+  return []
+ off=any(not setup_info(app,key)['shadowMode'] for key in DEVICES)
+ return ['conditions','off'] if off else ['conditions']
+
+def setup_labels(app,key,lang):
+ t=lambda a,b:tx(lang,a,b)
+ info=setup_info(app,key)
+ if info is None:
+  return []
+ mode = {(True,'on'):('两项开启','Both on'), (False,'off'):('两项关闭','Both off'),
+         (False,'inactive'):('关闭影子','Shadow off')}[info['shadowMode'],info['nativeConsistency']]
+ labels=[t(*mode)]
+ labels.append(t('导入 APK','APK import') if info['source']=='apk' else t('从已安装应用双开','Installed clone'))
+ if info.get('hostPermission')=='READ_PHONE_STATE':
+  labels.append(t('电话权限','Phone permission'))
+ return labels
+
+def test_environment(lang):
+ t=lambda a,b:tx(lang,a,b)
+ devices=''
+ for key in DEVICES:
+  device=ENV['devices'][key]
+  passed=sum(latest(app)[key] in PASSED for app in DATA['apps'])
+  devices+=f"""<li><strong>{e(model(key,lang))}</strong><span>Android {device['android']} · API {device['api']}</span>
+   <small>{t('启动通过','Passed')} <b>{passed} / {len(DATA['apps'])}</b></small></li>"""
+ return f"""<section id="test-environment" class="test-environment">
+ <h2>{t("测试环境","Test environment")}</h2>
+ <p>{e(ENV['host'])} · ARM64 · {t("汇总多个测试版本，最近一次复测使用","Results span multiple builds. Latest retest build")} <code>{ENV['latestBuild']}</code></p>
+ <ul class="test-devices">{devices}</ul>
+ <dl class="test-defaults">
+ <div><dt>{t("默认测试配置","Test baseline")}</dt><dd>{t("首轮统一开启增强文件映射、影子模式和原生代码一致性。部分应用复测时调整了设置，具体条件见下方。","Enhanced file mapping, Shadow Mode and native code consistency were enabled for the initial tests. See the device-specific retest settings below.")}</dd></div>
+ <div><dt>{t("新建空间默认值","New space defaults")}</dt><dd>{t("增强文件映射和影子模式默认关闭。原生代码一致性跟随应用推荐，仅在影子模式开启时生效。vfork 默认关闭，仅京东主应用推荐开启。","Enhanced file mapping and Shadow Mode start off. Native code consistency follows app recommendations and requires Shadow Mode. vfork starts off and is recommended only for the main JD app.")}</dd></div>
+ </dl></section>"""
+
+def condition_list(lang):
+ t=lambda a,b:tx(lang,a,b)
+ apps=DATA['apps']
+ special=sorted((a for a in apps if 'conditions' in conditions(a)),key=lambda a:'off' not in conditions(a))
+ off=sum('off' in conditions(a) for a in special)
+ companion=[a for a in apps if 'companion' in conditions(a)]
+ link=lambda a:f'<a href="#app-{e(a["package"])}">{e(a["name"])}</a>'
+ html=f"""<section id="test-conditions" class="test-conditions">
+ <h2>{t("按设备查看通过条件","Startup conditions by device")}</h2>
+ <p>{t(f"三机通过的应用中，{len(special)} 款标注了设置、安装方式或权限，其中 {off} 款在部分设备上关闭了影子模式。另有 {len(companion)} 款使用伴随模式。",f"Among apps that passed on all three devices, {len(special)} list settings, installation or permission requirements. Of these, {off} ran with Shadow Mode off on at least one device. Another {len(companion)} used Companion Mode.")}</p>
+ <details class="issue-group setup-group" id="setup-apps"><summary>{t("设置、安装方式与权限","Settings, installation and permissions")}<small>{len(special)} {t("款","apps")}</small></summary>
+ <p>{t("“两项”指影子模式和原生代码一致性。关闭影子后，原生代码一致性不生效。“从已安装应用双开”指先在系统安装同版应用，再从 Orbit 创建分身。","“Both” refers to Shadow Mode and native code consistency. With Shadow Mode off, native consistency is inactive. For an installed clone, install the same version on the device first, then clone it in Orbit.")}</p>
+ <div class="setup-head"><span>{t("应用","App")}</span>{''.join(f'<span>{t(*name)}</span>' for name in DEVICES.values())}</div>"""
+ for a in special:
+  row=RETEST[a['package']]
+  html+=f'<div class="setup-row"><div>{link(a)}<small>{e(row["version"])}</small></div>'
+  for key,name in DEVICES.items():
+   labels=setup_labels(a,key,lang)
+   if key in row.get('limits',{}).get('content',[]):
+    labels.append(t('仅导航','Navigation only'))
+   mode='on' if setup_info(a,key)['shadowMode'] else 'off'
+   html+=f'<div><span class="setup-device">{t(*name)}</span><b class="mode-{mode}">{labels[0]}</b><small>{"<br>".join(labels[1:])}</small></div>'
+  html+='</div>'
+ html+=f"""</details><details class="issue-group setup-group" id="setup-companion"><summary>{t("伴随模式","Companion Mode")}<small>{len(companion)} {t("款","apps")}</small></summary>"""
+ for key,name in DEVICES.items():
+  group=[link(a) for a in companion if latest(a)[key]=='COMPANION_PASS']
+  if group:
+   html+=f'<div class="companion-row"><strong>{t(*name)}</strong><div>{t("、",", ").join(group)}</div></div>'
+ html+=f"""</details>
+ <p class="setup-scope">{t("以上列出实测通过的组合。部分记录未逐项核实开关。三机通过数包含按条件通过的应用，不能据此计算两项全开时的通过率。","These are tested combinations. Switch settings were not individually verified for every entry, so the total cannot be used as a pass rate with both switches on.")}</p>
+ </section>"""
+ return html
+
 def issue_list(lang):
  t=lambda a,b:tx(lang,a,b)
  groups={key: [] for key in ISSUE_GROUPS}
@@ -127,7 +211,7 @@ def issue_list(lang):
   for key,keys in issues(app).items():
    groups[key].append((app,[t(*DEVICES[k]) for k in DEVICES if k in keys]))
  s=f'<section id="startup-retest" class="issues-section"><h2>{t("兼容问题分类","Compatibility issues")}</h2>'
- s+=f'<p class="issue-scope">{t("同一应用可能有多种问题。展开查看受影响的设备和可用的启动方式。","An app may have more than one issue. Expand a category to see affected devices and available launch options.")}</p><div class="issue-groups">'
+ s+=f'<p class="issue-scope">{t("通过的应用在其他设置下仍可能遇到问题。展开查看对应设备和启动方式。","Apps that passed may still have issues with other settings. Expand a category to see affected devices and launch options.")}</p><div class="issue-groups">'
  for key,apps in groups.items():
   if not apps:
    continue
@@ -153,7 +237,7 @@ def appendix(lang):
  if pending:
   summary+=t(f"，另有 {pending} 款待复核",f" {pending} more need review.")
  review_option=f'<option value="review">{t("待复核","Needs review")}</option>' if pending else ""
- reasons={'anr':t("无响应","ANR"),'permission':t("权限受限","Permission"),
+ reasons={'COMPANION_PASS':t('伴随模式','Companion'),'anr':t("无响应","ANR"),'permission':t("权限受限","Permission"),
           'unstable':t("不稳定","Unstable"),'clone':t("双开通过","Clone OK"),
           'authorized':t("授权通过","With permission"),
           'configured':t("按设置通过","With settings"),
@@ -162,18 +246,21 @@ def appendix(lang):
  <meta name="viewport" content="width=device-width,initial-scale=1">
  <script src="assets/locale.js"></script><title>Orbit · {title}</title>
  <link rel="icon" href="assets/favicon.svg"><link rel="stylesheet" href="assets/style.css"><link rel="stylesheet" href="assets/refresh.css">
- <link rel="stylesheet" href="assets/compatibility.css?v=20261212-1">
- <script defer src="assets/compatibility.js?v=20261212-1"></script></head><body>
+ <link rel="stylesheet" href="assets/compatibility.css?v=20261213-2">
+ <script defer src="assets/compatibility.js?v=20261213-2"></script></head><body>
  {site_header(lang,"compatibility")}<main class="compat-results">
  <div class="results-intro"><h1>{title}</h1><p>{t(f"更新于 {UPDATED.isoformat()} · 按所列应用版本汇总各设备实测结果，含最新候选版。",f"Updated {UPDATED:%B} {UPDATED.day}, {UPDATED.year} · Results for the listed app versions include recent Orbit candidate builds.")}</p>
- <p>{t("同意隐私协议后，进入首页、登录页、新手问卷或家长确认页，且稳定运行，即视为通过。仅显示导航的应用也计入启动通过，具体限制见“首页内容未显示”。双开通过表示先在系统中安装，再从 Orbit 选择该应用创建分身。","Startup passes when the app stays open on its home, sign-in, onboarding or parental-confirmation screen after privacy consent when prompted. A stable navigation bar counts as a startup pass even when content is missing. See “Missing home screen content” for details. Clone OK means the app was installed on the device first, then cloned in Orbit.")}</p></div>
+ <p>{t("同意隐私协议后，进入首页、登录页、新手问卷或家长确认页，且稳定运行，即视为通过。仅显示导航也计入启动通过，内容限制见下方分类。","Startup passes when the app stays open on its home, sign-in, onboarding or parental-confirmation screen after privacy consent when prompted. A stable navigation bar also counts. See the issue categories for missing content.")}</p></div>
  <div class="results-totals"><div><strong>{passed}<small> / {len(DATA['apps'])}</small></strong>{t("三机启动通过","Passed on all three")}</div>
  <div class="result-summary">{summary}</div>
- <div class="results-links"><a class="text-link" href="#app-catalog">{t("查应用","Find an app")}</a><a class="text-link" href="#startup-retest">{t("看问题分类","Browse issues")} <span aria-hidden="true">↓</span></a></div></div>
- {issue_list(lang)}<section id="app-catalog"><h2>{t("全部应用","All apps")} · {len(DATA['apps'])}</h2>
+ <div class="results-links"><a class="text-link" href="#test-conditions">{t("查通过条件","Check settings")}</a><a class="text-link" href="#app-catalog">{t("查应用","Find an app")}</a><a class="text-link" href="#startup-retest">{t("看问题分类","Browse issues")} <span aria-hidden="true">↓</span></a></div></div>
+ {test_environment(lang)}{condition_list(lang)}{issue_list(lang)}<section id="app-catalog"><h2>{t("全部应用","All apps")} · {len(DATA['apps'])}</h2>
  <div class="catalog-controls"><label>{t("应用名或包名","App name or package")}<input type="search" id="app-search"></label>
  <label>{t("结果","Result")}<select id="app-status"><option value="">{t("全部","All")}</option>
  <option value="stable">{t("三机通过","Passed on all three")}</option><option value="repair">{t("有未通过设备","Failed on at least one device")}</option>
+ <option value="conditions">{t("设置、安装或权限","Settings, install or permission")}</option>
+ <option value="off">{t("关闭影子通过","Passed with Shadow off")}</option>
+ <option value="companion">{t("伴随模式通过","Companion Mode")}</option>
  {review_option}</select></label></div>
  <p id="catalog-count" aria-live="polite"></p><div class="results-grid">"""
  for app in DATA['apps']:
@@ -182,7 +269,7 @@ def appendix(lang):
   bucket='repair' if 'fail' in states else 'review' if 'review' in states else 'stable'
   ver,code=version(app)
   keywords=' '.join((app['name'],app['package'],app.get('alias',''),ver,code))
-  s+=f"""<article class="compat-app result-card" tabindex="-1" id="app-{e(app['package'])}" data-keywords="{e(keywords)}" data-bucket="{bucket}">
+  s+=f"""<article class="compat-app result-card" tabindex="-1" id="app-{e(app['package'])}" data-keywords="{e(keywords)}" data-bucket="{bucket}" data-conditions="{' '.join(conditions(app))}">
   <div class="result-card-head"><img src="{e(app['icon'])}" width="40" height="40" loading="lazy" alt=""><div><h3>{e(app['name'])}</h3>
   <small>{e(ver)} · {e(code)}</small><code>{e(app['package'])}</code></div></div><dl>"""
   for key, device in DEVICES.items():
@@ -191,7 +278,9 @@ def appendix(lang):
    label=reasons.get(state,labels[kind])
    if kind=='pass' and key in RETEST.get(app['package'],{}).get('limits',{}).get('content',[]):
     label=t('仅启动通过','Startup only')
-   s+=f'<div><dt>{t(*device)}</dt><dd><span class="result-pill result-{kind}">{label}</span></dd></div>'
+   setup=setup_labels(app,key,lang)
+   config=''.join(f'<span class="result-setting">{e(item)}</span>' for item in setup)
+   s+=f'<div><dt>{t(*device)}</dt><dd><span class="result-pill result-{kind}">{label}</span>{config}</dd></div>'
   s+='</dl>'
   if detail:=note(app,lang):
    s+=f'<p class="result-note">{e(detail)}</p>'

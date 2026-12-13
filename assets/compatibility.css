@@ -66,3 +66,52 @@
 .compat-results .result-note { margin: 10px 0 0; }
 .compat-results .result-summary { align-self: center; }
 .compat-results .result-pill { max-width: 100%; overflow-wrap: anywhere; }
+
+/* Test conditions share the catalog's type, colors and disclosure controls. */
+.compat-results :is(section, details) { scroll-margin-top: 112px; }
+.compat-results .results-intro p { max-width: 84ch; }
+.test-environment, .test-conditions { margin: 0 0 36px; }
+.compat-results :is(.test-environment,.test-conditions) p {
+  margin: 0 0 14px; color: var(--secondary); font-size: .9rem; line-height: 1.7;
+}
+.test-environment code { font: .86em var(--mono); }
+.test-devices { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); padding: 0; list-style: none; gap: 12px; margin: 0; }
+.test-devices li { padding: 14px 18px; background: var(--paper); border-radius: 12px; border: 1px solid var(--edge); }
+.test-devices strong, .test-devices span, .test-devices small { display: block; }
+.test-devices span { color: var(--green); font: .86rem/1.6 var(--mono); margin-top: 5px; }
+.test-devices small { color: var(--secondary); margin-top: 6px; }
+.test-devices b { font: 600 .83rem var(--mono); color: var(--ink); }
+.test-defaults { margin: 16px 0 0; }
+.test-defaults div, .companion-row { display: grid; grid-template-columns: 12em 1fr; gap: 12px; font-size: .9rem; line-height: 1.7; padding: 9px 0; }
+.test-defaults dt { font-weight: 700; }
+.test-defaults dd { color: var(--secondary); margin: 0; }
+.test-defaults div+div, .companion-row, .setup-row { border-top: 1px solid var(--edge); }
+.setup-group { margin-bottom: 10px; }
+.setup-group > summary { padding: 15px 18px; }
+.compat-results .setup-group p { font-size: .83rem; padding: 0 18px; }
+.setup-head, .setup-row { display: grid; grid-template-columns: 1.2fr repeat(3,minmax(0,1fr)); gap: 12px; align-items: start; }
+.setup-head, .setup-row, .companion-row { margin-inline: 18px; padding-block: 11px; }
+.setup-head, .setup-device, .setup-row small { color: var(--secondary); font-size: .8rem; }
+.setup-row { font-size: .9rem; overflow-wrap: anywhere; }
+.setup-row small, .result-setting { display: block; margin-top: 3px; }
+.setup-row a, .companion-row a { text-decoration: underline; text-underline-offset: 3px; }
+.setup-device { display: none; }
+.mode-off { color: #f4d08a; }
+.result-setting { font-size: .75rem; line-height: 1.4; color: var(--secondary); overflow-wrap: anywhere; }
+.compat-results p.setup-scope { margin-top: 14px; font-size: .84rem; }
+@media(max-width: 720px) {
+  .test-devices, .test-defaults div, .companion-row, .compat-results .catalog-controls { grid-template-columns: 1fr; gap: 6px; }
+  .test-devices li { position: relative; padding: 12px 14px; }
+  .test-devices small { margin-top: 0; position: absolute; bottom: 14px; right: 14px; font-size: .73rem; }
+  .test-devices b { font-size: .73rem; }
+  .test-devices span { font-size: .75rem; }
+  .setup-head { display: none; }
+  .setup-row { grid-template-columns: repeat(3,minmax(0,1fr)); gap: 8px; font-size: .83rem; }
+  .setup-row > div:first-child { grid-column: 1 / -1; display: flex; gap: 10px; flex-wrap: wrap; }
+  .setup-device { display: block; margin-bottom: 4px; }
+  .setup-row small, .setup-device { font-size: .74rem; line-height: 1.5; }
+  .setup-group > summary { font-size: .9rem; }
+}
+@media(max-width: 380px) {
+  .test-devices small { position: static; }
+}

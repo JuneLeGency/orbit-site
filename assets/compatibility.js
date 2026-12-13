@@ -12,7 +12,8 @@
     const query = search.value.trim().toLocaleLowerCase();
     const matching = cards.filter(card =>
       card.dataset.keywords.toLocaleLowerCase().includes(query) &&
-      (!status.value || card.dataset.bucket === status.value));
+      (!status.value || card.dataset.bucket === status.value ||
+        card.dataset.conditions.split(' ').includes(status.value)));
     const visible = new Set(matching.slice(0, limit));
     cards.forEach(card => { card.hidden = !visible.has(card); });
     count.textContent = en ? `Showing ${visible.size} of ${matching.length}` : `显示 ${visible.size} / ${matching.length} 款`;
@@ -37,6 +38,7 @@
     let id;
     try { id = decodeURIComponent(location.hash.slice(1)); } catch { return; }
     const target = document.getElementById(id);
+    if (target?.matches('details')) target.open = true;
     if (!target || !target.classList.contains('result-card')) return;
     search.value = '';
     status.value = '';

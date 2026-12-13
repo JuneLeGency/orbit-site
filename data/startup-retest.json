@@ -120,7 +120,8 @@
       "mi17Build": [
         "7.6.3",
         "432"
-      ]
+      ],
+      "vfork": false
     },
     {
       "app": "京东 16.0.50（102810）",
@@ -155,7 +156,27 @@
       "mi17Build": [
         "8.9.7",
         "285"
-      ]
+      ],
+      "testSetup": {
+        "mi17": {
+          "source": "apk",
+          "shadowMode": false,
+          "nativeConsistency": "off",
+          "hostPermission": "READ_PHONE_STATE"
+        },
+        "pad": {
+          "source": "apk",
+          "shadowMode": false,
+          "nativeConsistency": "off",
+          "hostPermission": "READ_PHONE_STATE"
+        },
+        "mi12": {
+          "source": "apk",
+          "shadowMode": false,
+          "nativeConsistency": "off",
+          "hostPermission": "READ_PHONE_STATE"
+        }
+      }
     },
     {
       "app": "汽水音乐 21.1.0（100211030）",
@@ -193,7 +214,24 @@
       "mi17Build": [
         "11.1.0.8.0",
         "1110800"
-      ]
+      ],
+      "testSetup": {
+        "mi17": {
+          "source": "apk",
+          "shadowMode": true,
+          "nativeConsistency": "on"
+        },
+        "pad": {
+          "source": "apk",
+          "shadowMode": true,
+          "nativeConsistency": "on"
+        },
+        "mi12": {
+          "source": "apk",
+          "shadowMode": true,
+          "nativeConsistency": "on"
+        }
+      }
     },
     {
       "app": "配音助手 2.1.8（218）",
@@ -302,7 +340,24 @@
       "mi17Build": [
         "5.2.96",
         "5296"
-      ]
+      ],
+      "testSetup": {
+        "mi17": {
+          "source": "installed",
+          "shadowMode": false,
+          "nativeConsistency": "off"
+        },
+        "pad": {
+          "source": "installed",
+          "shadowMode": false,
+          "nativeConsistency": "off"
+        },
+        "mi12": {
+          "source": "installed",
+          "shadowMode": false,
+          "nativeConsistency": "off"
+        }
+      }
     },
     {
       "app": "粤TV 7.0.1（217）",
@@ -325,6 +380,23 @@
           "mi12",
           "pad"
         ]
+      },
+      "testSetup": {
+        "mi17": {
+          "source": "apk",
+          "shadowMode": true,
+          "nativeConsistency": "on"
+        },
+        "pad": {
+          "source": "apk",
+          "shadowMode": true,
+          "nativeConsistency": "on"
+        },
+        "mi12": {
+          "source": "apk",
+          "shadowMode": true,
+          "nativeConsistency": "on"
+        }
       }
     },
     {
@@ -348,7 +420,24 @@
       "mi17Build": [
         "3.0.5",
         "20260720"
-      ]
+      ],
+      "testSetup": {
+        "mi17": {
+          "source": "installed",
+          "shadowMode": true,
+          "nativeConsistency": "on"
+        },
+        "pad": {
+          "source": "installed",
+          "shadowMode": true,
+          "nativeConsistency": "on"
+        },
+        "mi12": {
+          "source": "installed",
+          "shadowMode": true,
+          "nativeConsistency": "on"
+        }
+      }
     },
     {
       "app": "快手极速版 14.8.20.11879（11879）",
@@ -371,6 +460,23 @@
           "mi17",
           "mi12"
         ]
+      },
+      "testSetup": {
+        "mi17": {
+          "source": "installed",
+          "shadowMode": false,
+          "nativeConsistency": "off"
+        },
+        "pad": {
+          "source": "installed",
+          "shadowMode": true,
+          "nativeConsistency": "on"
+        },
+        "mi12": {
+          "source": "installed",
+          "shadowMode": false,
+          "nativeConsistency": "off"
+        }
       }
     },
     {
@@ -399,6 +505,23 @@
           "mi12",
           "mi17"
         ]
+      },
+      "testSetup": {
+        "mi17": {
+          "source": "apk",
+          "shadowMode": false,
+          "nativeConsistency": "off"
+        },
+        "pad": {
+          "source": "apk",
+          "shadowMode": false,
+          "nativeConsistency": "off"
+        },
+        "mi12": {
+          "source": "apk",
+          "shadowMode": false,
+          "nativeConsistency": "off"
+        }
       }
     },
     {
@@ -421,7 +544,24 @@
       "mi17Build": [
         "7.5.2",
         "352"
-      ]
+      ],
+      "testSetup": {
+        "mi17": {
+          "source": "installed",
+          "shadowMode": true,
+          "nativeConsistency": "on"
+        },
+        "pad": {
+          "source": "installed",
+          "shadowMode": true,
+          "nativeConsistency": "on"
+        },
+        "mi12": {
+          "source": "installed",
+          "shadowMode": true,
+          "nativeConsistency": "on"
+        }
+      }
     },
     {
       "app": "中国农业银行 11.3.0（118）",
@@ -438,7 +578,24 @@
       "mi17Build": [
         "11.3.0",
         "118"
-      ]
+      ],
+      "testSetup": {
+        "mi17": {
+          "source": "apk",
+          "shadowMode": true,
+          "nativeConsistency": "on"
+        },
+        "pad": {
+          "source": "apk",
+          "shadowMode": true,
+          "nativeConsistency": "on"
+        },
+        "mi12": {
+          "source": "apk",
+          "shadowMode": true,
+          "nativeConsistency": "on"
+        }
+      }
     },
     {
       "app": "斯尔题库 1.13.0（278）",
@@ -486,7 +643,24 @@
       "mi17Build": [
         "1.0.6",
         "106"
-      ]
+      ],
+      "testSetup": {
+        "mi17": {
+          "source": "installed",
+          "shadowMode": true,
+          "nativeConsistency": "on"
+        },
+        "pad": {
+          "source": "installed",
+          "shadowMode": true,
+          "nativeConsistency": "on"
+        },
+        "mi12": {
+          "source": "installed",
+          "shadowMode": true,
+          "nativeConsistency": "on"
+        }
+      }
     },
     {
       "app": "企盟堡 6.0.2（601）",
@@ -509,7 +683,24 @@
       "mi17Build": [
         "6.0.2",
         "601"
-      ]
+      ],
+      "testSetup": {
+        "mi17": {
+          "source": "installed",
+          "shadowMode": true,
+          "nativeConsistency": "on"
+        },
+        "pad": {
+          "source": "installed",
+          "shadowMode": true,
+          "nativeConsistency": "on"
+        },
+        "mi12": {
+          "source": "installed",
+          "shadowMode": true,
+          "nativeConsistency": "on"
+        }
+      }
     },
     {
       "app": "支付宝 12.12.26.8100（212270）",
@@ -540,6 +731,23 @@
           "pad",
           "mi12"
         ]
+      },
+      "testSetup": {
+        "mi17": {
+          "source": "apk",
+          "shadowMode": true,
+          "nativeConsistency": "on"
+        },
+        "pad": {
+          "source": "apk",
+          "shadowMode": false,
+          "nativeConsistency": "inactive"
+        },
+        "mi12": {
+          "source": "apk",
+          "shadowMode": false,
+          "nativeConsistency": "inactive"
+        }
       }
     },
     {
@@ -561,7 +769,24 @@
       "note": [
         "小米 12 和小米平板请先安装应用，再从已安装应用双开。直接导入 APK 会闪退。小米 17 可切换底部导航，但页面内容空白。",
         "On Xiaomi 12 and Xiaomi Pad, install the app first, then clone it from the installed apps list. Direct APK imports crash. On Xiaomi 17, the tabs respond but the content area stays blank."
-      ]
+      ],
+      "testSetup": {
+        "mi17": {
+          "source": "apk",
+          "shadowMode": true,
+          "nativeConsistency": "on"
+        },
+        "pad": {
+          "source": "installed",
+          "shadowMode": true,
+          "nativeConsistency": "on"
+        },
+        "mi12": {
+          "source": "installed",
+          "shadowMode": true,
+          "nativeConsistency": "on"
+        }
+      }
     },
     {
       "app": "泰到位按摩 3.2.20（3220）",
@@ -584,7 +809,24 @@
       "note": [
         "小米 12 和小米平板开启影子模式会退出。关闭后可启动，但和小米 17 一样，只显示底部导航。",
         "On Xiaomi 12 and Xiaomi Pad, turn off Shadow Mode to avoid an exit at launch. As on Xiaomi 17, only the bottom tabs appear."
-      ]
+      ],
+      "testSetup": {
+        "mi17": {
+          "source": "apk",
+          "shadowMode": true,
+          "nativeConsistency": "on"
+        },
+        "pad": {
+          "source": "apk",
+          "shadowMode": false,
+          "nativeConsistency": "inactive"
+        },
+        "mi12": {
+          "source": "apk",
+          "shadowMode": false,
+          "nativeConsistency": "inactive"
+        }
+      }
     },
     {
       "app": "伊雅到家 1.1.8（125）",
@@ -611,7 +853,24 @@
       "note": [
         "小米 12 和小米平板请从已安装应用双开。直接导入 APK 后开启影子模式会退出，关闭后只见导航。未授权定位时，双开和实体应用都未显示附近内容。小米 17 只见导航。",
         "On Xiaomi 12 and Xiaomi Pad, clone the installed app. Direct imports exit with Shadow Mode on and show only tabs with it off. Without location access, neither the clone nor the original showed nearby listings. Xiaomi 17 showed only tabs."
-      ]
+      ],
+      "testSetup": {
+        "mi17": {
+          "source": "apk",
+          "shadowMode": true,
+          "nativeConsistency": "on"
+        },
+        "pad": {
+          "source": "installed",
+          "shadowMode": true,
+          "nativeConsistency": "on"
+        },
+        "mi12": {
+          "source": "installed",
+          "shadowMode": true,
+          "nativeConsistency": "on"
+        }
+      }
     },
     {
       "app": "熊猫签证 3.22.5（912）",
@@ -630,5 +889,41 @@
         "Visa cards and prices appear on Xiaomi 12 and Xiaomi Pad. Xiaomi 17 shows the search bar and tabs without page content."
       ]
     }
-  ]
+  ],
+  "testEnvironment": {
+    "host": "Orbit All-in-One 4.0.0 (400)",
+    "abi": "arm64-v8a",
+    "latestBuild": "27ea7a26",
+    "baseline": {
+      "enhancedFileMapping": true,
+      "shadowMode": true,
+      "nativeConsistency": true
+    },
+    "newSpace": {
+      "enhancedFileMapping": false,
+      "shadowMode": false,
+      "nativeConsistency": "inactive",
+      "vfork": false
+    },
+    "vforkRecommendedFor": [
+      "com.jingdong.app.mall"
+    ],
+    "devices": {
+      "mi17": {
+        "model": "Xiaomi 17 Pro Max",
+        "android": 17,
+        "api": 37
+      },
+      "pad": {
+        "model": "Xiaomi Pad 6S Pro 12.4",
+        "android": 16,
+        "api": 36
+      },
+      "mi12": {
+        "model": "Xiaomi 12 Pro",
+        "android": 15,
+        "api": 35
+      }
+    }
+  }
 }
