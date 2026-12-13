@@ -36,6 +36,23 @@ class TestCompatibility(unittest.TestCase):
                     self.assertEqual(setup['hostPermission'], 'READ_PHONE_STATE')
         self.assertEqual(counts, {'conditions': 12, 'off': 5, 'companion': 8})
 
+    def test_separate_records_have_independent_evidence(self):
+        packages = {a['package'] for a in c.DATA['apps']}
+        for entry in c.RETEST_DATA['supplemental']:
+            pkg = entry['package']
+            self.assertNotIn(pkg, packages)
+            self.assertNotIn(pkg, c.RETEST)
+            self.assertFalse(entry['inMatrix'])
+            self.assertEqual(set(entry['history']['results']), set(c.DEVICES))
+            self.assertFalse(entry['installed']['launchVerified'])
+            self.assertFalse(entry['report']['verified'])
+            for lang in ('zh', 'en'):
+                html = c.supplemental_records(lang)
+                self.assertEqual(html.count(f'id="app-{pkg}"'), 1)
+                self.assertIn(entry['history']['version'], html)
+                self.assertIn(entry['installed']['version'], html)
+                self.assertIn(c.tx(lang, *entry['report']['note']), html)
+
     def test_rendered_reports(self):
         for lang in ('zh', 'en'):
             html = (c.ROOT / c.report_link(lang)).read_text()

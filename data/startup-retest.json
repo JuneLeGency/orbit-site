@@ -925,5 +925,55 @@
         "api": 35
       }
     }
-  }
+  },
+  "supplemental": [
+    {
+      "package": "hk.com.hsbc.hsbchkmobilebanking",
+      "name": "HSBC HK",
+      "alias": [
+        "汇丰香港",
+        "香港汇丰",
+        "香港滙豐",
+        "滙豐香港",
+        "汇丰 HK",
+        "香港汇丰流动理财应用程序",
+        "HSBC Hong Kong",
+        "HSBC HK Mobile Banking"
+      ],
+      "inMatrix": false,
+      "installed": {
+        "version": "5.4.4",
+        "versionCode": "26120911",
+        "date": "2026-12-13",
+        "device": "pad",
+        "source": "Google Play",
+        "launchVerified": false
+      },
+      "history": {
+        "version": "5.0.5",
+        "versionCode": "26103016",
+        "hostBuild": "5fe1360d",
+        "date": "2026-11-08",
+        "results": {
+          "mi17": "early_exit",
+          "pad": "no_record",
+          "mi12": "login_observed"
+        }
+      },
+      "report": {
+        "source": "user",
+        "device": null,
+        "version": null,
+        "verified": false,
+        "note": [
+          "用户反馈，能进入应用时，「屏蔽 root 检查」和「屏蔽开发者选项检查」均已开启。反馈未注明机型和版本，尚未独立复核。",
+          "A user reported reaching the app with both “Hide root checks” and “Hide developer options checks” enabled. The device and version were unspecified. This has not been independently verified."
+        ]
+      },
+      "note": [
+        "小米 17 的分身启动后自行退出。直接安装时显示“您的设备存在风险”，提示开发人员或调试选项已开启。两种现象的因果关系未确认。小米 12 曾进入登录选择页，未验证登录。",
+        "On Xiaomi 17 the clone exited after launch. The directly installed app displayed a device risk warning about developer or debugging options. The cause of the exit is unconfirmed. Xiaomi 12 reached the sign-in selection screen. Sign-in was not tested."
+      ]
+    }
+  ]
 }

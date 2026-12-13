@@ -59,7 +59,7 @@ def compatibility(lang):
  models=' · '.join(f'{model(key,lang)} / Android {ENV["devices"][key]["android"]}' for key in DEVICES)
  s+=f'<article class="compat-panel" id="app-coverage"><h3>{t("三机应用复测","Three-device app tests")}</h3><p>{progress(lang)} {t("首轮开启增强文件映射、影子模式和原生代码一致性，部分应用按设备调整设置后通过。","Initial tests enabled enhanced file mapping, Shadow Mode and native code consistency. Some apps passed with device-specific settings.")}</p><p>{models}</p><a class="text-link" href="{link}#test-environment">{t("测试环境与通过条件","Test environment and conditions")} ↗</a> · <a class="text-link" href="{link}#app-catalog">{t("逐款查看","View app results")} ↗</a></article>'
  s+=f'<article class="compat-panel" id="hardening"><div class="compat-panel-title"><span>03 / APP HARDENING</span><h3>{t("按保护机制验证，不只看壳的名字。","Test the mechanism, not just the packer name.")}</h3></div><div class="hardening-grid">'
- hard=[('Native code integrity','原生代码完整性','libc / linker 文件与内存代码视图；工行、每日记有特定版本启动修复记录。','File and memory code views for libc / linker. Specific ICBC and Daily Diary versions have startup-fix records.','限定场景有正例','Scoped positive results'),('ELF / JNI / dynamic loading','ELF、JNI 与动态加载','APK 内 SO、动态库依赖与动态代码路径；按实际 APK、ABI 和页大小核对。','Embedded SO files, native dependencies and dynamic-code paths, checked against the APK, ABI and page size.','按样本验证','Sample-specific validation'),('Direct system calls / procfs','直接系统调用与 procfs','覆盖常规 libc 调用之外的接口与进程视图；当前基础检测仍有 9 项差异。','Interfaces beyond conventional libc calls and process views; the current baseline still has 9 failed checks.','仍有已知差异','Known differences remain'),('ART / class loading','ART 与类加载','原调用、类加载与线程栈适配；微信有特定版本启动修复记录。','Original-call, class-loading and thread-stack adaptation; a specific WeChat version has a startup-fix record.','限定场景有正例','Scoped positive results'),('Multi-process / signals','多进程与信号处理','服务重建、子进程与信号语义分别验证；财联社受控崩溃重建通过不等于长期稳定。','Service recovery, child processes and signal semantics are checked separately. Controlled CLS crash recovery is not an endurance pass.','按具体合同验证','Contract-specific validation'),('RASP / anti-tampering','运行时自保护与防篡改','包括 Promon Shield 相关样本研究。汇丰香港仍有未解决场景。点点穿书 3.9.9.9 在小米 12 和平板启动通过，小米 17 仍会闪退。','Includes research on Promon Shield samples. HSBC Hong Kong still has unresolved issues. Diandian Chuanshu 3.9.9.9 launches on Xiaomi 12 and Pad, but crashes on Xiaomi 17.','未全面通过','Not fully validated')]
+ hard=[('Native code integrity','原生代码完整性','libc / linker 文件与内存代码视图；工行、每日记有特定版本启动修复记录。','File and memory code views for libc / linker. Specific ICBC and Daily Diary versions have startup-fix records.','限定场景有正例','Scoped positive results'),('ELF / JNI / dynamic loading','ELF、JNI 与动态加载','APK 内 SO、动态库依赖与动态代码路径；按实际 APK、ABI 和页大小核对。','Embedded SO files, native dependencies and dynamic-code paths, checked against the APK, ABI and page size.','按样本验证','Sample-specific validation'),('Direct system calls / procfs','直接系统调用与 procfs','覆盖常规 libc 调用之外的接口与进程视图；当前基础检测仍有 9 项差异。','Interfaces beyond conventional libc calls and process views; the current baseline still has 9 failed checks.','仍有已知差异','Known differences remain'),('ART / class loading','ART 与类加载','原调用、类加载与线程栈适配；微信有特定版本启动修复记录。','Original-call, class-loading and thread-stack adaptation; a specific WeChat version has a startup-fix record.','限定场景有正例','Scoped positive results'),('Multi-process / signals','多进程与信号处理','服务重建、子进程与信号语义分别验证；财联社受控崩溃重建通过不等于长期稳定。','Service recovery, child processes and signal semantics are checked separately. Controlled CLS crash recovery is not an endurance pass.','按具体合同验证','Contract-specific validation'),('RASP / anti-tampering','运行时自保护与防篡改','包括 Promon Shield 相关样本研究。汇丰香港的风险提示和启动退出见应用专项记录。点点穿书 3.9.9.9 在小米 12 和平板启动通过，小米 17 仍会闪退。','Includes research on Promon Shield samples. See the separate HSBC HK record for the device warning and startup exit. Diandian Chuanshu 3.9.9.9 launches on Xiaomi 12 and Pad, but crashes on Xiaomi 17.','未全面通过','Not fully validated')]
  for term,title,zh,en,status,statuse in hard:s+=f'<div class="hardening-item"><span class="mini-label">{term}</span><h4>{t(title,term)}</h4><p>{t(zh,en)}</p><span class="scope-tag">{t(status,statuse)}</span></div>'
  s+=f'</div><p class="matrix-note">{t("不按厂商品牌宣称“全版本加固通吃”；特定应用的启动正例不能推广到同厂商全部产品。","No blanket claim covers every protection vendor or version. A startup result for one app does not apply to all products from the same vendor.")}</p></article>'
  s+=f'<article class="compat-panel" id="native-consistency"><div class="compat-panel-title"><span>04 / NATIVE CONSISTENCY</span><h3>{t("检测项和通过数，直接公开。","The checks and results are visible.")}</h3></div><div class="native-headline"><div><strong>58<span> / 77</span></strong><p>{t("系统一致性基础检测通过","System-consistency baseline checks passed")}</p></div><div><strong>31<span> / 48</span></strong><p>{t("其中 Native 相关检测通过","Native-related checks passed within that baseline")}</p></div></div><div class="result-bar" aria-hidden="true"><i style="flex:58" class="result-pass"></i><i style="flex:9" class="result-fail"></i><i style="flex:7" class="result-unknown"></i><i style="flex:2" class="result-ns"></i><i style="flex:1" class="result-info"></i></div><div class="result-legend"><span>58 PASS</span><span>9 FAIL</span><span>7 INCONCLUSIVE</span><span>2 NOT_SUPPORTED</span><span>1 INFO</span></div><p>{t("Native 相关检查涉及文件与 FD、进程与 procfs、ART / Linker / 内存映射、CPU / ABI / 页大小，以及对象跨接口一致性。下表按同一批原始结果分组。","Native-related checks cover files and FDs, processes and procfs, ART / linker / memory maps, CPU / ABI / page size, and object consistency across interfaces. The table groups one recorded run.")}</p><div class="table-wrap"><table><thead><tr><th>{t("原生检测方向","Native check area")}</th><th>PASS</th><th>{t("总项数","Total")}</th><th>{t("其余状态","Other results")}</th></tr></thead><tbody>'
@@ -202,6 +202,8 @@ def condition_list(lang):
  html+=f"""</details>
  <p class="setup-scope">{t("以上列出实测通过的组合。部分记录未逐项核实开关。三机通过数包含按条件通过的应用，不能据此计算两项全开时的通过率。","These are tested combinations. Switch settings were not individually verified for every entry, so the total cannot be used as a pass rate with both switches on.")}</p>
  </section>"""
+ for item in RETEST_DATA.get('supplemental',[]):
+  html+=f'<p class="extra-link"><a href="#app-{e(item["package"])}">{e(item["name"])} · {t("用户反馈与历史报错","User report and previous issue")} ↓</a></p>'
  return html
 
 def issue_list(lang):
@@ -227,6 +229,32 @@ def issue_list(lang):
   s+='</ul></details>'
  return s+'</div></section>'
 
+def supplemental_records(lang):
+ t=lambda a,b:tx(lang,a,b)
+ labels={
+  'early_exit':('fail',t('启动后退出','Exited at startup')),
+  'no_record':('review',t('无同版记录','No record')),
+  'login_observed':('observed',t('曾到登录选择页','Sign-in screen seen'))
+ }
+ records=[]
+ for entry in RETEST_DATA.get('supplemental',[]):
+  history=entry['history']
+  installed=entry['installed']
+  words=' '.join([entry['name'],entry['package'],*entry['alias'],history['version'],history['versionCode'],installed['version'],installed['versionCode']])
+  devices=''
+  for key,value in DEVICES.items():
+   kind,label=labels[history['results'][key]]
+   devices+=f'<div><dt>{e(t(*value))}</dt><dd><span class="result-pill result-{kind}">{label}</span></dd></div>'
+  records.append(f"""<details class="issue-group extra-record" id="app-{e(entry['package'])}" data-keywords="{e(words)}">
+   <summary><span>{e(entry['name'])} · {e(entry['alias'][0])}</span><small>{t("专项记录 · 不计入三机统计","Separate record · not counted")}</small></summary>
+   <div class="extra-body"><code>{e(entry['package'])}</code>
+   <p><strong>{e(installed['version'])} · {e(installed['versionCode'])}</strong>　{e(installed['date'])} · {e(model(installed['device'],lang))} · {t("Google Play 已安装，尚未验证启动。","Installed from Google Play. Startup has not been tested.")}</p>
+   <p class="extra-feedback">{e(t(*entry['report']['note']))}</p>
+   <p><strong>{t("历史实测","Earlier tests")} · {e(history['version'])} · {e(history['versionCode'])}</strong>　{e(history['date'])} · Orbit {e(history['hostBuild'])}</p>
+   <dl>{devices}</dl><p>{e(t(*entry['note']))}</p></div>
+  </details>""")
+ return ''.join(records)
+
 def appendix(lang):
  t=lambda a,b:tx(lang,a,b)
  passed, failed = totals()
@@ -246,23 +274,24 @@ def appendix(lang):
  <meta name="viewport" content="width=device-width,initial-scale=1">
  <script src="assets/locale.js"></script><title>Orbit · {title}</title>
  <link rel="icon" href="assets/favicon.svg"><link rel="stylesheet" href="assets/style.css"><link rel="stylesheet" href="assets/refresh.css">
- <link rel="stylesheet" href="assets/compatibility.css?v=20261213-2">
- <script defer src="assets/compatibility.js?v=20261213-2"></script></head><body>
+ <link rel="stylesheet" href="assets/compatibility.css?v=20261213-3">
+ <script defer src="assets/compatibility.js?v=20261213-3"></script></head><body>
  {site_header(lang,"compatibility")}<main class="compat-results">
  <div class="results-intro"><h1>{title}</h1><p>{t(f"更新于 {UPDATED.isoformat()} · 按所列应用版本汇总各设备实测结果，含最新候选版。",f"Updated {UPDATED:%B} {UPDATED.day}, {UPDATED.year} · Results for the listed app versions include recent Orbit candidate builds.")}</p>
  <p>{t("同意隐私协议后，进入首页、登录页、新手问卷或家长确认页，且稳定运行，即视为通过。仅显示导航也计入启动通过，内容限制见下方分类。","Startup passes when the app stays open on its home, sign-in, onboarding or parental-confirmation screen after privacy consent when prompted. A stable navigation bar also counts. See the issue categories for missing content.")}</p></div>
  <div class="results-totals"><div><strong>{passed}<small> / {len(DATA['apps'])}</small></strong>{t("三机启动通过","Passed on all three")}</div>
  <div class="result-summary">{summary}</div>
  <div class="results-links"><a class="text-link" href="#test-conditions">{t("查通过条件","Check settings")}</a><a class="text-link" href="#app-catalog">{t("查应用","Find an app")}</a><a class="text-link" href="#startup-retest">{t("看问题分类","Browse issues")} <span aria-hidden="true">↓</span></a></div></div>
- {test_environment(lang)}{condition_list(lang)}{issue_list(lang)}<section id="app-catalog"><h2>{t("全部应用","All apps")} · {len(DATA['apps'])}</h2>
+ {test_environment(lang)}{condition_list(lang)}{issue_list(lang)}<section id="app-catalog"><h2>{t("应用查询","Find an app")}</h2>
  <div class="catalog-controls"><label>{t("应用名或包名","App name or package")}<input type="search" id="app-search"></label>
  <label>{t("结果","Result")}<select id="app-status"><option value="">{t("全部","All")}</option>
  <option value="stable">{t("三机通过","Passed on all three")}</option><option value="repair">{t("有未通过设备","Failed on at least one device")}</option>
  <option value="conditions">{t("设置、安装或权限","Settings, install or permission")}</option>
  <option value="off">{t("关闭影子通过","Passed with Shadow off")}</option>
  <option value="companion">{t("伴随模式通过","Companion Mode")}</option>
+ <option value="supplemental">{t("专项记录","Separate records")}</option>
  {review_option}</select></label></div>
- <p id="catalog-count" aria-live="polite"></p><div class="results-grid">"""
+ <p id="catalog-count" aria-live="polite"></p>{supplemental_records(lang)}<div class="results-grid">"""
  for app in DATA['apps']:
   results=latest(app)
   states=[outcome(state) for state in results.values()]
