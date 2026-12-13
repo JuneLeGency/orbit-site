@@ -945,9 +945,36 @@
         "version": "5.4.4",
         "versionCode": "26120911",
         "date": "2026-12-13",
-        "device": "pad",
         "source": "Google Play",
-        "launchVerified": false
+        "launchVerified": false,
+        "hostBuild": "27ea7a26",
+        "clones": {
+          "mi17": "installed_only",
+          "pad": "risk_warning_observed",
+          "mi12": "installed_only"
+        },
+        "direct": {
+          "mi17": {
+            "attempts": 3,
+            "result": "risk_warning"
+          },
+          "pad": {
+            "attempts": 1,
+            "result": "terms_only"
+          },
+          "mi12": {
+            "attempts": 3,
+            "result": "risk_warning"
+          }
+        },
+        "note": [
+          "三台设备均已从 Google Play 安装并创建 Orbit 分身。平板分身停在设备风险提示页。两台手机仅确认分身安装。尚未验证可稳定进入登录选择页。",
+          "Orbit clones were created from Google Play installs on all three devices. The Pad clone showed a device risk warning. Only clone installation was confirmed on the phones. Stable access to the sign-in selection screen remains unverified."
+        ],
+        "control": [
+          "直接安装对照中，小米 17 和小米 12 分别冷启动 3 次，均显示设备风险提示。平板首次打开停在用户协议页。",
+          "In separate tests of the directly installed app, all three cold starts on each phone showed a device risk warning. The Pad reached the terms screen on first launch."
+        ]
       },
       "history": {
         "version": "5.0.5",

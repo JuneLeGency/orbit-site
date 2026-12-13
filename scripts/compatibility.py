@@ -242,13 +242,23 @@ def supplemental_records(lang):
   installed=entry['installed']
   words=' '.join([entry['name'],entry['package'],*entry['alias'],history['version'],history['versionCode'],installed['version'],installed['versionCode']])
   devices=''
+  current=''
   for key,value in DEVICES.items():
+   state=installed['clones'][key]
+   badge,caption={
+    'installed_only':('observed',t('已安装，未验证','Installed, untested')),
+    'risk_warning_observed':('review',t('设备风险提示','Device warning'))
+   }[state]
+   current+=f'<div><dt>{e(t(*value))}</dt><dd><span class="result-pill result-{badge}">{caption}</span></dd></div>'
    kind,label=labels[history['results'][key]]
    devices+=f'<div><dt>{e(t(*value))}</dt><dd><span class="result-pill result-{kind}">{label}</span></dd></div>'
   records.append(f"""<details class="issue-group extra-record" id="app-{e(entry['package'])}" data-keywords="{e(words)}">
    <summary><span>{e(entry['name'])} · {e(entry['alias'][0])}</span><small>{t("专项记录 · 不计入三机统计","Separate record · not counted")}</small></summary>
    <div class="extra-body"><code>{e(entry['package'])}</code>
-   <p><strong>{e(installed['version'])} · {e(installed['versionCode'])}</strong>　{e(installed['date'])} · {e(model(installed['device'],lang))} · {t("Google Play 已安装，尚未验证启动。","Installed from Google Play. Startup has not been tested.")}</p>
+   <p><strong>{t("Orbit 分身","Orbit clones")} · {e(installed['version'])}（{e(installed['versionCode'])}）</strong>　{e(installed['date'])}</p>
+   <dl class="clone-results">{current}</dl>
+   <p>{e(t(*installed['note']))}</p>
+   <p>{e(t(*installed['control']))}</p>
    <p class="extra-feedback">{e(t(*entry['report']['note']))}</p>
    <p><strong>{t("历史实测","Earlier tests")} · {e(history['version'])} · {e(history['versionCode'])}</strong>　{e(history['date'])} · Orbit {e(history['hostBuild'])}</p>
    <dl>{devices}</dl><p>{e(t(*entry['note']))}</p></div>

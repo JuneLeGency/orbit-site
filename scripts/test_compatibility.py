@@ -45,12 +45,16 @@ class TestCompatibility(unittest.TestCase):
             self.assertFalse(entry['inMatrix'])
             self.assertEqual(set(entry['history']['results']), set(c.DEVICES))
             self.assertFalse(entry['installed']['launchVerified'])
+            self.assertEqual(set(entry['installed']['clones']), set(c.DEVICES))
+            self.assertEqual(set(entry['installed']['direct']), set(c.DEVICES))
             self.assertFalse(entry['report']['verified'])
             for lang in ('zh', 'en'):
                 html = c.supplemental_records(lang)
                 self.assertEqual(html.count(f'id="app-{pkg}"'), 1)
                 self.assertIn(entry['history']['version'], html)
                 self.assertIn(entry['installed']['version'], html)
+                self.assertIn(c.tx(lang, *entry['installed']['note']), html)
+                self.assertIn(c.tx(lang, *entry['installed']['control']), html)
                 self.assertIn(c.tx(lang, *entry['report']['note']), html)
 
     def test_rendered_reports(self):
