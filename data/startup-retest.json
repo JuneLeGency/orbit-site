@@ -172,20 +172,28 @@
     {
       "app": "中国工商银行 11.1.0.8.0（1110800）",
       "package": "com.icbc",
-      "mi12": "pass",
-      "pad": "anr",
+      "mi12": "configured",
+      "pad": "configured",
       "version": "11.1.0.8.0",
       "versionCode": "1110800",
       "note": [
-        "小米 17 和平板首次同意后可能无响应。平板从已安装应用双开仍会遇到，关闭影子模式还可能在协议前闪退。小米 12 可进首页，加载较慢。",
-        "Xiaomi 17 and Pad can freeze after first consent. On Pad this also affects installed-app clones. With Shadow Mode off, the app can crash before consent. Xiaomi 12 reaches home after a slow start."
+        "本次测试版中，直接导入 APK 并开启影子模式和原生代码一致性，三台均能进入首页，启动较慢。小米 17 和平板曾在首次同意后无响应。平板关闭影子模式还可能闪退。",
+        "In the tested build, importing the APK with Shadow Mode and native code consistency on reached home on all three devices. Startup can be slow. Xiaomi 17 and Pad have previously frozen after consent. On Pad, turning off Shadow Mode can cause a crash."
       ],
-      "mi17": "anr",
+      "mi17": "configured",
       "limits": {
+        "anr": [
+          "mi17",
+          "pad"
+        ],
         "exit": [
           "pad"
         ]
-      }
+      },
+      "mi17Build": [
+        "11.1.0.8.0",
+        "1110800"
+      ]
     },
     {
       "app": "配音助手 2.1.8（218）",
@@ -304,8 +312,8 @@
       "version": "7.0.1",
       "versionCode": "217",
       "note": [
-        "小米 12 请同时开启影子模式和原生代码一致性，默认设置下会闪退。小米平板和小米 17 启动后可能退出。",
-        "On Xiaomi 12, enable both Shadow Mode and native code consistency. The app crashes with the default settings. It can close shortly after launch on Xiaomi Pad and Xiaomi 17."
+        "小米 12 开启影子模式和原生代码一致性后可进入新闻首页，默认设置下可能闪退。小米 17 和平板在同意后和重开时都出现退出。",
+        "On Xiaomi 12, enable Shadow Mode and native code consistency to reach the news feed. The default settings can cause a crash. Xiaomi 17 and Pad exited both after consent and on relaunch."
       ],
       "mi17": "unstable",
       "mi17Build": [
@@ -373,8 +381,8 @@
       "version": "14.8.30.50423",
       "versionCode": "50423",
       "note": [
-        "请保持默认设置。小米 12 的 14.8.30 重开不稳定，建议升级到 14.9.20 再从已安装应用双开。平板可双开 14.8.30，也可导入 14.9.20。小米 17 导入旧版会退出，新版仅验证到隐私页。",
-        "Keep the default settings. On Xiaomi 12, 14.8.30 may exit on relaunch. Update to 14.9.20 and clone the installed app. On Xiaomi Pad, clone 14.8.30 or import the 14.9.20 APK. On Xiaomi 17, the older import exits and only the privacy screen was verified on 14.9.20."
+        "建议保持默认设置。小米 17 和小米 12 首次打开可能退出，重开可到视频首页。小米 12 建议改用 14.9.20 并从已安装应用双开。平板可直接导入 14.8.30。",
+        "Keep the default settings. Xiaomi 17 and Xiaomi 12 may exit on first launch but can reach the video feed on reopening. On Xiaomi 12, use 14.9.20 and clone the installed app. On Pad, importing 14.8.30 works."
       ],
       "mi17": "unstable",
       "mi17Build": [
@@ -386,6 +394,10 @@
           "mi17",
           "pad",
           "mi12"
+        ],
+        "exit": [
+          "mi12",
+          "mi17"
         ]
       }
     },
@@ -419,8 +431,8 @@
       "version": "11.3.0",
       "versionCode": "118",
       "note": [
-        "小米 12 和平板用默认设置双开，首次打开就可能退出。三台设备即使首次进入首页或登录页，完全关闭后重开仍可能退出。",
-        "On Xiaomi 12 and Xiaomi Pad, a clone may close on first launch with default settings. On all three devices, it may close on reopening even if it reached home or sign-in the first time."
+        "三台设备首次同意后都能到首页，但完全关闭后重开会退出。小米 12 和平板按默认设置双开时，首次打开也可能退出。",
+        "All three devices reached home after first consent, then exited on a cold restart. With default settings, installed-app clones can also exit on first launch on Xiaomi 12 and Pad."
       ],
       "mi17": "unstable",
       "mi17Build": [
