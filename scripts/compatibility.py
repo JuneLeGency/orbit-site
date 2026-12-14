@@ -42,7 +42,7 @@ def totals():
 def progress(lang):
  passed, _ = totals()
  total = len(DATA['apps'])
- return tx(lang, f'{passed} / {total} 款三机启动通过。', f'{passed} of {total} apps passed startup on all three devices.')
+ return tx(lang, f'{passed} / {total} 款三机启动通过（{passed/total:.2%}）。', f'{passed} of {total} apps passed startup on all three devices ({passed/total:.2%}).')
 
 def teaser(lang):
  t=lambda a,b:tx(lang,a,b);link=report_link(lang)
@@ -76,6 +76,7 @@ ISSUE_GROUPS = {
  'content': ('首页内容未显示', 'Missing home screen content'),
  'classes': ('类加载异常', 'Class-loading errors'),
  'permission': ('系统权限拒绝', 'System permission denials'),
+ 'security': ('应用安全提示', 'App security warnings'),
  'exit': ('闪退或异常退出', 'Crashes and exits'),
  'review': ('待复核设备', 'Devices to retest'),
  'other': ('其他启动异常', 'Other startup issues'),
@@ -191,6 +192,8 @@ def condition_list(lang):
    labels=setup_labels(a,key,lang)
    if key in row.get('limits',{}).get('content',[]):
     labels.append(t('仅导航','Navigation only'))
+   if key in row.get('limits',{}).get('security',[]):
+    labels.append(t('安全提示可能阻止使用','Security warning may block use'))
    mode='on' if setup_info(a,key)['shadowMode'] else 'off'
    html+=f'<div><span class="setup-device">{t(*name)}</span><b class="mode-{mode}">{labels[0]}</b><small>{"<br>".join(labels[1:])}</small></div>'
   html+='</div>'
@@ -219,7 +222,7 @@ def issue_list(lang):
    continue
   s+=f'<details class="issue-group" id="issue-{key}"><summary><span>{t(*ISSUE_GROUPS[key])}</span><small>{len(apps)} {t("款","apps")}</small></summary><ul>'
   for app,names in apps:
-   detail=note(app,lang) if key in ('anr','unstable','import','permission','content') else ''
+   detail=note(app,lang) if key in ('anr','unstable','import','permission','content','security') else ''
    if key=='review':
     detail=t("该版本尚未复测","This version is untested") if 'version_pending' in latest(app).values() else t("页面显示待确认","Screen content unverified")
    s+=f'<li><a href="#app-{e(app["package"])}">{e(app["name"])}</a><span>{e(" · ".join(names))}</span>'
@@ -289,7 +292,7 @@ def appendix(lang):
  {site_header(lang,"compatibility")}<main class="compat-results">
  <div class="results-intro"><h1>{title}</h1><p>{t(f"更新于 {UPDATED.isoformat()} · 按所列应用版本汇总各设备实测结果，含最新候选版。",f"Updated {UPDATED:%B} {UPDATED.day}, {UPDATED.year} · Results for the listed app versions include recent Orbit candidate builds.")}</p>
  <p>{t("同意隐私协议后，进入首页、登录页、新手问卷或家长确认页，且稳定运行，即视为通过。仅显示导航也计入启动通过，内容限制见下方分类。","Startup passes when the app stays open on its home, sign-in, onboarding or parental-confirmation screen after privacy consent when prompted. A stable navigation bar also counts. See the issue categories for missing content.")}</p></div>
- <div class="results-totals"><div><strong>{passed}<small> / {len(DATA['apps'])}</small></strong>{t("三机启动通过","Passed on all three")}</div>
+ <div class="results-totals"><div><strong>{passed}<small> / {len(DATA['apps'])}</small></strong>{t("三机启动通过","Passed on all three")} · {passed/len(DATA['apps']):.2%}</div>
  <div class="result-summary">{summary}</div>
  <div class="results-links"><a class="text-link" href="#test-conditions">{t("查通过条件","Check settings")}</a><a class="text-link" href="#app-catalog">{t("查应用","Find an app")}</a><a class="text-link" href="#startup-retest">{t("看问题分类","Browse issues")} <span aria-hidden="true">↓</span></a></div></div>
  {test_environment(lang)}{condition_list(lang)}{issue_list(lang)}<section id="app-catalog"><h2>{t("应用查询","Find an app")}</h2>
@@ -316,6 +319,8 @@ def appendix(lang):
    kind=outcome(state)
    label=reasons.get(state,labels[kind])
    if kind=='pass' and key in RETEST.get(app['package'],{}).get('limits',{}).get('content',[]):
+    label=t('仅启动通过','Startup only')
+   if kind=='pass' and key in RETEST.get(app['package'],{}).get('limits',{}).get('security',[]):
     label=t('仅启动通过','Startup only')
    setup=setup_labels(app,key,lang)
    config=''.join(f'<span class="result-setting">{e(item)}</span>' for item in setup)

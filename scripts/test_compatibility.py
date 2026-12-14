@@ -34,7 +34,21 @@ class TestCompatibility(unittest.TestCase):
                     self.assertFalse(setup['shadowMode'])
                 if state == 'authorized':
                     self.assertEqual(setup['hostPermission'], 'READ_PHONE_STATE')
-        self.assertEqual(counts, {'conditions': 12, 'off': 5, 'companion': 8})
+        self.assertEqual(counts, {'conditions': 13, 'off': 5, 'companion': 8})
+
+    def test_bank_startup_with_network_warning(self):
+        bank = next(a for a in c.DATA['apps'] if a['package'] == 'com.android.bankabc')
+        self.assertEqual(c.version(bank), ('11.3.0', '118'))
+        self.assertEqual(c.latest(bank), {k: 'configured' for k in c.DEVICES})
+        self.assertEqual(c.issues(bank)['security'], ['mi17'])
+        self.assertEqual(set(c.issues(bank)['unstable']), {'pad', 'mi12'})
+        self.assertEqual(c.conditions(bank), ['conditions'])
+        for lang, label in [('zh', '仅启动通过'), ('en', 'Startup only')]:
+            html = c.appendix(lang)
+            card = html.split('id="app-com.android.bankabc"', 1)[1].split('</article>', 1)[0]
+            self.assertEqual(card.count(label), 1)
+            self.assertIn(c.note(bank, lang), card)
+            self.assertIn('id="issue-security"', html)
 
     def test_separate_records_have_independent_evidence(self):
         packages = {a['package'] for a in c.DATA['apps']}

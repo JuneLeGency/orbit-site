@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "apps": [
     {
       "app": "1号游戏 1.0.8（10850）",
@@ -566,15 +566,15 @@
     {
       "app": "中国农业银行 11.3.0（118）",
       "package": "com.android.bankabc",
-      "mi12": "unstable",
-      "pad": "unstable",
+      "mi12": "configured",
+      "pad": "configured",
       "version": "11.3.0",
       "versionCode": "118",
       "note": [
-        "三台设备首次同意后都能到首页，但完全关闭后重开会退出。小米 12 和平板按默认设置双开时，首次打开也可能退出。",
-        "All three devices reached home after first consent, then exited on a cold restart. With default settings, installed-app clones can also exit on first launch on Xiaomi 12 and Pad."
+        "导入 APK，开启影子模式和原生代码一致性，保持 vfork 关闭。三台均能到首页。小米 17 Pro Max 在 3 次冷启中有 2 次提示网络环境存在安全风险，只能退出应用。小米 12 和平板从已安装应用按默认设置双开时曾出现退出。未测试登录和交易。",
+        "Import the APK, turn on Shadow Mode and native code consistency, and leave vfork off. All three devices reached home. On Xiaomi 17 Pro Max, a network security warning left only the option to exit on 2 of 3 cold starts. Cloning the installed app with default settings previously caused exits on Xiaomi 12 and Pad. Sign-in and transactions were not tested."
       ],
-      "mi17": "unstable",
+      "mi17": "configured",
       "mi17Build": [
         "11.3.0",
         "118"
@@ -595,6 +595,15 @@
           "shadowMode": true,
           "nativeConsistency": "on"
         }
+      },
+      "limits": {
+        "security": [
+          "mi17"
+        ],
+        "unstable": [
+          "mi12",
+          "pad"
+        ]
       }
     },
     {
@@ -893,7 +902,7 @@
   "testEnvironment": {
     "host": "Orbit All-in-One 4.0.0 (400)",
     "abi": "arm64-v8a",
-    "latestBuild": "27ea7a26",
+    "latestBuild": "73877bc6",
     "baseline": {
       "enhancedFileMapping": true,
       "shadowMode": true,
