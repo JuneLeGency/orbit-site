@@ -367,8 +367,8 @@
       "version": "7.0.1",
       "versionCode": "217",
       "note": [
-        "小米 17 和平板在同意协议后或重开时退出。小米 12 导入 APK 并同时开启影子模式和原生代码一致性可进入新闻首页，默认设置下曾闪退。",
-        "On Xiaomi 17 and Pad the app exited after consent or on reopening. On Xiaomi 12 the APK import reached the news feed with both switches on, but crashed with default settings."
+        "小米 17 同意协议后退出，重开仍退出。平板进入新闻首页后会退出。小米 12 导入 APK 并开启影子模式和原生代码一致性可进入首页，默认设置曾闪退。",
+        "Xiaomi 17 exited after consent and again on reopening. Pad exited after showing the news feed. Xiaomi 12 reached home with APK import and both switches on, but has crashed with default settings."
       ],
       "mi17": "unstable",
       "mi17Build": [
@@ -611,14 +611,21 @@
       "version": "3.9.9.9",
       "versionCode": "20260928",
       "note": [
-        "小米 17 在协议页出现前闪退。小米 12 可进书城，平板可进新手问卷。",
-        "On Xiaomi 17 the app crashes before consent. Xiaomi 12 reaches the bookstore and the Pad reaches onboarding."
+        "小米 17 首次同意后可选“暂不登录”进入书城，但完全关闭后连续 3 次重开均闪退。小米 12 可进书城，平板可进新手问卷。",
+        "Xiaomi 17 reached the bookstore as a guest after consent but crashed on all three cold starts. Xiaomi 12 reached the bookstore and Pad reached onboarding."
       ],
       "mi17": "failed",
       "mi17Build": [
         "3.9.9.9",
         "20260928"
-      ]
+      ],
+      "testSetup": {
+        "mi17": {
+          "source": "apk",
+          "shadowMode": true,
+          "nativeConsistency": "on"
+        }
+      }
     },
     {
       "app": "遇球 1.0.6（106）",
@@ -891,7 +898,7 @@
   "testEnvironment": {
     "host": "Orbit All-in-One 4.0.0 (400)",
     "abi": "arm64-v8a",
-    "latestBuild": "bf8552f2",
+    "latestBuild": "73877bc6",
     "baseline": {
       "enhancedFileMapping": true,
       "shadowMode": true,
@@ -1006,17 +1013,31 @@
       "version": "2.1.0",
       "versionCode": "30",
       "note": [
-        "小米 17 启动后返回桌面，未到隐私页，原因尚未确认。另两台可进入预测首页。",
-        "Xiaomi 17 returned to the launcher before the privacy screen. The cause is unknown. The other two devices reached the predictions screen."
-      ]
+        "小米 17 首次启动和重开都在隐私页出现前退出。另两台可进入预测首页。",
+        "On Xiaomi 17 the app exited before showing the privacy screen on both the first launch and the next cold start. The other two devices reached the predictions screen."
+      ],
+      "testSetup": {
+        "mi17": {
+          "source": "apk",
+          "shadowMode": true,
+          "nativeConsistency": "on"
+        }
+      }
     },
     "com.xingin.xhs": {
       "version": "9.40.1",
       "versionCode": "9401803",
       "note": [
-        "小米 17 同意协议后，发现页内容持续加载，下拉刷新时退出。另两台启动通过。",
-        "On Xiaomi 17 the Explore feed kept loading after consent and the app exited during refresh. Startup passed on the other two devices."
-      ]
+        "小米 17 首次同意后，发现页仍在加载时应用退出。重开后内容正常显示，下拉刷新后仍可使用。另两台启动通过。",
+        "On Xiaomi 17 the app exited while the Explore feed was loading after consent. On reopening, the feed loaded and stayed open after a refresh. Startup passed on the other two devices."
+      ],
+      "testSetup": {
+        "mi17": {
+          "source": "apk",
+          "shadowMode": true,
+          "nativeConsistency": "on"
+        }
+      }
     }
   }
 }

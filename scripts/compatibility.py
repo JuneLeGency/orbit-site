@@ -118,9 +118,12 @@ def issues(app):
     groups[key].append(device)
  return dict(groups)
 
-def note(app,lang):
+def version_record(app):
  row=RETEST.get(app['package']) or RETEST_DATA.get('versionNotes',{}).get(app['package'])
- text=row.get('note') if row and (row['version'],row['versionCode'])==version(app) else None
+ return row if row and (row['version'],row['versionCode'])==version(app) else {}
+
+def note(app,lang):
+ text=version_record(app).get('note')
  return tx(lang,*text) if text else ''
 
 ENV = RETEST_DATA['testEnvironment']
@@ -130,7 +133,7 @@ def model(key,lang):
  return name if lang=='en' else name.replace('Xiaomi Pad','小米平板').replace('Xiaomi','小米')
 
 def setup_info(app,key):
- return RETEST.get(app['package'],{}).get('testSetup',{}).get(key)
+ return version_record(app).get('testSetup',{}).get(key)
 
 def conditions(app):
  results=latest(app)
