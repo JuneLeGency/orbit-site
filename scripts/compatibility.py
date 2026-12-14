@@ -71,7 +71,7 @@ def compatibility(lang):
  return s
 ISSUE_GROUPS = {
  'unstable': ('启动稳定性', 'Launch stability'),
- 'anr': ('无响应（ANR）', 'Not responding (ANR)'),
+ 'anr': ('无响应记录（ANR）', 'ANR history'),
  'import': ('APK 导入限制', 'APK import limitations'),
  'content': ('首页内容未显示', 'Missing home screen content'),
  'classes': ('类加载异常', 'Class-loading errors'),
@@ -119,7 +119,8 @@ def issues(app):
  return dict(groups)
 
 def note(app,lang):
- text=RETEST.get(app['package'],{}).get('note')
+ row=RETEST.get(app['package']) or RETEST_DATA.get('versionNotes',{}).get(app['package'])
+ text=row.get('note') if row and (row['version'],row['versionCode'])==version(app) else None
  return tx(lang,*text) if text else ''
 
 ENV = RETEST_DATA['testEnvironment']
@@ -209,28 +210,63 @@ def condition_list(lang):
   html+=f'<p class="extra-link"><a href="#app-{e(item["package"])}">{e(item["name"])} · {t("用户反馈与历史报错","User report and previous issue")} ↓</a></p>'
  return html
 
+def result_bucket(app):
+ states={outcome(value) for value in latest(app).values()}
+ return 'repair' if 'fail' in states else 'review' if 'review' in states else 'stable'
+
 def issue_list(lang):
  t=lambda a,b:tx(lang,a,b)
- groups={key: [] for key in ISSUE_GROUPS}
+ rows={'repair':[], 'review':[], 'stable':[]}
+ counts=collections.Counter()
  for app in DATA['apps']:
-  for key,keys in issues(app).items():
-   groups[key].append((app,[t(*DEVICES[k]) for k in DEVICES if k in keys]))
- s=f'<section id="startup-retest" class="issues-section"><h2>{t("兼容问题分类","Compatibility issues")}</h2>'
- s+=f'<p class="issue-scope">{t("通过的应用在其他设置下仍可能遇到问题。展开查看对应设备和启动方式。","Apps that passed may still have issues with other settings. Expand a category to see affected devices and launch options.")}</p><div class="issue-groups">'
- for key,apps in groups.items():
-  if not apps:
+  topics=issues(app)
+  if not topics:
    continue
-  s+=f'<details class="issue-group" id="issue-{key}"><summary><span>{t(*ISSUE_GROUPS[key])}</span><small>{len(apps)} {t("款","apps")}</small></summary><ul>'
-  for app,names in apps:
-   detail=note(app,lang) if key in ('anr','unstable','import','permission','content','security') else ''
-   if key=='review':
-    detail=t("该版本尚未复测","This version is untested") if 'version_pending' in latest(app).values() else t("页面显示待确认","Screen content unverified")
-   s+=f'<li><a href="#app-{e(app["package"])}">{e(app["name"])}</a><span>{e(" · ".join(names))}</span>'
-   if detail:
-    s+=f'<p class="issue-note">{e(detail)}</p>'
-   s+='</li>'
-  s+='</ul></details>'
- return s+'</div></section>'
+  counts.update(topics.keys())
+  rows[result_bucket(app)].append((app,topics))
+
+ tabs=[('all',t('全部','All'),sum(map(len,rows.values())))]
+ tabs.extend((key,t(*label),counts[key]) for key,label in ISSUE_GROUPS.items() if counts[key])
+ failed=len(rows['repair'])
+ limited=len(rows['stable'])
+ html=f"""<section id="startup-retest" class="issues-section">
+ <h2>{t('兼容问题分类','Compatibility issues')}</h2>
+ <p class="issue-scope">{t(f'共 {failed} 款仍有设备未通过，{limited} 款已三机启动通过但有限制。每款应用只列一次，可涉及多类问题。点应用名查看设置。',f'{failed} apps failed on at least one device. {limited} passed on all three with limitations. Each app is listed once and can match multiple filters. Select its name for settings.')}</p>
+ <nav class="issue-filters" aria-label="{t('按问题类型筛选','Filter by issue')}">"""
+ for key,label,count in tabs:
+  current=' aria-current="true"' if key=='all' else ''
+  html+=f'<a href="#issue-{key}" id="issue-{key}" data-topic="{key}"{current}>{e(label)}<b>{count}</b></a>'
+ html+=f'</nav><p id="issue-no-failures" class="issue-note" hidden>{t("此分类中的应用均已在所列条件下通过三机启动测试。","All apps in this category passed startup on all three devices under the listed conditions.")}</p>'
+ titles={'repair':t('当前未通过','Failed on at least one device'),
+         'review':t('待复核','Awaiting retest'),
+         'stable':t('已通过但有限制','Passed with limitations')}
+ for bucket,items in rows.items():
+  if not items:
+   continue
+  color={'repair':'fail','review':'review','stable':'pass'}[bucket]
+  html+=f'<section class="issue-section" id="issues-{bucket}"><h3>{titles[bucket]} <span class="result-pill result-{color}"><b>{len(items)}</b>{t(" 款"," apps")}</span></h3>'
+  html+='<ul class="issue-rows">'
+  for app,topics in items:
+   package=e(app['package'])
+   version_name=e(version(app)[0])
+   html+=f"""<li data-topics="{' '.join(topics)}"><a class="issue-app" href="#app-{package}">
+   <img src="{e(app['icon'])}" loading="lazy" width="36" height="36" alt=""><span>{e(app['name'])}<small>{version_name}</small></span></a>
+   <div class="issue-devices">"""
+   if bucket=='stable':
+    for key,devices in topics.items():
+     label=t(*ISSUE_GROUPS[key])
+     names=t('三台设备','All three') if set(devices)==set(DEVICES) else ' · '.join(t(*DEVICES[k]) for k in DEVICES if k in devices)
+     html+=f'<span data-limit="{key}">{e(label)}<small>{e(names)}</small></span>'
+   else:
+    for key,value in latest(app).items():
+     if outcome(value)==color:
+      html+=f'<span class="result-pill result-{color}">{t(*DEVICES[key])}</span>'
+   html+=f'</div><p class="issue-note">{e(note(app,lang))}</p></li>'
+  html+='</ul>'
+  if bucket=='stable':
+   html+=f'<div class="catalog-actions"><button type="button" class="button primary" id="issue-expand" hidden>{t("查看更多限制","Show more limitations")} <span aria-hidden="true">↓</span></button></div>'
+  html+='</section>'
+ return html+'</section>'
 
 def supplemental_records(lang):
  t=lambda a,b:tx(lang,a,b)
@@ -287,8 +323,8 @@ def appendix(lang):
  <meta name="viewport" content="width=device-width,initial-scale=1">
  <script src="assets/locale.js"></script><title>Orbit · {title}</title>
  <link rel="icon" href="assets/favicon.svg"><link rel="stylesheet" href="assets/style.css"><link rel="stylesheet" href="assets/refresh.css">
- <link rel="stylesheet" href="assets/compatibility.css?v=20261213-3">
- <script defer src="assets/compatibility.js?v=20261213-3"></script></head><body>
+ <link rel="stylesheet" href="assets/compatibility.css?v=20261214-issues">
+ <script defer src="assets/compatibility.js?v=20261214-issues"></script></head><body>
  {site_header(lang,"compatibility")}<main class="compat-results">
  <div class="results-intro"><h1>{title}</h1><p>{t(f"更新于 {UPDATED.isoformat()} · 按所列应用版本汇总各设备实测结果，含最新候选版。",f"Updated {UPDATED:%B} {UPDATED.day}, {UPDATED.year} · Results for the listed app versions include recent Orbit candidate builds.")}</p>
  <p>{t("同意隐私协议后，进入首页、登录页、新手问卷或家长确认页，且稳定运行，即视为通过。仅显示导航也计入启动通过，内容限制见下方分类。","Startup passes when the app stays open on its home, sign-in, onboarding or parental-confirmation screen after privacy consent when prompted. A stable navigation bar also counts. See the issue categories for missing content.")}</p></div>
@@ -307,8 +343,7 @@ def appendix(lang):
  <p id="catalog-count" aria-live="polite"></p>{supplemental_records(lang)}<div class="results-grid">"""
  for app in DATA['apps']:
   results=latest(app)
-  states=[outcome(state) for state in results.values()]
-  bucket='repair' if 'fail' in states else 'review' if 'review' in states else 'stable'
+  bucket=result_bucket(app)
   ver,code=version(app)
   keywords=' '.join((app['name'],app['package'],app.get('alias',''),ver,code))
   s+=f"""<article class="compat-app result-card" tabindex="-1" id="app-{e(app['package'])}" data-keywords="{e(keywords)}" data-bucket="{bucket}" data-conditions="{' '.join(conditions(app))}">

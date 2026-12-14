@@ -34,7 +34,7 @@ class TestCompatibility(unittest.TestCase):
                     self.assertFalse(setup['shadowMode'])
                 if state == 'authorized':
                     self.assertEqual(setup['hostPermission'], 'READ_PHONE_STATE')
-        self.assertEqual(counts, {'conditions': 13, 'off': 5, 'companion': 8})
+        self.assertEqual(counts, {'conditions': 14, 'off': 6, 'companion': 8})
 
     def test_bank_startup_with_network_warning(self):
         bank = next(a for a in c.DATA['apps'] if a['package'] == 'com.android.bankabc')
@@ -49,6 +49,30 @@ class TestCompatibility(unittest.TestCase):
             self.assertEqual(card.count(label), 1)
             self.assertIn(c.note(bank, lang), card)
             self.assertIn('id="issue-security"', html)
+
+    def test_issues_are_grouped_by_latest_verdict_without_duplicates(self):
+        for lang in ('zh', 'en'):
+            html = c.issue_list(lang)
+            for app in c.DATA['apps']:
+                topics = c.issues(app)
+                link = f'href="#app-{app["package"]}"'
+                self.assertEqual(html.count(link), int(bool(topics)))
+                if not topics:
+                    continue
+                self.assertTrue(c.note(app, lang), app['name'])
+                bucket = c.result_bucket(app)
+                section = html.split(f'id="issues-{bucket}"', 1)[1].split('</section>', 1)[0]
+                self.assertIn(link, section)
+                row = section.split(link, 1)[1].split('</li>', 1)[0]
+                failures = [key for key, value in c.latest(app).items() if c.outcome(value) == 'fail']
+                self.assertEqual(row.count('result-fail'), len(failures))
+                for key in failures:
+                    self.assertIn(c.tx(lang, *c.DEVICES[key]), row)
+            for key in c.ISSUE_GROUPS:
+                count = sum(key in c.issues(a) for a in c.DATA['apps'])
+                if count:
+                    tab = html.split(f'id="issue-{key}"', 1)[1].split('</a>', 1)[0]
+                    self.assertIn(f'<b>{count}</b>', tab)
 
     def test_separate_records_have_independent_evidence(self):
         packages = {a['package'] for a in c.DATA['apps']}

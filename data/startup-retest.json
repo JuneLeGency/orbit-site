@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "apps": [
     {
       "app": "1号游戏 1.0.8（10850）",
@@ -108,8 +108,8 @@
       "version": "7.6.3",
       "versionCode": "432",
       "note": [
-        "三台设备请保持 vfork 默认关闭。小米 12 手动开启时可能无响应。",
-        "Keep vfork off by default on all three devices. Enabling it can cause a freeze on Xiaomi 12."
+        "保持 vfork 默认关闭，三台均可启动。小米 12 手动打开 vfork 后复现过无响应。",
+        "Leave vfork off, the default, for startup on all three devices. Xiaomi 12 became unresponsive when vfork was enabled manually."
       ],
       "limits": {
         "anr": [
@@ -198,8 +198,8 @@
       "version": "11.1.0.8.0",
       "versionCode": "1110800",
       "note": [
-        "本次测试版中，直接导入 APK 并开启影子模式和原生代码一致性，三台均能进入首页，启动较慢。小米 17 和平板曾在首次同意后无响应。平板关闭影子模式还可能闪退。",
-        "In the tested build, importing the APK with Shadow Mode and native code consistency on reached home on all three devices. Startup can be slow. Xiaomi 17 and Pad have previously frozen after consent. On Pad, turning off Shadow Mode can cause a crash."
+        "导入 APK 并同时开启影子模式和原生代码一致性，三台均可进入首页。小米 17 和平板曾在首次同意后无响应，最近复测未再出现。平板关闭影子模式时曾闪退。",
+        "APK import with both switches on reached home on all three devices. The earlier freeze after consent on Xiaomi 17 and Pad did not recur in the latest retest. Pad has also crashed with Shadow Mode off."
       ],
       "mi17": "configured",
       "limits": {
@@ -324,8 +324,8 @@
       "version": "5.2.96",
       "versionCode": "5296",
       "note": [
-        "三台设备均可从已安装应用双开，保持影子和原生一致性默认关闭。小米 12 和平板开启影子后可能无响应，小米 12 直接导入 APK 会闪退。",
-        "Use an installed app with Shadow Mode and native consistency off on all three devices. Shadow Mode can freeze startup on Xiaomi 12 and Pad. Direct imports crash on Xiaomi 12."
+        "三台均可从已安装应用双开，保持两项默认关闭。小米 12 和平板开启影子模式时曾无响应。小米 12 直接导入后曾退出，近期能进入书架，但首次点击仍可能等待约 4 秒。",
+        "Clone the installed app and leave both switches off. Xiaomi 12 and Pad have frozen with Shadow Mode on. APK import previously exited on Xiaomi 12. A recent test reached the bookshelf, but the first tap still took about four seconds."
       ],
       "limits": {
         "anr": [
@@ -367,8 +367,8 @@
       "version": "7.0.1",
       "versionCode": "217",
       "note": [
-        "小米 12 开启影子模式和原生代码一致性后可进入新闻首页，默认设置下可能闪退。小米 17 和平板在同意后和重开时都出现退出。",
-        "On Xiaomi 12, enable Shadow Mode and native code consistency to reach the news feed. The default settings can cause a crash. Xiaomi 17 and Pad exited both after consent and on relaunch."
+        "小米 17 和平板在同意协议后或重开时退出。小米 12 导入 APK 并同时开启影子模式和原生代码一致性可进入新闻首页，默认设置下曾闪退。",
+        "On Xiaomi 17 and Pad the app exited after consent or on reopening. On Xiaomi 12 the APK import reached the news feed with both switches on, but crashed with default settings."
       ],
       "mi17": "unstable",
       "mi17Build": [
@@ -480,35 +480,24 @@
       }
     },
     {
-      "app": "快手 14.8.30.50423（50423）",
+      "app": "快手 14.9.20.50799（50799）",
       "package": "com.smile.gifmaker",
-      "mi12": "unstable",
+      "mi12": "clone",
       "pad": "default",
-      "version": "14.8.30.50423",
-      "versionCode": "50423",
+      "version": "14.9.20.50799",
+      "versionCode": "50799",
       "note": [
-        "建议保持默认设置。小米 17 和小米 12 首次打开可能退出，重开可到视频首页。小米 12 建议改用 14.9.20 并从已安装应用双开。平板可直接导入 14.8.30。",
-        "Keep the default settings. Xiaomi 17 and Xiaomi 12 may exit on first launch but can reach the video feed on reopening. On Xiaomi 12, use 14.9.20 and clone the installed app. On Pad, importing 14.8.30 works."
+        "保持影子模式和原生代码一致性关闭。小米 17 和小米 12 从已安装应用双开，平板直接导入 APK。三台均通过首次启动和 3 次冷启动，进入视频首页。",
+        "Leave Shadow Mode and native code consistency off. Clone the installed app on Xiaomi 17 and Xiaomi 12, or import the APK on Pad. All three devices reached the video feed on first launch and three cold starts."
       ],
-      "mi17": "unstable",
+      "mi17": "clone",
       "mi17Build": [
-        "14.8.30.50423",
-        "50423"
+        "14.9.20.50799",
+        "50799"
       ],
-      "limits": {
-        "unstable": [
-          "mi17",
-          "pad",
-          "mi12"
-        ],
-        "exit": [
-          "mi12",
-          "mi17"
-        ]
-      },
       "testSetup": {
         "mi17": {
-          "source": "apk",
+          "source": "installed",
           "shadowMode": false,
           "nativeConsistency": "off"
         },
@@ -518,7 +507,7 @@
           "nativeConsistency": "off"
         },
         "mi12": {
-          "source": "apk",
+          "source": "installed",
           "shadowMode": false,
           "nativeConsistency": "off"
         }
@@ -571,8 +560,8 @@
       "version": "11.3.0",
       "versionCode": "118",
       "note": [
-        "导入 APK，开启影子模式和原生代码一致性，保持 vfork 关闭。三台均能到首页。小米 17 Pro Max 在 3 次冷启中有 2 次提示网络环境存在安全风险，只能退出应用。小米 12 和平板从已安装应用按默认设置双开时曾出现退出。未测试登录和交易。",
-        "Import the APK, turn on Shadow Mode and native code consistency, and leave vfork off. All three devices reached home. On Xiaomi 17 Pro Max, a network security warning left only the option to exit on 2 of 3 cold starts. Cloning the installed app with default settings previously caused exits on Xiaomi 12 and Pad. Sign-in and transactions were not tested."
+        "导入 APK，开启影子模式和原生代码一致性，保持 vfork 关闭。三机冷启 9 次均进入首页。小米 17 Pro Max 有 2 次显示网络安全提示，只能退出应用。小米 12 和平板默认设置双开曾退出，本轮未复测该方式。未登录或交易。",
+        "Import the APK with both switches on and vfork off. All nine cold starts reached home. Twice on Xiaomi 17 Pro Max, a network warning allowed only exit. Installed clones with default settings previously exited on Xiaomi 12 and Pad and were not retested. No sign-in or transactions."
       ],
       "mi17": "configured",
       "mi17Build": [
@@ -902,7 +891,7 @@
   "testEnvironment": {
     "host": "Orbit All-in-One 4.0.0 (400)",
     "abi": "arm64-v8a",
-    "latestBuild": "73877bc6",
+    "latestBuild": "bf8552f2",
     "baseline": {
       "enhancedFileMapping": true,
       "shadowMode": true,
@@ -1011,5 +1000,23 @@
         "On Xiaomi 17 the clone exited after launch. The directly installed app displayed a device risk warning about developer or debugging options. The cause of the exit is unconfirmed. Xiaomi 12 reached the sign-in selection screen. Sign-in was not tested."
       ]
     }
-  ]
+  ],
+  "versionNotes": {
+    "com.zhuying.zq": {
+      "version": "2.1.0",
+      "versionCode": "30",
+      "note": [
+        "小米 17 启动后返回桌面，未到隐私页，原因尚未确认。另两台可进入预测首页。",
+        "Xiaomi 17 returned to the launcher before the privacy screen. The cause is unknown. The other two devices reached the predictions screen."
+      ]
+    },
+    "com.xingin.xhs": {
+      "version": "9.40.1",
+      "versionCode": "9401803",
+      "note": [
+        "小米 17 同意协议后，发现页内容持续加载，下拉刷新时退出。另两台启动通过。",
+        "On Xiaomi 17 the Explore feed kept loading after consent and the app exited during refresh. Startup passed on the other two devices."
+      ]
+    }
+  }
 }

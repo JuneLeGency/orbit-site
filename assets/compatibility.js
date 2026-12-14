@@ -49,10 +49,53 @@
     render()[previousLimit]?.focus();
   });
 
+  const topics = [...document.querySelectorAll('.issue-filters [data-topic]')];
+  const sections = [...document.querySelectorAll('.issue-section')];
+  const showLimits = document.getElementById('issue-expand');
+  const limitPreview = 5;
+
+  function filterIssues(topic) {
+    for (const link of topics) {
+      if (link.dataset.topic === topic) link.setAttribute('aria-current', 'true');
+      else link.removeAttribute('aria-current');
+    }
+    let onlyPassed = true;
+    for (const section of sections) {
+      const limited = section.id === 'issues-stable';
+      let total = 0;
+      for (const row of section.querySelectorAll('li[data-topics]')) {
+        const matches = topic === 'all' || row.dataset.topics.split(' ').includes(topic);
+        if (matches) total++;
+        row.hidden = !matches || (limited && topic === 'all' && total > limitPreview);
+        for (const label of row.querySelectorAll('[data-limit]')) {
+          label.hidden = topic !== 'all' && label.dataset.limit !== topic;
+        }
+      }
+      section.hidden = total === 0;
+      if (total && !limited) onlyPassed = false;
+      section.querySelector('h3 b').textContent = total;
+      if (limited) showLimits.hidden = topic !== 'all' || total <= limitPreview;
+    }
+    document.getElementById('issue-no-failures').hidden = !onlyPassed || topic === 'all';
+  }
+
+  showLimits?.addEventListener('click', () => {
+    const rest = [...document.querySelectorAll('#issues-stable li[hidden]')];
+    rest.forEach(row => { row.hidden = false; });
+    showLimits.hidden = true;
+    rest[0]?.querySelector('a').focus();
+  });
+
   function revealHash() {
     let id;
     try { id = decodeURIComponent(location.hash.slice(1)); } catch { return; }
     const target = document.getElementById(id);
+    if (target?.matches('.issue-filters [data-topic]')) {
+      filterIssues(target.dataset.topic);
+      document.querySelector('.issue-filters').scrollIntoView({block: 'start'});
+      return;
+    }
+    if (!id || id === 'startup-retest') filterIssues('all');
     if (target?.matches('details')) target.open = true;
     if (!target?.matches('.result-card, .extra-record')) return;
     search.value = '';
@@ -66,6 +109,7 @@
   }
 
   render();
+  filterIssues('all');
   revealHash();
   window.addEventListener('hashchange', revealHash);
 })();
