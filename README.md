@@ -70,3 +70,18 @@ Edit the bilingual public inventory in `scripts/capability_catalog.py` and run `
 Run `python3 scripts/render_display_modes.py` to regenerate the bilingual guide. The four tablet views use a single live 900 × 1600 guest canvas on a Xiaomi tablet; Xiaomi 12 Pro supplies the eight phone presets and two takeover captures. All screenshots use a dedicated reading-list fixture. Source captures and continuity receipts stay in the Android project’s local archive.
 
 The Android companion also has a compact stacked layout and separating-hinge geometry. The December 3 update adds real tablet transition footage, a Xiaomi 12 Pro compact view, and a synthetic chat handoff notice. Physical foldable postures remain pending. The Android project's local evidence folder is `.local/compat-lab/2026-12-02-companion-handoff/`.
+
+### Android phone Top 100
+
+Refresh the phone app composite with AMarkets, then regenerate both language variants and the CSV. Keep the raw response outside the published data directory.
+
+```sh
+AM="${CODEX_HOME:-$HOME/.codex}/skills/amarkets/scripts/amarkets"
+"$AM" ranking --board app --device phone --limit 100 --refresh > /tmp/orbit-phone-rank.json
+python3 scripts/phone_ranking.py /tmp/orbit-phone-rank.json
+python3 scripts/compatibility.py
+python3 scripts/render_home.py
+python3 -m unittest discover -s scripts -p 'test_compatibility.py'
+```
+
+The chart retains the first 100 ranks, including input methods marked out of scope. Package matches link to the existing three-device results. Only the tested build carries a startup verdict. The chart version is the version shown by AMarkets. A store listing does not independently verify the package build. Review any new keyboard entries and source changes before publishing.

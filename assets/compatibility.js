@@ -13,7 +13,8 @@
     const query = search.value.trim().toLocaleLowerCase();
     const matching = cards.filter(card =>
       card.dataset.keywords.toLocaleLowerCase().includes(query) &&
-      (!status.value || card.dataset.bucket === status.value ||
+      (!status.value || (status.value === 'ranked' && card.dataset.ranked === '1') ||
+        card.dataset.bucket === status.value ||
         card.dataset.conditions.split(' ').includes(status.value)));
     const visible = new Set(matching.slice(0, limit));
     cards.forEach(card => { card.hidden = !visible.has(card); });
@@ -48,6 +49,51 @@
     limit += 36;
     render()[previousLimit]?.focus();
   });
+
+  const chartRows = [...document.querySelectorAll('.chart-table tbody tr')];
+  const filters = [...document.querySelectorAll('[data-chart-filter]')];
+  const searchChart = document.getElementById('chart-search');
+  const moreRanks = document.getElementById('chart-expand');
+  const chartCount = document.getElementById('chart-count');
+  let group = 'all';
+  let chartLimit = 10;
+
+  function renderChart() {
+    const query = searchChart.value.trim().toLocaleLowerCase();
+    const matches = chartRows.filter(row =>
+      (group === 'all' || row.dataset.group === group) &&
+      row.dataset.search.toLocaleLowerCase().includes(query));
+    const visible = new Set(matches.slice(0, chartLimit));
+    chartRows.forEach(row => { row.hidden = !visible.has(row); });
+    filters.forEach(button => {
+      button.setAttribute('aria-pressed', String(button.dataset.chartFilter === group));
+    });
+    moreRanks.hidden = visible.size === matches.length;
+    chartCount.textContent = matches.length
+      ? (en ? `Showing ${visible.size} of ${matches.length}` : `显示 ${visible.size} / ${matches.length} 款`)
+      : (en ? 'No matching apps' : '没有匹配的应用');
+    return matches;
+  }
+
+  filters.forEach(button => button.addEventListener('click', () => {
+    group = button.dataset.chartFilter;
+    chartLimit = 10;
+    renderChart();
+  }));
+  searchChart.addEventListener('input', () => {
+    chartLimit = 10;
+    renderChart();
+  });
+  moreRanks.addEventListener('click', () => {
+    const next = chartLimit;
+    chartLimit += 20;
+    const row = renderChart()[next];
+    if (row) {
+      row.tabIndex = -1;
+      row.focus({preventScroll: true});
+    }
+  });
+  renderChart();
 
   const topics = [...document.querySelectorAll('.issue-filters [data-topic]')];
   const sections = [...document.querySelectorAll('.issue-section')];

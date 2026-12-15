@@ -95,6 +95,46 @@ class TestCompatibility(unittest.TestCase):
                 self.assertIn(c.tx(lang, *entry['installed']['control']), html)
                 self.assertIn(c.tx(lang, *entry['report']['note']), html)
 
+    def test_phone_chart(self):
+        chart = c.CHART_ROWS
+        self.assertEqual([r['rank'] for r in chart], list(range(1, 101)))
+        self.assertEqual(len({r['package'] for r in chart}), 100)
+        apps = {a['package']: a for a in c.DATA['apps']}
+        for row in chart:
+            pkg = row['package']
+            if pkg in apps:
+                self.assertEqual((row['tested'], row['code']), c.version(apps[pkg]))
+                self.assertEqual(row['status'], c.result_bucket(apps[pkg]))
+            else:
+                self.assertEqual(row['status'], 'excluded' if pkg in c.phone_ranking.IME else 'missing')
+                self.assertEqual((row['tested'], row['code']), ('', ''))
+        for lang in ('zh', 'en'):
+            html = c.appendix(lang)
+            self.assertEqual(html.count('class="chart-badge"'), len(c.RANKED))
+            self.assertEqual(html.count('<tr data-group="covered"'), len(c.RANKED))
+            self.assertEqual(html.count('<tr data-group='), 100)
+            self.assertIn('#phone-top100', c.compatibility(lang))
+            for pkg, r in c.RANKED.items():
+                card = html.split(f'id="app-{pkg}"', 1)[1].split('</article>', 1)[0]
+                self.assertIn(f'#{r["rank"]}</span>', card)
+                self.assertIn(f'href="#app-{pkg}"', c.phone_ranking.section(lang, c.CHART, chart))
+
+    def test_phone_chart_export(self):
+        import csv
+        with (c.ROOT / 'data/phone-top100.csv').open(encoding='utf-8-sig') as f:
+            rows = list(csv.reader(f))[1:]
+        self.assertEqual(len(rows), 100)
+        for r, row in zip(c.CHART_ROWS, rows):
+            self.assertEqual(row[:7], [c.CHART['generatedAt'], str(r['rank']), r['name'],
+                                       r['package'], r['versionName'] or '', r['tested'], r['code']])
+
+    def test_chart_does_not_transfer_results_to_similar_names(self):
+        app = c.DATA['apps'][0]
+        item = dict(package='different.package', name=app['name'], versionName=c.version(app)[0])
+        row, = c.phone_ranking.join_chart({'apps': [item]}, [app], c.version, c.result_bucket)
+        self.assertEqual(row['status'], 'missing')
+        self.assertFalse(row['tested'])
+
     def test_rendered_reports(self):
         for lang in ('zh', 'en'):
             html = (c.ROOT / c.report_link(lang)).read_text()

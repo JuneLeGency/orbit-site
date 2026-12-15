@@ -1,0 +1,614 @@
+{
+  "source": "AMarkets",
+  "generatedAt": "2026-12-15T23:11:21+08:00",
+  "board": "app",
+  "device": "phone",
+  "methodology": "1.2",
+  "sources": {
+    "oppo": 100,
+    "vivo": 40,
+    "xiaomi": 60
+  },
+  "apps": [
+    {
+      "rank": 1,
+      "package": "tv.danmaku.bili",
+      "name": "哔哩哔哩",
+      "versionName": "9.23.0"
+    },
+    {
+      "rank": 2,
+      "package": "com.phoenix.read",
+      "name": "红果免费短剧",
+      "versionName": "7.4.9.32"
+    },
+    {
+      "rank": 3,
+      "package": "com.xingin.xhs",
+      "name": "小红书",
+      "versionName": "9.59.0"
+    },
+    {
+      "rank": 4,
+      "package": "com.larus.nova",
+      "name": "豆包",
+      "versionName": "16.1.0"
+    },
+    {
+      "rank": 5,
+      "package": "com.luna.music",
+      "name": "汽水音乐",
+      "versionName": "22.1.0"
+    },
+    {
+      "rank": 6,
+      "package": "com.smile.gifmaker",
+      "name": "快手",
+      "versionName": "14.11.20.51705"
+    },
+    {
+      "rank": 7,
+      "package": "com.ss.android.ugc.aweme.lite",
+      "name": "抖音极速版",
+      "versionName": "41.6.0"
+    },
+    {
+      "rank": 8,
+      "package": "com.kuaishou.nebula",
+      "name": "快手极速版",
+      "versionName": "14.11.20.12170"
+    },
+    {
+      "rank": 9,
+      "package": "com.quark.browser",
+      "name": "夸克（AI旗舰应用）",
+      "versionName": "10.23.0.1205"
+    },
+    {
+      "rank": 10,
+      "package": "com.dragon.read",
+      "name": "番茄免费小说",
+      "versionName": "7.4.7.32"
+    },
+    {
+      "rank": 11,
+      "package": "com.aliyun.tongyi",
+      "name": "千问（阿里AI助手）",
+      "versionName": "7.8.7.3135"
+    },
+    {
+      "rank": 12,
+      "package": "com.kylin.read",
+      "name": "红果免费漫剧",
+      "versionName": "7.4.9.32"
+    },
+    {
+      "rank": 13,
+      "package": "com.taobao.idlefish",
+      "name": "闲鱼",
+      "versionName": "7.29.60"
+    },
+    {
+      "rank": 14,
+      "package": "com.ss.android.ugc.livelite",
+      "name": "抖音商城",
+      "versionName": "41.5.0"
+    },
+    {
+      "rank": 15,
+      "package": "com.cat.readall",
+      "name": "悟空浏览器",
+      "versionName": "19.6.0"
+    },
+    {
+      "rank": 16,
+      "package": "com.tencent.mm",
+      "name": "微信",
+      "versionName": "8.0.81"
+    },
+    {
+      "rank": 17,
+      "package": "com.tencent.mobileqq",
+      "name": "QQ",
+      "versionName": "9.3.95"
+    },
+    {
+      "rank": 18,
+      "package": "com.MobileTicket",
+      "name": "铁路12306",
+      "versionName": "5.9.6.8"
+    },
+    {
+      "rank": 19,
+      "package": "com.lemon.lv",
+      "name": "剪映",
+      "versionName": "22.6.0"
+    },
+    {
+      "rank": 20,
+      "package": "com.baidu.homework",
+      "name": "作业帮",
+      "versionName": "14.57.0"
+    },
+    {
+      "rank": 21,
+      "package": "com.netease.cloudmusic",
+      "name": "网易云音乐",
+      "versionName": "9.6.43"
+    },
+    {
+      "rank": 22,
+      "package": "com.ss.android.ugc.aweme",
+      "name": "抖音",
+      "versionName": "41.6.0"
+    },
+    {
+      "rank": 23,
+      "package": "com.deepseek.chat",
+      "name": "DeepSeek",
+      "versionName": "2.10.3"
+    },
+    {
+      "rank": 24,
+      "package": "com.ss.android.yumme.video",
+      "name": "抖音精选",
+      "versionName": "41.6.0"
+    },
+    {
+      "rank": 25,
+      "package": "com.kugou.android",
+      "name": "酷狗音乐",
+      "versionName": "22.0.0"
+    },
+    {
+      "rank": 26,
+      "package": "com.sina.weibo",
+      "name": "微博（看热点资讯）",
+      "versionName": "16.12.1"
+    },
+    {
+      "rank": 27,
+      "package": "com.immomo.momo",
+      "name": "MOMO陌陌（交个朋友）",
+      "versionName": "9.23.8"
+    },
+    {
+      "rank": 28,
+      "package": "com.xt.retouch",
+      "name": "醒图",
+      "versionName": "16.5.0"
+    },
+    {
+      "rank": 29,
+      "package": "cn.soulapp.android",
+      "name": "Soul（灵魂交友）",
+      "versionName": "6.46.0"
+    },
+    {
+      "rank": 30,
+      "package": "com.baidu.searchbox",
+      "name": "百度（AI智能搜索）",
+      "versionName": "15.88.0.10"
+    },
+    {
+      "rank": 31,
+      "package": "com.taobao.taobao",
+      "name": "淘宝",
+      "versionName": "10.70.10"
+    },
+    {
+      "rank": 32,
+      "package": "com.UCMobile",
+      "name": "UC浏览器（随心搜·免费看）",
+      "versionName": "19.3.4.1570"
+    },
+    {
+      "rank": 33,
+      "package": "com.xunmeng.pinduoduo",
+      "name": "拼多多",
+      "versionName": "8.36.0"
+    },
+    {
+      "rank": 34,
+      "package": "com.tencent.qqmusic",
+      "name": "QQ音乐",
+      "versionName": "21.0.6.8"
+    },
+    {
+      "rank": 35,
+      "package": "com.eg.android.AlipayGphone",
+      "name": "支付宝",
+      "versionName": "12.12.66.8000"
+    },
+    {
+      "rank": 36,
+      "package": "com.autonavi.minimap",
+      "name": "高德地图（高德打车）",
+      "versionName": "17.06.0.2020"
+    },
+    {
+      "rank": 37,
+      "package": "com.greenpoint.android.mc10086.activity",
+      "name": "中国移动",
+      "versionName": "12.5.9"
+    },
+    {
+      "rank": 38,
+      "package": "com.xunlei.downloadprovider",
+      "name": "迅雷",
+      "versionName": "25.3.50.336"
+    },
+    {
+      "rank": 39,
+      "package": "com.jingdong.app.mall",
+      "name": "京东",
+      "versionName": "16.2.50"
+    },
+    {
+      "rank": 40,
+      "package": "com.xs.fm",
+      "name": "番茄畅听",
+      "versionName": "6.8.6.32"
+    },
+    {
+      "rank": 41,
+      "package": "com.sankuai.meituan",
+      "name": "美团",
+      "versionName": "12.71.202"
+    },
+    {
+      "rank": 42,
+      "package": "com.baidu.searchbox.lite",
+      "name": "百度极速版（领现金）",
+      "versionName": "7.30.0.10"
+    },
+    {
+      "rank": 43,
+      "package": "com.tencent.qqlive",
+      "name": "腾讯视频",
+      "versionName": "9.05.05.32663"
+    },
+    {
+      "rank": 44,
+      "package": "com.xs.fm.lite",
+      "name": "番茄音乐（原畅听音乐）",
+      "versionName": "6.8.6.32"
+    },
+    {
+      "rank": 45,
+      "package": "com.ct.client",
+      "name": "中国电信",
+      "versionName": "13.1.0"
+    },
+    {
+      "rank": 46,
+      "package": "com.aitutor.hippo",
+      "name": "豆包爱学",
+      "versionName": "5.6.1"
+    },
+    {
+      "rank": 47,
+      "package": "com.baidu.netdisk",
+      "name": "百度网盘",
+      "versionName": "13.39.2"
+    },
+    {
+      "rank": 48,
+      "package": "com.unionpay",
+      "name": "云闪付",
+      "versionName": "10.4.0"
+    },
+    {
+      "rank": 49,
+      "package": "com.shizhuang.duapp",
+      "name": "得物",
+      "versionName": "6.6.0"
+    },
+    {
+      "rank": 50,
+      "package": "cn.gov.tax.its",
+      "name": "个人所得税",
+      "versionName": "2.3.7"
+    },
+    {
+      "rank": 51,
+      "package": "com.kwai.videoeditor",
+      "name": "快影",
+      "versionName": "8.28.0.828002"
+    },
+    {
+      "rank": 52,
+      "package": "com.kwai.hisense",
+      "name": "回森",
+      "versionName": "3.175.0.351631"
+    },
+    {
+      "rank": 53,
+      "package": "com.tmri.app.main",
+      "name": "交管12123",
+      "versionName": "3.6.1"
+    },
+    {
+      "rank": 54,
+      "package": "com.wuba.zhuanzhuan",
+      "name": "转转",
+      "versionName": "12.22.15"
+    },
+    {
+      "rank": 55,
+      "package": "com.icbc",
+      "name": "中国工商银行",
+      "versionName": "11.1.1.1.0"
+    },
+    {
+      "rank": 56,
+      "package": "com.microsoft.emmx",
+      "name": "Edge",
+      "versionName": "158.0.4370.61"
+    },
+    {
+      "rank": 57,
+      "package": "com.qiyi.video",
+      "name": "爱奇艺",
+      "versionName": "17.12.0"
+    },
+    {
+      "rank": 58,
+      "package": "com.alibaba.android.rimet",
+      "name": "钉钉",
+      "versionName": "9.0.17"
+    },
+    {
+      "rank": 59,
+      "package": "com.hpbr.bosszhipin",
+      "name": "BOSS直聘",
+      "versionName": "14.220"
+    },
+    {
+      "rank": 60,
+      "package": "com.alibaba.wireless",
+      "name": "阿里巴巴",
+      "versionName": "12.30.0.0"
+    },
+    {
+      "rank": 61,
+      "package": "com.antgroup.leopard.android",
+      "name": "灵光",
+      "versionName": "2.2.80.8000"
+    },
+    {
+      "rank": 62,
+      "package": "com.ss.android.auto",
+      "name": "懂车帝",
+      "versionName": "9.3.6"
+    },
+    {
+      "rank": 63,
+      "package": "com.dianping.v1",
+      "name": "大众点评",
+      "versionName": "11.77.3"
+    },
+    {
+      "rank": 64,
+      "package": "com.ximalaya.ting.android",
+      "name": "喜马拉雅（听书听播客看漫剧）",
+      "versionName": "9.5.38.3"
+    },
+    {
+      "rank": 65,
+      "package": "com.xhey.xcamera",
+      "name": "今日水印相机",
+      "versionName": "v3.0.510.4"
+    },
+    {
+      "rank": 66,
+      "package": "com.mt.mtxx.mtxx",
+      "name": "美图秀秀",
+      "versionName": "12.26.0"
+    },
+    {
+      "rank": 67,
+      "package": "com.ss.android.article.news",
+      "name": "今日头条",
+      "versionName": "19.6.0"
+    },
+    {
+      "rank": 68,
+      "package": "com.ss.android.ugc.live",
+      "name": "抖音火山版",
+      "versionName": "41.6.0"
+    },
+    {
+      "rank": 69,
+      "package": "com.ss.android.article.video",
+      "name": "西瓜视频",
+      "versionName": "10.9.0"
+    },
+    {
+      "rank": 70,
+      "package": "my.maya.android",
+      "name": "多闪",
+      "versionName": "41.6.0"
+    },
+    {
+      "rank": 71,
+      "package": "com.tencent.wemeet.app",
+      "name": "腾讯会议",
+      "versionName": "3.50.0.449"
+    },
+    {
+      "rank": 72,
+      "package": "com.shoujiduoduo.ringtone",
+      "name": "铃声多多",
+      "versionName": "8.10.57.0"
+    },
+    {
+      "rank": 73,
+      "package": "com.kuaiduizuoye.scan",
+      "name": "快对AI",
+      "versionName": "7.13.2"
+    },
+    {
+      "rank": 74,
+      "package": "com.iflytek.inputmethod",
+      "name": "讯飞输入法",
+      "versionName": "16.0.4"
+    },
+    {
+      "rank": 75,
+      "package": "com.ss.android.article.lite",
+      "name": "今日头条极速版",
+      "versionName": "19.6.0.0"
+    },
+    {
+      "rank": 76,
+      "package": "com.tencent.transfer",
+      "name": "换机助手",
+      "versionName": "1.5.56"
+    },
+    {
+      "rank": 77,
+      "package": "com.snda.wifilocating",
+      "name": "WiFi万能钥匙",
+      "versionName": "5.2.61"
+    },
+    {
+      "rank": 78,
+      "package": "com.parallel.odyssey",
+      "name": "猫箱",
+      "versionName": "2.39.0"
+    },
+    {
+      "rank": 79,
+      "package": "com.fenbi.android.leo",
+      "name": "小猿AI（检查作业神器）",
+      "versionName": "3.148.0"
+    },
+    {
+      "rank": 80,
+      "package": "com.sinovatech.unicom.ui",
+      "name": "中国联通",
+      "versionName": "13.3"
+    },
+    {
+      "rank": 81,
+      "package": "com.vivo.easyshare",
+      "name": "互传",
+      "versionName": "7.4.2.14"
+    },
+    {
+      "rank": 82,
+      "package": "com.sohu.inputmethod.sogou",
+      "name": "搜狗输入法",
+      "versionName": "20.22.1"
+    },
+    {
+      "rank": 83,
+      "package": "com.tencent.mtt",
+      "name": "QQ浏览器",
+      "versionName": "20.8.7.7039"
+    },
+    {
+      "rank": 84,
+      "package": "com.baidu.BaiduMap",
+      "name": "百度地图（AI出行智能体）",
+      "versionName": "22.3.0"
+    },
+    {
+      "rank": 85,
+      "package": "com.zidongdianji",
+      "name": "自动点击器",
+      "versionName": "2.1.13.7"
+    },
+    {
+      "rank": 86,
+      "package": "net.huanci.hsjpro",
+      "name": "画世界Pro",
+      "versionName": "3.5.0"
+    },
+    {
+      "rank": 87,
+      "package": "com.tencent.hunyuan.app.chat",
+      "name": "元宝（腾讯旗下AI助手）",
+      "versionName": "2.97.0"
+    },
+    {
+      "rank": 88,
+      "package": "com.xingye.app",
+      "name": "星野（所建皆你所AI）",
+      "versionName": "2.65.209"
+    },
+    {
+      "rank": 89,
+      "package": "com.youku.phone",
+      "name": "优酷视频",
+      "versionName": "11.2.28"
+    },
+    {
+      "rank": 90,
+      "package": "com.ziipin.softkeyboard",
+      "name": "Badam维语输入法",
+      "versionName": "8.2.0"
+    },
+    {
+      "rank": 91,
+      "package": "com.ss.android.ugc.lifeservices",
+      "name": "抖省省",
+      "versionName": "38.4.1"
+    },
+    {
+      "rank": 92,
+      "package": "com.yitong.mbank.psbc",
+      "name": "邮储银行",
+      "versionName": "12.0.1"
+    },
+    {
+      "rank": 93,
+      "package": "com.fvcorp.android.aijiasuclient",
+      "name": "爱加速",
+      "versionName": "4.12.2.0"
+    },
+    {
+      "rank": 94,
+      "package": "com.dewmobile.kuaiya",
+      "name": "快牙",
+      "versionName": "6.7.5 (CN)"
+    },
+    {
+      "rank": 95,
+      "package": "com.aurora.xiaohe.aidoctor",
+      "name": "小荷AI医生",
+      "versionName": "4.7.0"
+    },
+    {
+      "rank": 96,
+      "package": "com.duolingo",
+      "name": "多邻国",
+      "versionName": "6.108.3-china"
+    },
+    {
+      "rank": 97,
+      "package": "cn.xuexi.android",
+      "name": "学习强国",
+      "versionName": "2.75.0"
+    },
+    {
+      "rank": 98,
+      "package": "com.umetrip.android.msky.app",
+      "name": "航旅纵横",
+      "versionName": "8.7.0"
+    },
+    {
+      "rank": 99,
+      "package": "com.htinns",
+      "name": "华住会",
+      "versionName": "9.50.0"
+    },
+    {
+      "rank": 100,
+      "package": "com.bytedance.dreamina",
+      "name": "即梦AI",
+      "versionName": "2.4.6"
+    }
+  ]
+}

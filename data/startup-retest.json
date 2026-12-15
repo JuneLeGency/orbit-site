@@ -367,8 +367,8 @@
       "version": "7.0.1",
       "versionCode": "217",
       "note": [
-        "小米 17 同意协议后退出，重开仍退出。平板进入新闻首页后会退出。小米 12 导入 APK 并开启影子模式和原生代码一致性可进入首页，默认设置曾闪退。",
-        "Xiaomi 17 exited after consent and again on reopening. Pad exited after showing the news feed. Xiaomi 12 reached home with APK import and both switches on, but has crashed with default settings."
+        "小米 17 同意协议后退出，重开仍退出。平板进入新闻首页后会退出。小米 12 私有导入默认设置闪退。单开影子模式可进入新闻首页，同时开启原生代码一致性也通过。",
+        "Xiaomi 17 exited after consent and again on reopening. Pad exited after showing the news feed. On Xiaomi 12, APK import crashed with default settings. Shadow Mode alone worked, as did enabling both switches."
       ],
       "mi17": "unstable",
       "mi17Build": [
@@ -611,8 +611,8 @@
       "version": "3.9.9.9",
       "versionCode": "20260928",
       "note": [
-        "小米 17 首次同意后可选“暂不登录”进入书城，但完全关闭后连续 3 次重开均闪退。小米 12 可进书城，平板可进新手问卷。",
-        "Xiaomi 17 reached the bookstore as a guest after consent but crashed on all three cold starts. Xiaomi 12 reached the bookstore and Pad reached onboarding."
+        "小米 17 首次同意后可选“暂不登录”进入书城，但完全关闭后连续 3 次重开均闪退。小米 12 首启及三次冷启均到书城，平板可进新手问卷。",
+        "Xiaomi 17 reached the bookstore as a guest after consent but crashed on all three cold starts. Xiaomi 12 reached the bookstore on first use and all three cold starts. Pad reached onboarding."
       ],
       "mi17": "failed",
       "mi17Build": [
@@ -1028,8 +1028,8 @@
       "version": "9.40.1",
       "versionCode": "9401803",
       "note": [
-        "小米 17 首次同意后，发现页仍在加载时应用退出。重开后内容正常显示，下拉刷新后仍可使用。另两台启动通过。",
-        "On Xiaomi 17 the app exited while the Explore feed was loading after consent. On reopening, the feed loaded and stayed open after a refresh. Startup passed on the other two devices."
+        "小米 17 首次同意后，发现页仍在加载时应用退出。重开后内容正常显示，下拉刷新后仍可使用。小米 12 首启曾出现正文空白，重开和新版复测均有内容。平板启动通过。",
+        "On Xiaomi 17 the app exited while the Explore feed was loading after consent. Reopening and refreshing worked. On Xiaomi 12 the feed was blank once on first use. It loaded on reopening and on a later test. Pad passed startup."
       ],
       "testSetup": {
         "mi17": {
