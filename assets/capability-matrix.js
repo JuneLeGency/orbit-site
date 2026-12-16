@@ -20,7 +20,7 @@
       section.hidden = !shown;
       count += shown;
     });
-    counter.textContent = count + counter.dataset.unit;
+    counter.textContent = count + (count === 1 && counter.dataset.one || counter.dataset.unit);
     document.querySelector('#empty').hidden = Boolean(count);
   }
   search.addEventListener('input', update);
