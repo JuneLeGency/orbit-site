@@ -3930,12 +3930,24 @@
       "results": {
         "mi17": "unstable",
         "pad": "unstable",
-        "mi12": "unstable"
+        "mi12": "clone"
       },
       "note": [
-        "三台都能显示登录页，但停留一会儿会退出。",
-        "All three devices reach sign-in, then exit after a short wait."
-      ]
+        "小米 12 建议从本机已安装的同版钉钉创建分身。导入 APK 时可选「兼容启动」，首次加载约需一分钟。小米 17 和平板默认启动仍不稳定。",
+        "On Xiaomi 12, clone the same version installed on your phone. For an imported APK, choose Compatibility and allow about a minute to load. Default startup remains unstable on Xiaomi 17 and the Pad."
+      ],
+      "testSetup": {
+        "mi12": {
+          "source": "installed",
+          "shadowMode": true,
+          "nativeConsistency": "on"
+        }
+      },
+      "limits": {
+        "import": [
+          "mi12"
+        ]
+      }
     },
     {
       "package": "com.hpbr.bosszhipin",
@@ -3960,17 +3972,17 @@
       "categoryEn": "Shopping",
       "version": "12.30.0.0",
       "versionCode": "2134122884",
-      "alias": "",
+      "alias": "1688",
       "icon": "assets/icons/com.alibaba.wireless.png",
       "iconKind": "apk",
       "results": {
         "mi17": "exit",
         "pad": "exit",
-        "mi12": "exit"
+        "mi12": "pass"
       },
       "note": [
-        "三台完全关闭后再打开都会闪退。",
-        "On all three devices, the app exits when opened again after a full stop."
+        "小米 12 已可直接导入 APK，关闭后重开也能进入登录页。小米 17 和平板上次重开时闪退，待新版复测。",
+        "On Xiaomi 12, an imported APK now reaches sign-in even after a full restart. Xiaomi 17 and the Pad exited on restart in the last test."
       ]
     },
     {
@@ -4061,8 +4073,8 @@
         "mi12": "exit"
       },
       "note": [
-        "三台均有启动闪退，可能在隐私页出现前退出。",
-        "Startup can fail on all three devices, even before the privacy notice appears."
+        "小米 12 复测仍在同意隐私政策前退出。小米 17 和平板也有启动闪退。",
+        "On Xiaomi 12 the app still exits before you can accept the privacy notice. Startup crashes were also seen on Xiaomi 17 and the Pad."
       ]
     },
     {
@@ -4130,11 +4142,11 @@
       "results": {
         "mi17": "exit",
         "pad": "pass",
-        "mi12": "exit"
+        "mi12": "pass"
       },
       "note": [
-        "两台手机同意后会退出，平板复测能到登录页。",
-        "Both phones exit after consent. The Pad now reaches sign-in."
+        "小米 12 首次打开时点「跳过」即可进入登录页，平板也能进入登录页。小米 17 上次同意后退出。",
+        "On Xiaomi 12, tap Skip on the welcome screen to reach sign-in. The Pad also reaches sign-in. Xiaomi 17 exited after consent in the last test."
       ]
     },
     {
@@ -4416,11 +4428,11 @@
       "results": {
         "mi17": "unstable",
         "pad": "unstable",
-        "mi12": "exit"
+        "mi12": "unstable"
       },
       "note": [
-        "小米 12 同意后会退出。小米 17 和平板首次卡在启动页，重新打开可进首页。",
-        "Xiaomi 12 exits after consent. Xiaomi 17 and the Pad may need a second launch to reach home."
+        "三台首次打开都可能停在启动图。完全关闭分身再打开，实测可进入团购首页。",
+        "On all three devices, the first launch can stall on the splash screen. Closing the clone completely and reopening it brought up the deals page."
       ]
     },
     {
@@ -4584,7 +4596,7 @@
       }
     }
   ],
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "corpusCount": 243,
   "hostVersion": "4.0.0",
   "hostVersionCode": 400,

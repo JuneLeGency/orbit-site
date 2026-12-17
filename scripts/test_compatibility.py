@@ -122,6 +122,23 @@ class TestCompatibility(unittest.TestCase):
         self.assertEqual(c.latest(apps['com.yitong.mbank.psbc'])['pad'], 'anr')
         self.assertEqual(c.result_bucket(apps['com.ss.android.auto']), 'review')
 
+    def test_mi12_update_preserves_other_device_failures(self):
+        apps = {a['package']: a for a in c.DATA['apps']}
+        ali = apps['com.alibaba.wireless']
+        self.assertEqual(ali['alias'], '1688')
+        self.assertEqual(c.latest(ali), dict(mi12='pass', mi17='exit', pad='exit'))
+        self.assertEqual(c.issues(ali), {'exit': ['mi17', 'pad']})
+        ding = apps['com.alibaba.android.rimet']
+        self.assertEqual(c.latest(ding)['mi12'], 'clone')
+        self.assertEqual(c.issues(ding)['import'], ['mi12'])
+        self.assertEqual(c.latest(apps['com.tencent.wemeet.app']),
+                         dict(mi12='pass', mi17='exit', pad='pass'))
+        self.assertEqual(c.latest(apps['com.xhey.xcamera'])['mi12'], 'exit')
+
+        deals = apps['com.ss.android.ugc.lifeservices']
+        self.assertEqual(c.latest(deals)['mi12'], 'unstable')
+        self.assertNotIn('exit', c.issues(deals))
+
     def test_phone_chart(self):
         chart = c.CHART_ROWS
         self.assertEqual([r['rank'] for r in chart], list(range(1, 101)))
