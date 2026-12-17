@@ -3344,10 +3344,1248 @@
       },
       "mainScreen": "小米 17 和小米平板同意后关闭推广或偏好弹窗，进入书城首页。小米 12 同意后首次返回宿主，重开并关闭偏好引导后进入书城首页 后续小米 12 冷启动直接显示书城首页。",
       "mainScreenEn": "Xiaomi 17 and Pad reached the bookstore home after consent and dismissing optional prompts. Xiaomi 12 returned to the host on the first attempt, then reached the bookstore home after relaunch and dismissal of the preference prompt A later Xiaomi 12 cold start directly showed the bookstore home."
+    },
+    {
+      "package": "com.aliyun.tongyi",
+      "name": "千问",
+      "category": "效率办公",
+      "categoryEn": "Productivity",
+      "version": "7.8.7.3135",
+      "versionCode": "70807",
+      "alias": "千问（阿里AI助手）",
+      "icon": "assets/icons/com.aliyun.tongyi.png",
+      "iconKind": "store",
+      "results": {
+        "mi17": "pass",
+        "pad": "pass",
+        "mi12": "pass"
+      }
+    },
+    {
+      "package": "com.ss.android.ugc.livelite",
+      "name": "抖音商城",
+      "category": "时尚购物",
+      "categoryEn": "Shopping",
+      "version": "41.5.0",
+      "versionCode": "410501",
+      "alias": "",
+      "icon": "assets/icons/com.ss.android.ugc.livelite.png",
+      "iconKind": "store",
+      "results": {
+        "mi17": "pass",
+        "pad": "pass",
+        "mi12": "pass"
+      }
+    },
+    {
+      "package": "com.cat.readall",
+      "name": "悟空浏览器",
+      "category": "实用工具",
+      "categoryEn": "Utilities",
+      "version": "19.6.0",
+      "versionCode": "19600",
+      "alias": "",
+      "icon": "assets/icons/com.cat.readall.png",
+      "iconKind": "store",
+      "results": {
+        "mi17": "review",
+        "pad": "pass",
+        "mi12": "review"
+      },
+      "note": [
+        "平板能进入信息流。两台手机还需确认能否通过隐私页。",
+        "The Pad opens the feed. Both phones still need a check past consent."
+      ]
+    },
+    {
+      "package": "com.MobileTicket",
+      "name": "铁路12306",
+      "category": "旅行交通",
+      "categoryEn": "Travel",
+      "version": "5.9.6.8",
+      "versionCode": "280",
+      "alias": "",
+      "icon": "assets/icons/com.MobileTicket.png",
+      "iconKind": "store",
+      "results": {
+        "mi17": "review",
+        "pad": "pass",
+        "mi12": "pass"
+      },
+      "note": [
+        "小米 17 待确认。平板能进首页，部分内容未显示。",
+        "Xiaomi 17 needs a retest. Some home content is missing on the Pad."
+      ],
+      "limits": {
+        "content": [
+          "pad"
+        ]
+      }
+    },
+    {
+      "package": "com.lemon.lv",
+      "name": "剪映",
+      "category": "效率办公",
+      "categoryEn": "Productivity",
+      "version": "22.6.0",
+      "versionCode": "226001600",
+      "alias": "",
+      "icon": "assets/icons/com.lemon.lv.png",
+      "iconKind": "store",
+      "results": {
+        "mi17": "pass",
+        "pad": "pass",
+        "mi12": "pass"
+      }
+    },
+    {
+      "package": "com.baidu.homework",
+      "name": "作业帮",
+      "category": "学习教育",
+      "categoryEn": "Education",
+      "version": "14.57.0",
+      "versionCode": "2890",
+      "alias": "",
+      "icon": "assets/icons/com.baidu.homework.png",
+      "iconKind": "store",
+      "results": {
+        "mi17": "review",
+        "pad": "pass",
+        "mi12": "pass"
+      },
+      "note": [
+        "小米 17 停在年龄选择，另外两台可到登录页。",
+        "Xiaomi 17 reached age selection. The other devices reached sign-in."
+      ]
+    },
+    {
+      "package": "com.netease.cloudmusic",
+      "name": "网易云音乐",
+      "category": "影音视听",
+      "categoryEn": "Audio & video",
+      "version": "9.6.43",
+      "versionCode": "9006043",
+      "alias": "",
+      "icon": "assets/icons/com.netease.cloudmusic.png",
+      "iconKind": "store",
+      "results": {
+        "mi17": "exit",
+        "pad": "pass",
+        "mi12": "pass"
+      },
+      "note": [
+        "小米 17 同意后闪退。平板和小米 12 已能稳定进入登录页。",
+        "Xiaomi 17 exits after consent. The Pad and Xiaomi 12 reach sign-in."
+      ]
+    },
+    {
+      "package": "com.deepseek.chat",
+      "name": "DeepSeek",
+      "category": "效率办公",
+      "categoryEn": "Productivity",
+      "version": "2.10.3",
+      "versionCode": "307",
+      "alias": "",
+      "icon": "assets/icons/com.deepseek.chat.png",
+      "iconKind": "store",
+      "results": {
+        "mi17": "pass",
+        "pad": "pass",
+        "mi12": "pass"
+      }
+    },
+    {
+      "package": "com.ss.android.yumme.video",
+      "name": "抖音精选",
+      "category": "影音视听",
+      "categoryEn": "Audio & video",
+      "version": "41.6.0",
+      "versionCode": "410601",
+      "alias": "",
+      "icon": "assets/icons/com.ss.android.yumme.video.png",
+      "iconKind": "store",
+      "results": {
+        "mi17": "pass",
+        "pad": "pass",
+        "mi12": "pass"
+      }
+    },
+    {
+      "package": "com.kugou.android",
+      "name": "酷狗音乐",
+      "category": "影音视听",
+      "categoryEn": "Audio & video",
+      "version": "22.0.0",
+      "versionCode": "22009",
+      "alias": "",
+      "icon": "assets/icons/com.kugou.android.png",
+      "iconKind": "store",
+      "results": {
+        "mi17": "review",
+        "pad": "pass",
+        "mi12": "pass"
+      },
+      "note": [
+        "小米 17 还需完成引导，另外两台可到登录页。",
+        "Setup remains unverified on Xiaomi 17. Both other devices reach sign-in."
+      ]
+    },
+    {
+      "package": "com.sina.weibo",
+      "name": "微博",
+      "category": "新闻资讯",
+      "categoryEn": "News",
+      "version": "16.12.1",
+      "versionCode": "8311",
+      "alias": "微博（看热点资讯）",
+      "icon": "assets/icons/com.sina.weibo.png",
+      "iconKind": "store",
+      "results": {
+        "mi17": "pass",
+        "pad": "pass",
+        "mi12": "pass"
+      }
+    },
+    {
+      "package": "com.xt.retouch",
+      "name": "醒图",
+      "category": "效率办公",
+      "categoryEn": "Productivity",
+      "version": "16.5.0",
+      "versionCode": "165080",
+      "alias": "",
+      "icon": "assets/icons/com.xt.retouch.png",
+      "iconKind": "store",
+      "results": {
+        "mi17": "pass",
+        "pad": "pass",
+        "mi12": "pass"
+      }
+    },
+    {
+      "package": "cn.soulapp.android",
+      "name": "Soul",
+      "category": "聊天社交",
+      "categoryEn": "Social",
+      "version": "6.46.0",
+      "versionCode": "26120804",
+      "alias": "Soul（灵魂交友）",
+      "icon": "assets/icons/cn.soulapp.android.png",
+      "iconKind": "store",
+      "results": {
+        "mi17": "pass",
+        "pad": "pass",
+        "mi12": "pass"
+      }
+    },
+    {
+      "package": "com.taobao.taobao",
+      "name": "淘宝",
+      "category": "时尚购物",
+      "categoryEn": "Shopping",
+      "version": "10.70.10",
+      "versionCode": "871",
+      "alias": "",
+      "icon": "assets/icons/com.taobao.taobao.png",
+      "iconKind": "store",
+      "results": {
+        "mi17": "pass",
+        "pad": "pass",
+        "mi12": "pass"
+      }
+    },
+    {
+      "package": "com.tencent.qqmusic",
+      "name": "QQ音乐",
+      "category": "影音视听",
+      "categoryEn": "Audio & video",
+      "version": "21.0.6.8",
+      "versionCode": "7808",
+      "alias": "",
+      "icon": "assets/icons/com.tencent.qqmusic.png",
+      "iconKind": "store",
+      "results": {
+        "mi17": "review",
+        "pad": "pass",
+        "mi12": "pass"
+      },
+      "note": [
+        "小米 17 待确认，另外两台已能进入音乐首页。",
+        "The music feed opens on both tested devices. Xiaomi 17 needs a retest."
+      ]
+    },
+    {
+      "package": "com.autonavi.minimap",
+      "name": "高德地图",
+      "category": "旅行交通",
+      "categoryEn": "Travel",
+      "version": "17.06.0.2020",
+      "versionCode": "170600",
+      "alias": "高德地图（高德打车）",
+      "icon": "assets/icons/com.autonavi.minimap.png",
+      "iconKind": "store",
+      "results": {
+        "mi17": "pass",
+        "pad": "pass",
+        "mi12": "pass"
+      }
+    },
+    {
+      "package": "com.greenpoint.android.mc10086.activity",
+      "name": "中国移动",
+      "category": "居家生活",
+      "categoryEn": "Lifestyle",
+      "version": "12.5.9",
+      "versionCode": "125902",
+      "alias": "",
+      "icon": "assets/icons/com.greenpoint.android.mc10086.activity.png",
+      "iconKind": "store",
+      "results": {
+        "mi17": "review",
+        "pad": "pass",
+        "mi12": "warning"
+      },
+      "note": [
+        "小米 12 显示多开提醒，无法继续。平板能进首页，小米 17 待确认。",
+        "A multiple-instance warning blocks Xiaomi 12. The Pad reaches home. Xiaomi 17 needs a retest."
+      ]
+    },
+    {
+      "package": "com.xunlei.downloadprovider",
+      "name": "迅雷",
+      "category": "实用工具",
+      "categoryEn": "Utilities",
+      "version": "25.3.50.336",
+      "versionCode": "18336",
+      "alias": "",
+      "icon": "assets/icons/com.xunlei.downloadprovider.png",
+      "iconKind": "store",
+      "results": {
+        "mi17": "exit",
+        "pad": "exit",
+        "mi12": "unstable"
+      },
+      "note": [
+        "小米 17 和平板同意后闪退。小米 12 能进首页，但有时后台会退出。",
+        "Xiaomi 17 and the Pad exit after consent. Xiaomi 12 opens home but a background process can stop."
+      ],
+      "limits": {
+        "background": [
+          "mi12"
+        ]
+      }
+    },
+    {
+      "package": "com.tencent.qqlive",
+      "name": "腾讯视频",
+      "category": "影音视听",
+      "categoryEn": "Audio & video",
+      "version": "9.05.05.32663",
+      "versionCode": "32663",
+      "alias": "",
+      "icon": "assets/icons/com.tencent.qqlive.png",
+      "iconKind": "store",
+      "results": {
+        "mi17": "pass",
+        "pad": "pass",
+        "mi12": "pass"
+      }
+    },
+    {
+      "package": "com.ct.client",
+      "name": "中国电信",
+      "category": "居家生活",
+      "categoryEn": "Lifestyle",
+      "version": "13.1.0",
+      "versionCode": "13100",
+      "alias": "",
+      "icon": "assets/icons/com.ct.client.png",
+      "iconKind": "store",
+      "results": {
+        "mi17": "review",
+        "pad": "pass",
+        "mi12": "pass"
+      },
+      "note": [
+        "平板和小米 12 能进首页。小米 12 的消息推送仍需确认。",
+        "Home opens on the Pad and Xiaomi 12. Push delivery on Xiaomi 12 needs checking."
+      ],
+      "limits": {
+        "background": [
+          "mi12"
+        ]
+      }
+    },
+    {
+      "package": "com.aitutor.hippo",
+      "name": "豆包爱学",
+      "category": "学习教育",
+      "categoryEn": "Education",
+      "version": "5.6.1",
+      "versionCode": "50601",
+      "alias": "",
+      "icon": "assets/icons/com.aitutor.hippo.png",
+      "iconKind": "store",
+      "results": {
+        "mi17": "review",
+        "pad": "pass",
+        "mi12": "pass"
+      },
+      "note": [
+        "小米 17 停在年龄选择。另两台可到登录页，部分内容需重试。",
+        "Xiaomi 17 reached age selection. The other devices reach sign-in, but some content needs a retry."
+      ]
+    },
+    {
+      "package": "com.baidu.netdisk",
+      "name": "百度网盘",
+      "category": "效率办公",
+      "categoryEn": "Productivity",
+      "version": "13.39.2",
+      "versionCode": "4296",
+      "alias": "",
+      "icon": "assets/icons/com.baidu.netdisk.png",
+      "iconKind": "store",
+      "results": {
+        "mi17": "pass",
+        "pad": "pass",
+        "mi12": "pass"
+      },
+      "note": [
+        "三台均可进入。小米 12 首次打开仍可能稍慢。",
+        "All three devices open the app. The first launch on Xiaomi 12 may be slow."
+      ],
+      "limits": {
+        "slow": [
+          "mi12"
+        ]
+      }
+    },
+    {
+      "package": "com.unionpay",
+      "name": "云闪付",
+      "category": "金融理财",
+      "categoryEn": "Finance",
+      "version": "10.4.0",
+      "versionCode": "4670",
+      "alias": "",
+      "icon": "assets/icons/com.unionpay.png",
+      "iconKind": "store",
+      "results": {
+        "mi17": "pass",
+        "pad": "pass",
+        "mi12": "pass"
+      }
+    },
+    {
+      "package": "com.shizhuang.duapp",
+      "name": "得物",
+      "category": "时尚购物",
+      "categoryEn": "Shopping",
+      "version": "6.6.0",
+      "versionCode": "1180",
+      "alias": "",
+      "icon": "assets/icons/com.shizhuang.duapp.png",
+      "iconKind": "store",
+      "results": {
+        "mi17": "pass",
+        "pad": "pass",
+        "mi12": "pass"
+      }
+    },
+    {
+      "package": "cn.gov.tax.its",
+      "name": "个人所得税",
+      "category": "金融理财",
+      "categoryEn": "Finance",
+      "version": "2.3.7",
+      "versionCode": "20307",
+      "alias": "",
+      "icon": "assets/icons/cn.gov.tax.its.png",
+      "iconKind": "store",
+      "results": {
+        "mi17": "stuck",
+        "pad": "stuck",
+        "mi12": "stuck"
+      },
+      "note": [
+        "三台都停在启动画面，未进入首页。",
+        "All three devices stay on the splash screen."
+      ]
+    },
+    {
+      "package": "com.kwai.videoeditor",
+      "name": "快影",
+      "category": "效率办公",
+      "categoryEn": "Productivity",
+      "version": "8.28.0.828002",
+      "versionCode": "828002",
+      "alias": "",
+      "icon": "assets/icons/com.kwai.videoeditor.png",
+      "iconKind": "store",
+      "results": {
+        "mi17": "pass",
+        "pad": "pass",
+        "mi12": "pass"
+      }
+    },
+    {
+      "package": "com.kwai.hisense",
+      "name": "回森",
+      "category": "影音视听",
+      "categoryEn": "Audio & video",
+      "version": "3.175.0.351631",
+      "versionCode": "351631",
+      "alias": "",
+      "icon": "assets/icons/com.kwai.hisense.png",
+      "iconKind": "store",
+      "results": {
+        "mi17": "pass",
+        "pad": "pass",
+        "mi12": "pass"
+      }
+    },
+    {
+      "package": "com.tmri.app.main",
+      "name": "交管12123",
+      "category": "旅行交通",
+      "categoryEn": "Travel",
+      "version": "3.6.1",
+      "versionCode": "30601",
+      "alias": "",
+      "icon": "assets/icons/com.tmri.app.main.png",
+      "iconKind": "store",
+      "results": {
+        "mi17": "pass",
+        "pad": "pass",
+        "mi12": "pass"
+      }
+    },
+    {
+      "package": "com.wuba.zhuanzhuan",
+      "name": "转转",
+      "category": "时尚购物",
+      "categoryEn": "Shopping",
+      "version": "12.22.15",
+      "versionCode": "12022015",
+      "alias": "",
+      "icon": "assets/icons/com.wuba.zhuanzhuan.png",
+      "iconKind": "store",
+      "results": {
+        "mi17": "review",
+        "pad": "pass",
+        "mi12": "pass"
+      },
+      "note": [
+        "小米 17 待确认，另两台可进入首页。",
+        "Both other devices reach home. Xiaomi 17 needs a retest."
+      ]
+    },
+    {
+      "package": "com.microsoft.emmx",
+      "name": "Edge",
+      "category": "实用工具",
+      "categoryEn": "Utilities",
+      "version": "158.0.4370.61",
+      "versionCode": "437006105",
+      "alias": "",
+      "icon": "assets/icons/com.microsoft.emmx.png",
+      "iconKind": "store",
+      "results": {
+        "mi17": "review",
+        "pad": "stuck",
+        "mi12": "exit"
+      },
+      "note": [
+        "小米 12 返回桌面，平板停在启动画面。小米 17 仍需复测。",
+        "Xiaomi 12 returns to the launcher. The Pad stays on the splash screen. Xiaomi 17 needs a retest."
+      ]
+    },
+    {
+      "package": "com.qiyi.video",
+      "name": "爱奇艺",
+      "category": "影音视听",
+      "categoryEn": "Audio & video",
+      "version": "17.12.0",
+      "versionCode": "800171250",
+      "alias": "",
+      "icon": "assets/icons/com.qiyi.video.png",
+      "iconKind": "store",
+      "results": {
+        "mi17": "pass",
+        "pad": "pass",
+        "mi12": "pass"
+      }
+    },
+    {
+      "package": "com.alibaba.android.rimet",
+      "name": "钉钉",
+      "category": "效率办公",
+      "categoryEn": "Productivity",
+      "version": "9.0.17",
+      "versionCode": "1288",
+      "alias": "",
+      "icon": "assets/icons/com.alibaba.android.rimet.png",
+      "iconKind": "store",
+      "results": {
+        "mi17": "unstable",
+        "pad": "unstable",
+        "mi12": "unstable"
+      },
+      "note": [
+        "三台都能显示登录页，但停留一会儿会退出。",
+        "All three devices reach sign-in, then exit after a short wait."
+      ]
+    },
+    {
+      "package": "com.hpbr.bosszhipin",
+      "name": "BOSS直聘",
+      "category": "效率办公",
+      "categoryEn": "Productivity",
+      "version": "14.220",
+      "versionCode": "1422010",
+      "alias": "",
+      "icon": "assets/icons/com.hpbr.bosszhipin.png",
+      "iconKind": "store",
+      "results": {
+        "mi17": "pass",
+        "pad": "pass",
+        "mi12": "pass"
+      }
+    },
+    {
+      "package": "com.alibaba.wireless",
+      "name": "阿里巴巴",
+      "category": "时尚购物",
+      "categoryEn": "Shopping",
+      "version": "12.30.0.0",
+      "versionCode": "2134122884",
+      "alias": "",
+      "icon": "assets/icons/com.alibaba.wireless.png",
+      "iconKind": "apk",
+      "results": {
+        "mi17": "exit",
+        "pad": "exit",
+        "mi12": "exit"
+      },
+      "note": [
+        "三台完全关闭后再打开都会闪退。",
+        "On all three devices, the app exits when opened again after a full stop."
+      ]
+    },
+    {
+      "package": "com.antgroup.leopard.android",
+      "name": "灵光",
+      "category": "效率办公",
+      "categoryEn": "Productivity",
+      "version": "2.2.80.8000",
+      "versionCode": "103781",
+      "alias": "",
+      "icon": "assets/icons/com.antgroup.leopard.android.png",
+      "iconKind": "apk",
+      "results": {
+        "mi17": "pass",
+        "pad": "pass",
+        "mi12": "pass"
+      }
+    },
+    {
+      "package": "com.ss.android.auto",
+      "name": "懂车帝",
+      "category": "居家生活",
+      "categoryEn": "Lifestyle",
+      "version": "9.3.6",
+      "versionCode": "936",
+      "alias": "",
+      "icon": "assets/icons/com.ss.android.auto.png",
+      "iconKind": "apk",
+      "results": {
+        "mi17": "review",
+        "pad": "pass",
+        "mi12": "pass"
+      },
+      "note": [
+        "平板和小米 12 已能进入推荐页，小米 17 待确认。",
+        "The Pad and Xiaomi 12 open the feed. Xiaomi 17 needs a retest."
+      ]
+    },
+    {
+      "package": "com.dianping.v1",
+      "name": "大众点评",
+      "category": "居家生活",
+      "categoryEn": "Lifestyle",
+      "version": "11.77.3",
+      "versionCode": "11077003",
+      "alias": "",
+      "icon": "assets/icons/com.dianping.v1.png",
+      "iconKind": "store",
+      "results": {
+        "mi17": "pass",
+        "pad": "pass",
+        "mi12": "pass"
+      }
+    },
+    {
+      "package": "com.ximalaya.ting.android",
+      "name": "喜马拉雅",
+      "category": "影音视听",
+      "categoryEn": "Audio & video",
+      "version": "9.5.38.3",
+      "versionCode": "10829",
+      "alias": "喜马拉雅（听书听播客看漫剧）",
+      "icon": "assets/icons/com.ximalaya.ting.android.png",
+      "iconKind": "store",
+      "results": {
+        "mi17": "review",
+        "pad": "exit",
+        "mi12": "pass"
+      },
+      "note": [
+        "平板重新打开时会退出。小米 12 已能稳定进入首页，小米 17 待确认。",
+        "Reopening fails on the Pad. Xiaomi 12 now reaches home. Xiaomi 17 needs a retest."
+      ]
+    },
+    {
+      "package": "com.xhey.xcamera",
+      "name": "今日水印相机",
+      "category": "实用工具",
+      "categoryEn": "Utilities",
+      "version": "v3.0.510.4",
+      "versionCode": "30051004",
+      "alias": "",
+      "icon": "assets/icons/com.xhey.xcamera.png",
+      "iconKind": "store",
+      "results": {
+        "mi17": "exit",
+        "pad": "exit",
+        "mi12": "exit"
+      },
+      "note": [
+        "三台均有启动闪退，可能在隐私页出现前退出。",
+        "Startup can fail on all three devices, even before the privacy notice appears."
+      ]
+    },
+    {
+      "package": "com.mt.mtxx.mtxx",
+      "name": "美图秀秀",
+      "category": "效率办公",
+      "categoryEn": "Productivity",
+      "version": "12.26.0",
+      "versionCode": "122600",
+      "alias": "",
+      "icon": "assets/icons/com.mt.mtxx.mtxx.png",
+      "iconKind": "store",
+      "results": {
+        "mi17": "pass",
+        "pad": "pass",
+        "mi12": "pass"
+      }
+    },
+    {
+      "package": "com.ss.android.article.video",
+      "name": "西瓜视频",
+      "category": "影音视听",
+      "categoryEn": "Audio & video",
+      "version": "10.9.0",
+      "versionCode": "1090",
+      "alias": "",
+      "icon": "assets/icons/com.ss.android.article.video.png",
+      "iconKind": "store",
+      "results": {
+        "mi17": "exit",
+        "pad": "pass",
+        "mi12": "review"
+      },
+      "note": [
+        "小米 17 同意后闪退，平板已能进入视频首页，小米 12 待确认。",
+        "Xiaomi 17 exits after consent. The Pad opens the video feed. Xiaomi 12 needs a retest."
+      ]
+    },
+    {
+      "package": "my.maya.android",
+      "name": "多闪",
+      "category": "聊天社交",
+      "categoryEn": "Social",
+      "version": "41.6.0",
+      "versionCode": "410601",
+      "alias": "",
+      "icon": "assets/icons/my.maya.android.png",
+      "iconKind": "store",
+      "results": {
+        "mi17": "pass",
+        "pad": "pass",
+        "mi12": "pass"
+      }
+    },
+    {
+      "package": "com.tencent.wemeet.app",
+      "name": "腾讯会议",
+      "category": "效率办公",
+      "categoryEn": "Productivity",
+      "version": "3.50.0.449",
+      "versionCode": "2024141723",
+      "alias": "",
+      "icon": "assets/icons/com.tencent.wemeet.app.png",
+      "iconKind": "store",
+      "results": {
+        "mi17": "exit",
+        "pad": "pass",
+        "mi12": "exit"
+      },
+      "note": [
+        "两台手机同意后会退出，平板复测能到登录页。",
+        "Both phones exit after consent. The Pad now reaches sign-in."
+      ]
+    },
+    {
+      "package": "com.shoujiduoduo.ringtone",
+      "name": "铃声多多",
+      "category": "影音视听",
+      "categoryEn": "Audio & video",
+      "version": "8.10.57.0",
+      "versionCode": "60810570",
+      "alias": "",
+      "icon": "assets/icons/com.shoujiduoduo.ringtone.png",
+      "iconKind": "store",
+      "results": {
+        "mi17": "pass",
+        "pad": "pass",
+        "mi12": "pass"
+      }
+    },
+    {
+      "package": "com.kuaiduizuoye.scan",
+      "name": "快对AI",
+      "category": "学习教育",
+      "categoryEn": "Education",
+      "version": "7.13.2",
+      "versionCode": "1910",
+      "alias": "",
+      "icon": "assets/icons/com.kuaiduizuoye.scan.png",
+      "iconKind": "store",
+      "results": {
+        "mi17": "review",
+        "pad": "pass",
+        "mi12": "pass"
+      },
+      "note": [
+        "小米 17 待确认，另两台能到身份问卷和首页。",
+        "The other devices reached the questionnaire and later home. Xiaomi 17 needs a retest."
+      ]
+    },
+    {
+      "package": "com.ss.android.article.lite",
+      "name": "今日头条极速版",
+      "category": "新闻资讯",
+      "categoryEn": "News",
+      "version": "19.6.0.0",
+      "versionCode": "19600",
+      "alias": "",
+      "icon": "assets/icons/com.ss.android.article.lite.png",
+      "iconKind": "store",
+      "results": {
+        "mi17": "exit",
+        "pad": "pass",
+        "mi12": "pass"
+      },
+      "note": [
+        "小米 17 同意后闪退，平板和小米 12 已能稳定进入首页。",
+        "Xiaomi 17 exits after consent. The Pad and Xiaomi 12 now reach home."
+      ]
+    },
+    {
+      "package": "com.tencent.transfer",
+      "name": "换机助手",
+      "category": "实用工具",
+      "categoryEn": "Utilities",
+      "version": "1.5.56",
+      "versionCode": "1292",
+      "alias": "",
+      "icon": "assets/icons/com.tencent.transfer.png",
+      "iconKind": "store",
+      "results": {
+        "mi17": "pass",
+        "pad": "pass",
+        "mi12": "pass"
+      }
+    },
+    {
+      "package": "com.snda.wifilocating",
+      "name": "WiFi万能钥匙",
+      "category": "实用工具",
+      "categoryEn": "Utilities",
+      "version": "5.2.61",
+      "versionCode": "261211",
+      "alias": "",
+      "icon": "assets/icons/com.snda.wifilocating.png",
+      "iconKind": "store",
+      "results": {
+        "mi17": "review",
+        "pad": "pass",
+        "mi12": "pass"
+      },
+      "note": [
+        "平板和小米 12 能进首页，后台运行仍需确认。",
+        "Home opens on the Pad and Xiaomi 12. Background operation still needs checking."
+      ],
+      "limits": {
+        "background": [
+          "mi12",
+          "pad"
+        ]
+      }
+    },
+    {
+      "package": "com.parallel.odyssey",
+      "name": "猫箱",
+      "category": "聊天社交",
+      "categoryEn": "Social",
+      "version": "2.39.0",
+      "versionCode": "2390050",
+      "alias": "",
+      "icon": "assets/icons/com.parallel.odyssey.png",
+      "iconKind": "store",
+      "results": {
+        "mi17": "pass",
+        "pad": "pass",
+        "mi12": "pass"
+      }
+    },
+    {
+      "package": "com.sinovatech.unicom.ui",
+      "name": "中国联通",
+      "category": "居家生活",
+      "categoryEn": "Lifestyle",
+      "version": "13.3",
+      "versionCode": "198",
+      "alias": "",
+      "icon": "assets/icons/com.sinovatech.unicom.ui.png",
+      "iconKind": "store",
+      "results": {
+        "mi17": "review",
+        "pad": "pass",
+        "mi12": "pass"
+      },
+      "note": [
+        "小米 17 待确认，另两台可查看首页和资费入口。",
+        "The other devices show home and plan options. Xiaomi 17 needs a retest."
+      ]
+    },
+    {
+      "package": "com.vivo.easyshare",
+      "name": "互传",
+      "category": "实用工具",
+      "categoryEn": "Utilities",
+      "version": "7.4.2.14",
+      "versionCode": "9402027",
+      "alias": "",
+      "icon": "assets/icons/com.vivo.easyshare.png",
+      "iconKind": "store",
+      "results": {
+        "mi17": "review",
+        "pad": "pass",
+        "mi12": "pass"
+      },
+      "note": [
+        "小米 17 待确认。小米 12 已进首页，尚未验证重开。",
+        "Xiaomi 17 needs a retest. Xiaomi 12 reached home, but reopening remains unverified."
+      ]
+    },
+    {
+      "package": "com.baidu.BaiduMap",
+      "name": "百度地图",
+      "category": "旅行交通",
+      "categoryEn": "Travel",
+      "version": "22.3.0",
+      "versionCode": "1680",
+      "alias": "百度地图（AI出行智能体）",
+      "icon": "assets/icons/com.baidu.BaiduMap.png",
+      "iconKind": "store",
+      "results": {
+        "mi17": "pass",
+        "pad": "pass",
+        "mi12": "pass"
+      }
+    },
+    {
+      "package": "com.zidongdianji",
+      "name": "自动点击器",
+      "category": "实用工具",
+      "categoryEn": "Utilities",
+      "version": "2.1.13.7",
+      "versionCode": "62",
+      "alias": "",
+      "icon": "assets/icons/com.zidongdianji.png",
+      "iconKind": "store",
+      "results": {
+        "mi17": "pass",
+        "pad": "pass",
+        "mi12": "pass"
+      }
+    },
+    {
+      "package": "net.huanci.hsjpro",
+      "name": "画世界Pro",
+      "category": "效率办公",
+      "categoryEn": "Productivity",
+      "version": "3.5.0",
+      "versionCode": "329",
+      "alias": "",
+      "icon": "assets/icons/net.huanci.hsjpro.png",
+      "iconKind": "store",
+      "results": {
+        "mi17": "pass",
+        "pad": "pass",
+        "mi12": "pass"
+      }
+    },
+    {
+      "package": "com.tencent.hunyuan.app.chat",
+      "name": "元宝",
+      "category": "效率办公",
+      "categoryEn": "Productivity",
+      "version": "2.97.0",
+      "versionCode": "70268161",
+      "alias": "元宝（腾讯旗下AI助手）",
+      "icon": "assets/icons/com.tencent.hunyuan.app.chat.png",
+      "iconKind": "store",
+      "results": {
+        "mi17": "pass",
+        "pad": "pass",
+        "mi12": "pass"
+      }
+    },
+    {
+      "package": "com.xingye.app",
+      "name": "星野",
+      "category": "聊天社交",
+      "categoryEn": "Social",
+      "version": "2.65.209",
+      "versionCode": "2650209",
+      "alias": "星野（所建皆你所AI）",
+      "icon": "assets/icons/com.xingye.app.png",
+      "iconKind": "store",
+      "results": {
+        "mi17": "pass",
+        "pad": "pass",
+        "mi12": "pass"
+      }
+    },
+    {
+      "package": "com.youku.phone",
+      "name": "优酷视频",
+      "category": "影音视听",
+      "categoryEn": "Audio & video",
+      "version": "11.2.28",
+      "versionCode": "936",
+      "alias": "",
+      "icon": "assets/icons/com.youku.phone.png",
+      "iconKind": "store",
+      "results": {
+        "mi17": "exit",
+        "pad": "exit",
+        "mi12": "clone"
+      },
+      "note": [
+        "小米 12 请先安装同版优酷，再从已安装应用双开。直接导入 APK 会退出。另两台尚未通过。",
+        "On Xiaomi 12, install the same version first and clone it from installed apps. Direct APK import exits. The other devices have not passed."
+      ],
+      "testSetup": {
+        "mi12": {
+          "source": "installed",
+          "shadowMode": true,
+          "nativeConsistency": "on"
+        }
+      },
+      "limits": {
+        "import": [
+          "mi12"
+        ]
+      }
+    },
+    {
+      "package": "com.ss.android.ugc.lifeservices",
+      "name": "抖省省",
+      "category": "居家生活",
+      "categoryEn": "Lifestyle",
+      "version": "38.4.1",
+      "versionCode": "380402",
+      "alias": "",
+      "icon": "assets/icons/com.ss.android.ugc.lifeservices.png",
+      "iconKind": "store",
+      "results": {
+        "mi17": "unstable",
+        "pad": "unstable",
+        "mi12": "exit"
+      },
+      "note": [
+        "小米 12 同意后会退出。小米 17 和平板首次卡在启动页，重新打开可进首页。",
+        "Xiaomi 12 exits after consent. Xiaomi 17 and the Pad may need a second launch to reach home."
+      ]
+    },
+    {
+      "package": "com.yitong.mbank.psbc",
+      "name": "邮储银行",
+      "category": "金融理财",
+      "categoryEn": "Finance",
+      "version": "12.0.1",
+      "versionCode": "215",
+      "alias": "",
+      "icon": "assets/icons/com.yitong.mbank.psbc.png",
+      "iconKind": "store",
+      "results": {
+        "mi17": "review",
+        "pad": "anr",
+        "mi12": "pass"
+      },
+      "note": [
+        "平板重新打开时无响应。小米 12 能进首页，小米 17 待确认。",
+        "The Pad stops responding on reopening. Xiaomi 12 reaches home. Xiaomi 17 needs a retest."
+      ]
+    },
+    {
+      "package": "com.fvcorp.android.aijiasuclient",
+      "name": "爱加速",
+      "category": "实用工具",
+      "categoryEn": "Utilities",
+      "version": "4.12.2.0",
+      "versionCode": "134",
+      "alias": "",
+      "icon": "assets/icons/com.fvcorp.android.aijiasuclient.png",
+      "iconKind": "store",
+      "results": {
+        "mi17": "pass",
+        "pad": "pass",
+        "mi12": "pass"
+      }
+    },
+    {
+      "package": "com.dewmobile.kuaiya",
+      "name": "快牙",
+      "category": "实用工具",
+      "categoryEn": "Utilities",
+      "version": "6.7.5 (CN)",
+      "versionCode": "515",
+      "alias": "",
+      "icon": "assets/icons/com.dewmobile.kuaiya.png",
+      "iconKind": "store",
+      "results": {
+        "mi17": "pass",
+        "pad": "pass",
+        "mi12": "pass"
+      }
+    },
+    {
+      "package": "com.aurora.xiaohe.aidoctor",
+      "name": "小荷AI医生",
+      "category": "医疗健康",
+      "categoryEn": "Health",
+      "version": "4.7.0",
+      "versionCode": "407080",
+      "alias": "",
+      "icon": "assets/icons/com.aurora.xiaohe.aidoctor.png",
+      "iconKind": "apk",
+      "results": {
+        "mi17": "review",
+        "pad": "pass",
+        "mi12": "pass"
+      },
+      "note": [
+        "小米 17 待确认，另两台可到手机号登录页。",
+        "The other devices reach phone sign-in. Xiaomi 17 needs a retest."
+      ]
+    },
+    {
+      "package": "com.duolingo",
+      "name": "多邻国",
+      "category": "学习教育",
+      "categoryEn": "Education",
+      "version": "6.108.3-china",
+      "versionCode": "2514",
+      "alias": "",
+      "icon": "assets/icons/com.duolingo.png",
+      "iconKind": "apk",
+      "results": {
+        "mi17": "pass",
+        "pad": "pass",
+        "mi12": "pass"
+      }
+    },
+    {
+      "package": "cn.xuexi.android",
+      "name": "学习强国",
+      "category": "学习教育",
+      "categoryEn": "Education",
+      "version": "2.75.0",
+      "versionCode": "27503",
+      "alias": "",
+      "icon": "assets/icons/cn.xuexi.android.png",
+      "iconKind": "apk",
+      "results": {
+        "mi17": "pass",
+        "pad": "pass",
+        "mi12": "pass"
+      }
+    },
+    {
+      "package": "com.umetrip.android.msky.app",
+      "name": "航旅纵横",
+      "category": "旅行交通",
+      "categoryEn": "Travel",
+      "version": "8.7.0",
+      "versionCode": "704",
+      "alias": "",
+      "icon": "assets/icons/com.umetrip.android.msky.app.png",
+      "iconKind": "apk",
+      "results": {
+        "mi17": "exit",
+        "pad": "exit",
+        "mi12": "exit"
+      },
+      "note": [
+        "两台手机启动时会退出。平板即使从已安装应用双开，重开时仍会退出。",
+        "Both phones exit at startup. The Pad exits on reopening, even with an installed clone."
+      ]
+    },
+    {
+      "package": "com.htinns",
+      "name": "华住会",
+      "category": "旅行交通",
+      "categoryEn": "Travel",
+      "version": "9.50.0",
+      "versionCode": "10095000",
+      "alias": "",
+      "icon": "assets/icons/com.htinns.png",
+      "iconKind": "apk",
+      "results": {
+        "mi17": "review",
+        "pad": "pass",
+        "mi12": "pass"
+      },
+      "note": [
+        "小米 17 待确认，另两台可进入订房首页。",
+        "Both other devices open the booking page. Xiaomi 17 needs a retest."
+      ]
+    },
+    {
+      "package": "com.bytedance.dreamina",
+      "name": "即梦AI",
+      "category": "效率办公",
+      "categoryEn": "Productivity",
+      "version": "2.4.6",
+      "versionCode": "2461600",
+      "alias": "",
+      "icon": "assets/icons/com.bytedance.dreamina.png",
+      "iconKind": "apk",
+      "results": {
+        "mi17": "pass",
+        "pad": "pass",
+        "mi12": "pass"
+      }
     }
   ],
-  "date": "2026-12-05",
-  "corpusCount": 176,
+  "date": "2026-12-17",
+  "corpusCount": 243,
   "hostVersion": "4.0.0",
   "hostVersionCode": 400,
   "devices": {

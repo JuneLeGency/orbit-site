@@ -61,7 +61,7 @@
   function renderChart() {
     const query = searchChart.value.trim().toLocaleLowerCase();
     const matches = chartRows.filter(row =>
-      (group === 'all' || row.dataset.group === group) &&
+      (group === 'all' || row.dataset.group === group || row.dataset.result === group) &&
       row.dataset.search.toLocaleLowerCase().includes(query));
     const visible = new Set(matches.slice(0, chartLimit));
     chartRows.forEach(row => { row.hidden = !visible.has(row); });
@@ -97,7 +97,6 @@
 
   const topics = [...document.querySelectorAll('.issue-filters [data-topic]')];
   const sections = [...document.querySelectorAll('.issue-section')];
-  const showLimits = document.getElementById('issue-expand');
   const limitPreview = 5;
 
   function filterIssues(topic) {
@@ -107,12 +106,13 @@
     }
     let onlyPassed = true;
     for (const section of sections) {
+      const expandIssues = section.querySelector('[data-issue-expand]');
       const limited = section.id === 'issues-stable';
       let total = 0;
       for (const row of section.querySelectorAll('li[data-topics]')) {
         const matches = topic === 'all' || row.dataset.topics.split(' ').includes(topic);
         if (matches) total++;
-        row.hidden = !matches || (limited && topic === 'all' && total > limitPreview);
+        row.hidden = !matches || (expandIssues && topic === 'all' && total > limitPreview);
         for (const label of row.querySelectorAll('[data-limit]')) {
           label.hidden = topic !== 'all' && label.dataset.limit !== topic;
         }
@@ -120,16 +120,19 @@
       section.hidden = total === 0;
       if (total && !limited) onlyPassed = false;
       section.querySelector('h3 b').textContent = total;
-      if (limited) showLimits.hidden = topic !== 'all' || total <= limitPreview;
+      if (expandIssues) expandIssues.hidden = topic !== 'all' || total <= limitPreview;
     }
     document.getElementById('issue-no-failures').hidden = !onlyPassed || topic === 'all';
   }
 
-  showLimits?.addEventListener('click', () => {
-    const rest = [...document.querySelectorAll('#issues-stable li[hidden]')];
-    rest.forEach(row => { row.hidden = false; });
-    showLimits.hidden = true;
-    rest[0]?.querySelector('a').focus();
+  sections.forEach(section => {
+    const button = section.querySelector('[data-issue-expand]');
+    button?.addEventListener('click', () => {
+      const rest = [...section.querySelectorAll('li[hidden]')];
+      rest.forEach(row => { row.hidden = false; });
+      button.hidden = true;
+      rest[0]?.querySelector('a').focus();
+    });
   });
 
   function revealHash() {
@@ -141,7 +144,13 @@
       document.querySelector('.issue-filters').scrollIntoView({block: 'start'});
       return;
     }
-    if (!id || id === 'startup-retest') filterIssues('all');
+    if (!id || id === 'startup-retest' || target?.matches('.issue-section')) filterIssues('all');
+    if (target?.matches('.issue-section')) {
+      target.querySelectorAll('li[hidden]').forEach(row => { row.hidden = false; });
+      const button = target.querySelector('[data-issue-expand]');
+      if (button) button.hidden = true;
+      target.scrollIntoView({block: 'start'});
+    }
     if (target?.matches('details')) target.open = true;
     if (!target?.matches('.result-card, .extra-record')) return;
     search.value = '';

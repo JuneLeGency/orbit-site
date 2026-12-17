@@ -209,3 +209,20 @@
   .chart-filters { display: grid; grid-template-columns: 1fr 1fr; width: 100%; }
   .chart-filters button { min-height: 40px; padding: 6px 4px; }
 }
+
+/* Links to the current device results */
+.results-totals .result-summary { display: flex; flex-wrap: wrap; gap: 8px; }
+.results-totals .result-summary a { padding: 7px 12px; font-size: .86rem; text-decoration: none; }
+.results-totals .result-summary a:hover { text-decoration: underline; }
+.results-totals .result-summary .result-fail { color: #ffb4b5; }
+.results-totals .result-summary .result-review { color: #f4d08a; }
+.compat-results .update-note { margin: -12px 0 36px; line-height: 1.65; font-size: .94rem; }
+.compat-results .issue-section { scroll-margin-top: 108px; }
+.compat-results .issue-devices { gap: 5px; }
+@media (max-width: 540px) {
+  .compat-results .results-links { font-size: .86rem; }
+  .compat-results .results-totals { padding: 16px; }
+  .compat-results .results-intro { margin-top: 12px; }
+}
+.compat-results .results-totals strong { color: #a5e7b7; }
+.compat-results .results-links { align-self: center; }

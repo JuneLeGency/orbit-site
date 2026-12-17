@@ -95,6 +95,33 @@ class TestCompatibility(unittest.TestCase):
                 self.assertIn(c.tx(lang, *entry['installed']['control']), html)
                 self.assertIn(c.tx(lang, *entry['report']['note']), html)
 
+    def test_catalog_and_chart_totals(self):
+        from collections import Counter
+        apps = c.DATA['apps']
+        self.assertEqual(len({a['package'] for a in apps}), len(apps))
+        self.assertEqual(c.DATA['corpusCount'], len(apps))
+        self.assertEqual(Counter(c.result_bucket(a) for a in apps),
+                         {'stable': 208, 'repair': 20, 'review': 15})
+        self.assertEqual(Counter(r['status'] for r in c.CHART_ROWS),
+                         {'stable': 65, 'repair': 17, 'review': 15, 'excluded': 3})
+        self.assertEqual(sum(r['tested'] == r['versionName'] for r in c.CHART_ROWS), 67)
+        for a in apps:
+            self.assertTrue((c.ROOT / a['icon']).is_file(), a['package'])
+            self.assertEqual(set(c.latest(a)), set(c.DEVICES))
+            if c.result_bucket(a) == 'review':
+                self.assertNotIn('fail', map(c.outcome, c.latest(a).values()))
+
+    def test_retested_devices_and_limitations(self):
+        apps = {a['package']: a for a in c.DATA['apps']}
+        self.assertEqual(c.result_bucket(apps['com.baidu.netdisk']), 'stable')
+        self.assertEqual(c.latest(apps['com.xunlei.downloadprovider'])['mi12'], 'unstable')
+        self.assertEqual(c.issues(apps['com.xunlei.downloadprovider'])['background'], ['mi12'])
+        self.assertEqual(c.setup_info(apps['com.youku.phone'], 'mi12')['source'], 'installed')
+        self.assertEqual(c.latest(apps['com.ximalaya.ting.android'])['mi12'], 'pass')
+        self.assertEqual(c.latest(apps['com.ximalaya.ting.android'])['pad'], 'exit')
+        self.assertEqual(c.latest(apps['com.yitong.mbank.psbc'])['pad'], 'anr')
+        self.assertEqual(c.result_bucket(apps['com.ss.android.auto']), 'review')
+
     def test_phone_chart(self):
         chart = c.CHART_ROWS
         self.assertEqual([r['rank'] for r in chart], list(range(1, 101)))
@@ -125,6 +152,13 @@ class TestCompatibility(unittest.TestCase):
             rows = list(csv.reader(f))[1:]
         self.assertEqual(len(rows), 100)
         for r, row in zip(c.CHART_ROWS, rows):
+            self.assertEqual(len(row), 12)
+            if r['status'] == 'excluded':
+                self.assertEqual(row[8:], ['', '', '', ''])
+            if r['status'] == 'stable':
+                self.assertTrue(all('通过' in label for label in row[8:11]))
+            if r['status'] == 'repair':
+                self.assertTrue(set(row[8:11]) & {'退出','多开提醒','未通过','不稳定','无响应','停在启动页'})
             self.assertEqual(row[:7], [c.CHART['generatedAt'], str(r['rank']), r['name'],
                                        r['package'], r['versionName'] or '', r['tested'], r['code']])
 

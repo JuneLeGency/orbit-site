@@ -46,14 +46,14 @@ def join_chart(chart, apps, version, bucket):
                    keywords=' '.join((app['name'], app.get('alias', ''))) if app else '')
 
 
-def export(chart, rows):
+def export(chart, rows, device_notes):
     labels = dict(stable='三机通过', repair='有设备未通过', review='待复核', missing='未覆盖', excluded='输入法不计入')
     with (DATA / 'phone-top100.csv').open('w', encoding='utf-8-sig', newline='') as out:
         writer = csv.writer(out, lineterminator='\n')
-        writer.writerow(['AMarkets 榜单时间', '名次', '应用', '包名', '榜单版本', '实测版本', '实测版本号', '实测结果'])
+        writer.writerow(['AMarkets 榜单时间', '名次', '应用', '包名', '榜单版本', '实测版本', '实测版本号', '实测结果', '小米 17 Pro Max', '小米平板 6S Pro', '小米 12 Pro', '使用说明'])
         for r in rows:
             fields = [chart['generatedAt'], r['rank'], r['name'], r['package'], r['versionName'] or '',
-                      r['tested'], r['code'], labels[r['status']]]
+                      r['tested'], r['code'], labels[r['status']], *device_notes.get(r['package'], ('', '', '', ''))]
             writer.writerow(["'" + str(f) if str(f).lstrip().startswith(('=', '+', '-', '@')) else f for f in fields])
 
 
@@ -64,17 +64,17 @@ def section(lang, chart, rows):
     counts = Counter(row['status'] for row in rows)
     covered = sum(counts[k] for k in ('stable', 'repair', 'review'))
     same = sum(bool(r['tested']) and r['tested'] == r['versionName'] for r in rows)
-    summary = t(f'按包名覆盖 {covered} 款，实测版本中有 {counts["stable"]} 款三机通过。',
-                f'{covered} packages are in the matrix. The tested versions of {counts["stable"]} passed on all three devices.')
-    if not same and covered:
-        summary += t(f'这 {covered} 款的榜单版本均待验证。',
-                     'All matched store versions differ from the tested versions. Results apply only to the versions tested.')
-    else:
-        summary += t(f'其中 {same} 款版本名一致。结果仅适用于实测版本。',
-                     f'{same} version names match. Results apply only to the versions tested.')
+    summary = t(f'不计 {counts["excluded"]} 款输入法，{covered} 款有测试记录，{counts["stable"]} 款三机通过。',
+                f'Excluding {counts["excluded"]} keyboards, {covered} apps have test records and {counts["stable"]} passed on all three devices.')
+    if covered != same:
+        summary += t(f'其中 {covered - same} 款与榜单版本不同，请以实测版本为准。',
+                     f'For {covered - same} apps the tested version differs from the listing. Results apply to the tested versions.')
     filters = [('all', t('全部', 'All'), len(rows)), ('covered', t('已覆盖', 'Covered'), covered),
                ('missing', t('未覆盖', 'Not covered'), counts['missing']),
                ('excluded', t('输入法不计入', 'Keyboards excluded'), counts['excluded'])]
+    filters[2:2] = [('stable', t('三机通过', 'Passed'), counts['stable']),
+                    ('repair', t('有问题', 'With issues'), counts['repair']),
+                    ('review', t('待复核', 'Needs review'), counts['review'])]
     buttons = ''.join(f'<button type="button" data-chart-filter="{key}" aria-pressed="{str(key=="all").lower()}">{label} <b>{n}</b></button>'
                       for key, label, n in filters if n)
     labels = dict(stable=('pass', t('三机通过', 'Passed on all three')),
@@ -91,7 +91,7 @@ def section(lang, chart, rows):
         if group == 'covered':
             name = f'<a href="#app-{pkg}">{name} <span aria-hidden="true">↘</span></a>'
         key = esc(f'{r["name"]} {r["package"]} {r["keywords"]} #{r["rank"]}')
-        entries.append(f'''<tr data-group="{group}" data-search="{key}">
+        entries.append(f'''<tr data-group="{group}" data-result="{r['status']}" data-search="{key}">
           <td class="chart-rank">{r["rank"]}</td><th scope="row">{name}<code>{pkg}</code></th>
           <td class="chart-version" data-label="{t('榜单','Chart')}">{esc(r['versionName'] or '—')}</td>
           <td class="chart-version" data-label="{t('实测','Tested')}">{esc(r['tested'] or '—')}</td>
