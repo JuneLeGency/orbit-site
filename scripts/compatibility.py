@@ -2,6 +2,7 @@ from datetime import date
 from pathlib import Path
 from html import escape as e
 import json,collections
+import tablet
 import phone_ranking
 from site_header import site_header
 ROOT=Path(__file__).resolve().parents[1]
@@ -326,6 +327,10 @@ def supplemental_records(lang):
   </details>""")
  return ''.join(records)
 
+LAYOUTS = {a['package']: tablet.classify(a['package'], version(a), latest(a)['pad'], outcome(latest(a)['pad']))
+           for a in DATA['apps']}
+
+
 def appendix(lang):
  t=lambda a,b:tx(lang,a,b)
  passed, failed = totals()
@@ -337,7 +342,7 @@ def appendix(lang):
   summary+=f'<a href="#issues-review" class="result-pill result-review">{pending} {t("款待复核","to retest")}</a>'
  review_option=f'<option value="review">{t("待复核","Needs review")}</option>' if pending else ""
  reasons={'exit':t('退出','Exited'),'warning':t('多开提醒','Warning'),'stuck':t('启动页卡住','Stuck'),
-          'COMPANION_PASS':t('伴随模式','Companion'),'anr':t("无响应","ANR"),'permission':t("权限受限","Permission"),
+          'COMPANION_PASS':t('伴随通过','Companion OK'),'anr':t("无响应","ANR"),'permission':t("权限受限","Permission"),
           'unstable':t("不稳定","Unstable"),'clone':t("双开通过","Clone OK"),
           'authorized':t("授权通过","With permission"),
           'configured':t("按设置通过","With settings"),
@@ -346,16 +351,17 @@ def appendix(lang):
  <meta name="viewport" content="width=device-width,initial-scale=1">
  <script src="assets/locale.js"></script><title>Orbit · {title}</title>
  <link rel="icon" href="assets/favicon.svg"><link rel="stylesheet" href="assets/style.css"><link rel="stylesheet" href="assets/refresh.css">
- <link rel="stylesheet" href="assets/compatibility.css?v=20261217-matrix">
- <script defer src="assets/compatibility.js?v=20261217-matrix"></script></head><body>
+ <link rel="stylesheet" href="assets/compatibility.css?v=20261219-tablet">
+ <script defer src="assets/compatibility.js?v=20261219-tablet"></script></head><body>
  {site_header(lang,"compatibility")}<main class="compat-results">
  <div class="results-intro"><h1>{title}</h1><p>{t(f"更新于 {UPDATED.isoformat()} · 按实测版本统计，包含 Orbit 测试版。",f"Updated {UPDATED:%B} {UPDATED.day}, {UPDATED.year} · Results for the listed app versions include recent Orbit candidate builds.")}</p>
  <p>{t("完成必要的隐私确认后，能稳定停留在首页、登录页、新手问卷或家长确认页，即为启动通过。具体功能可能仍有限制。","We accept the privacy prompt if shown. A stable home, sign-in, onboarding questionnaire or parental confirmation screen counts as a pass. Other features may still have limits.")}</p></div>
  <div class="results-totals"><div><strong>{passed}<small> / {len(DATA['apps'])}</small></strong>{t("三机启动通过","Passed on all three")} · {passed/len(DATA['apps']):.2%}</div>
  <div class="result-summary">{summary}</div>
  <div class="results-links"><a class="text-link" href="#phone-top100">{t("手机榜 Top 100","Phone Top 100")}</a><a class="text-link" href="#test-conditions">{t("查通过条件","Check settings")}</a><a class="text-link" href="#app-catalog">{t("查应用","Find an app")}</a><a class="text-link" href="#startup-retest">{t("看问题分类","Browse issues")} <span aria-hidden="true">↓</span></a></div></div>
- <p class="update-note">{t("百度网盘已通过三机启动测试。小米 12 上，喜马拉雅重开后能进首页，迅雷仍有后台退出问题。","Baidu Netdisk now opens on all three devices. On Xiaomi 12, Ximalaya reopens successfully and Xunlei reaches home, though its background process may stop.")}</p>
- {issue_list(lang)}{test_environment(lang)}{condition_list(lang)}{phone_ranking.section(lang, CHART, CHART_ROWS)}<section id="app-catalog"><h2>{t("应用查询","Find an app")}</h2>
+ <section id="app-catalog"><div class="matrix-heading"><h2>{t("三机兼容矩阵","Device matrix")}</h2>
+ <a class="text-link" href="data/app-matrix.csv" download>{t("下载完整矩阵","Download matrix")} ↓</a></div>
+ {tablet.overview(LAYOUTS,lang)}
  <div class="catalog-controls"><label>{t("应用名或包名","App name or package")}<input type="search" id="app-search" placeholder="{t('搜索应用名或包名','Search by app or package')}"></label>
  <label>{t("结果","Result")}<select id="app-status"><option value="">{t("全部","All")}</option>
  <option value="ranked">{t("手机榜 Top 100","Phone Top 100")}</option><option value="stable">{t("三机通过","Passed on all three")}</option><option value="repair">{t("有未通过设备","Failed on at least one device")}</option>
@@ -363,16 +369,20 @@ def appendix(lang):
  <option value="off">{t("关闭影子通过","Passed with Shadow off")}</option>
  <option value="companion">{t("伴随模式通过","Companion Mode")}</option>
  <option value="supplemental">{t("专项记录","Separate records")}</option>
- {review_option}</select></label></div>
- <p id="catalog-count" aria-live="polite"></p>{supplemental_records(lang)}<div class="results-grid">"""
+ {review_option}</select></label>{tablet.controls(LAYOUTS,lang)}</div>
+ <p id="catalog-count" aria-live="polite"></p><div class="results-grid">
+ <div class="matrix-columns" aria-hidden="true"><span>{t('应用与版本','App and version')}</span>
+ {''.join(f'<span>{t(*name)}</span>' for name in DEVICES.values())}
+ <span>{t('平板显示','Tablet display')}</span></div>"""
  for app in DATA['apps']:
   results=latest(app)
   bucket=result_bucket(app)
+  layout=LAYOUTS[app['package']]
   ver,code=version(app)
   chart=RANKED.get(app['package'])
   keywords=' '.join((app['name'],app['package'],app.get('alias',''),ver,code,chart['name'] if chart else ''))
   badge=f'<span class="chart-badge">{t("手机榜","Phone")} #{chart["rank"]}</span>' if chart else ""
-  s+=f"""<article class="compat-app result-card" tabindex="-1" id="app-{e(app['package'])}" data-keywords="{e(keywords)}" data-bucket="{bucket}" data-ranked="{1 if chart else 0}" data-conditions="{' '.join(conditions(app))}">
+  s+=f"""<article class="compat-app result-card" tabindex="-1" id="app-{e(app['package'])}" data-keywords="{e(keywords)}" data-bucket="{bucket}" data-layout="{layout}" data-normal="{int(layout in tablet.NORMAL)}" data-ranked="{1 if chart else 0}" data-conditions="{' '.join(conditions(app))}">
   <div class="result-card-head"><img src="{e(app['icon'])}" width="40" height="40" loading="lazy" alt=""><div><h3>{e(app['name'])}{badge}</h3>
   <small>{e(ver)} · {e(code)}</small><code>{e(app['package'])}</code></div></div><dl>"""
   for key, device in DEVICES.items():
@@ -381,16 +391,18 @@ def appendix(lang):
    label=reasons.get(state,labels[kind])
    if kind=='pass' and key in version_record(app).get('limits',{}).get('content',[]):
     label=t('仅启动通过','Startup only')
-   if kind=='pass' and key in RETEST.get(app['package'],{}).get('limits',{}).get('security',[]):
+   if kind=='pass' and key in version_record(app).get('limits',{}).get('security',[]):
     label=t('仅启动通过','Startup only')
    setup=setup_labels(app,key,lang)
    config=''.join(f'<span class="result-setting">{e(item)}</span>' for item in setup)
    s+=f'<div><dt>{t(*device)}</dt><dd><span class="result-pill result-{kind}">{label}</span>{config}</dd></div>'
-  s+='</dl>'
+  s+=f'''</dl><div class="pad-cell"><span class="pad-caption">{t('平板显示','Tablet display')}</span>
+  <div>{tablet.format_cell(layout,lang)}</div></div>'''
   if detail:=note(app,lang):
    s+=f'<p class="result-note">{e(detail)}</p>'
   s+='</article>'
- s+=f'</div><div class="catalog-actions"><button type="button" id="catalog-expand" class="button primary" hidden>{t("查看更多应用","Show more apps")} <span aria-hidden="true">↓</span></button></div></section>'
+ s+=f'</div><div class="catalog-actions"><button type="button" id="catalog-expand" class="button primary" hidden>{t("查看更多应用","Show more apps")} <span aria-hidden="true">↓</span></button></div>{supplemental_records(lang)}</section>'
+ s+=issue_list(lang)+test_environment(lang)+condition_list(lang)+phone_ranking.section(lang, CHART, CHART_ROWS)
  s+=f'<p id="native-checklist"><a href="data/native-checks.json">{t("原生检测清单","Native check data")} ↗</a></p></main></body></html>'
  return s
 
@@ -401,6 +413,7 @@ if __name__=='__main__':
   return specifics.get(state, captions[outcome(state)])
  details = {app['package']: [*(device_caption(latest(app)[k]) for k in DEVICES), note(app, 'zh')]
             for app in DATA['apps']}
+ tablet.export(DATA['apps'], version, LAYOUTS, details)
  phone_ranking.export(CHART, CHART_ROWS, details)
  for lang in ('zh','en'):
   (ROOT/report_link(lang)).write_text(appendix(lang))

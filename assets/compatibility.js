@@ -7,19 +7,24 @@
   const status = document.getElementById('app-status');
   const expand = document.getElementById('catalog-expand');
   const count = document.getElementById('catalog-count');
-  let limit = 36;
+  const layout = document.getElementById('tablet-layout');
+  const columns = document.querySelector('.matrix-columns');
+  const pageSize = 12;
+  let limit = pageSize;
 
   function render() {
     const query = search.value.trim().toLocaleLowerCase();
     const matching = cards.filter(card =>
       card.dataset.keywords.toLocaleLowerCase().includes(query) &&
+      (!layout.value || card.dataset.layout === layout.value ||
+        (layout.value === 'normal' && card.dataset.normal === '1')) &&
       (!status.value || (status.value === 'ranked' && card.dataset.ranked === '1') ||
         card.dataset.bucket === status.value ||
         card.dataset.conditions.split(' ').includes(status.value)));
     const visible = new Set(matching.slice(0, limit));
     cards.forEach(card => { card.hidden = !visible.has(card); });
     const extras = extra.filter(row =>
-      (!status.value || status.value === 'supplemental') &&
+      !layout.value && (!status.value || status.value === 'supplemental') &&
       row.dataset.keywords.toLocaleLowerCase().includes(query));
     extra.forEach(row => {
       row.hidden = !extras.includes(row);
@@ -33,20 +38,21 @@
       summary.push(en ? `${extras.length} separate record${extras.length === 1 ? '' : 's'}` : `专项记录 ${extras.length} 款`);
     }
     count.textContent = summary.join(' · ') || (en ? 'No matching apps' : '没有匹配的应用');
+    columns.hidden = !visible.size;
     expand.hidden = visible.size === matching.length;
     return matching;
   }
 
-  for (const control of [search, status]) {
+  for (const control of [search, status, layout]) {
     control.addEventListener('input', () => {
-      limit = 36;
+      limit = pageSize;
       render();
     });
   }
 
   expand.addEventListener('click', () => {
     const previousLimit = limit;
-    limit += 36;
+    limit += pageSize;
     render()[previousLimit]?.focus();
   });
 
@@ -155,6 +161,7 @@
     if (!target?.matches('.result-card, .extra-record')) return;
     search.value = '';
     status.value = '';
+    layout.value = '';
     limit = Math.max(limit, cards.indexOf(target) + 1);
     render();
     requestAnimationFrame(() => {
