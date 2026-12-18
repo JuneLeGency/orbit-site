@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "apps": [
     {
       "app": "1号游戏 1.0.8（10850）",
@@ -897,7 +897,7 @@
   "testEnvironment": {
     "host": "Orbit All-in-One 4.0.0 (400)",
     "abi": "arm64-v8a",
-    "latestBuild": "8df8c524",
+    "latestBuild": "27e50a70",
     "baseline": {
       "enhancedFileMapping": true,
       "shadowMode": true,

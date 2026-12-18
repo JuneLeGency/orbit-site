@@ -3388,13 +3388,13 @@
       "icon": "assets/icons/com.cat.readall.png",
       "iconKind": "store",
       "results": {
-        "mi17": "review",
+        "mi17": "pass",
         "pad": "pass",
-        "mi12": "review"
+        "mi12": "pass"
       },
       "note": [
-        "平板能进入信息流。两台手机还需确认能否通过隐私页。",
-        "The Pad opens the feed. Both phones still need a check past consent."
+        "三台均可进入首页，首次打开可能出现红包弹窗。",
+        "All three devices reach home. A promotional overlay may appear on first launch."
       ]
     },
     {
@@ -3408,13 +3408,13 @@
       "icon": "assets/icons/com.MobileTicket.png",
       "iconKind": "store",
       "results": {
-        "mi17": "review",
+        "mi17": "pass",
         "pad": "pass",
         "mi12": "pass"
       },
       "note": [
-        "小米 17 待确认。平板能进首页，部分内容未显示。",
-        "Xiaomi 17 needs a retest. Some home content is missing on the Pad."
+        "三台可进首页。平板部分内容未显示。",
+        "Home opens on all three devices. Some content is missing on the Pad."
       ],
       "limits": {
         "content": [
@@ -3449,13 +3449,13 @@
       "icon": "assets/icons/com.baidu.homework.png",
       "iconKind": "store",
       "results": {
-        "mi17": "review",
+        "mi17": "pass",
         "pad": "pass",
         "mi12": "pass"
       },
       "note": [
-        "小米 17 停在年龄选择，另外两台可到登录页。",
-        "Xiaomi 17 reached age selection. The other devices reached sign-in."
+        "年龄确认后能进入登录页。登录页禁止截图，已核对窗口状态。",
+        "Sign-in opens after age confirmation. The sign-in screen blocks screenshots, so the active window was verified."
       ]
     },
     {
@@ -3469,13 +3469,13 @@
       "icon": "assets/icons/com.netease.cloudmusic.png",
       "iconKind": "store",
       "results": {
-        "mi17": "exit",
+        "mi17": "pass",
         "pad": "pass",
         "mi12": "pass"
       },
       "note": [
-        "小米 17 同意后闪退。平板和小米 12 已能稳定进入登录页。",
-        "Xiaomi 17 exits after consent. The Pad and Xiaomi 12 reach sign-in."
+        "首次打开和重新启动均可进入登录页。",
+        "Sign-in appears on first launch and restart."
       ]
     },
     {
@@ -3521,13 +3521,13 @@
       "icon": "assets/icons/com.kugou.android.png",
       "iconKind": "store",
       "results": {
-        "mi17": "review",
+        "mi17": "pass",
         "pad": "pass",
         "mi12": "pass"
       },
       "note": [
-        "小米 17 还需完成引导，另外两台可到登录页。",
-        "Setup remains unverified on Xiaomi 17. Both other devices reach sign-in."
+        "小米 17 的介绍视频结束后点「开启全新酷狗」可进入登录页，重开也正常。",
+        "On Xiaomi 17, finish the intro video and tap the start button to reach sign-in. Restart also works."
       ]
     },
     {
@@ -3605,13 +3605,13 @@
       "icon": "assets/icons/com.tencent.qqmusic.png",
       "iconKind": "store",
       "results": {
-        "mi17": "review",
+        "mi17": "pass",
         "pad": "pass",
         "mi12": "pass"
       },
       "note": [
-        "小米 17 待确认，另外两台已能进入音乐首页。",
-        "The music feed opens on both tested devices. Xiaomi 17 needs a retest."
+        "三台首次打开和重开都能进入音乐首页。",
+        "All three devices reach the music feed on first launch and restart."
       ]
     },
     {
@@ -3641,13 +3641,13 @@
       "icon": "assets/icons/com.greenpoint.android.mc10086.activity.png",
       "iconKind": "store",
       "results": {
-        "mi17": "review",
+        "mi17": "pass",
         "pad": "pass",
         "mi12": "warning"
       },
       "note": [
-        "小米 12 显示多开提醒，无法继续。平板能进首页，小米 17 待确认。",
-        "A multiple-instance warning blocks Xiaomi 12. The Pad reaches home. Xiaomi 17 needs a retest."
+        "小米 17 和平板能到首页。小米 12 仍有多开提醒。",
+        "Xiaomi 17 and the Pad reach home. Xiaomi 12 still shows a multiple-instance warning."
       ]
     },
     {
@@ -3661,13 +3661,13 @@
       "icon": "assets/icons/com.xunlei.downloadprovider.png",
       "iconKind": "store",
       "results": {
-        "mi17": "exit",
-        "pad": "exit",
-        "mi12": "unstable"
+        "mi17": "unstable",
+        "pad": "pass",
+        "mi12": "pass"
       },
       "note": [
-        "小米 17 和平板同意后闪退。小米 12 能进首页，但有时后台会退出。",
-        "Xiaomi 17 and the Pad exit after consent. Xiaomi 12 opens home but a background process can stop."
+        "小米 17 同意隐私政策后可能退出。平板和小米 12 可以进入首页，小米 12 后台稳定性仍需留意。",
+        "Xiaomi 17 may exit after consent. The Pad and Xiaomi 12 reach home. Background stability on Xiaomi 12 needs further checks."
       ],
       "limits": {
         "background": [
@@ -3702,18 +3702,37 @@
       "icon": "assets/icons/com.ct.client.png",
       "iconKind": "store",
       "results": {
-        "mi17": "review",
-        "pad": "pass",
-        "mi12": "pass"
+        "mi17": "clone",
+        "pad": "clone",
+        "mi12": "clone"
       },
       "note": [
-        "平板和小米 12 能进首页。小米 12 的消息推送仍需确认。",
-        "Home opens on the Pad and Xiaomi 12. Push delivery on Xiaomi 12 needs checking."
+        "请从本机已安装的 13.1.0 双开。直接导入 APK 后，后台进程可能退出。小米 17 使用同版本的另一安装包。",
+        "Clone version 13.1.0 from installed apps. Direct APK import can cause a background process to exit. Xiaomi 17 used a different build of the same version."
       ],
       "limits": {
-        "background": [
+        "import": [
+          "mi17",
+          "pad",
           "mi12"
         ]
+      },
+      "testSetup": {
+        "mi17": {
+          "source": "installed",
+          "shadowMode": true,
+          "nativeConsistency": "on"
+        },
+        "pad": {
+          "source": "installed",
+          "shadowMode": true,
+          "nativeConsistency": "on"
+        },
+        "mi12": {
+          "source": "installed",
+          "shadowMode": true,
+          "nativeConsistency": "on"
+        }
       }
     },
     {
@@ -3727,13 +3746,13 @@
       "icon": "assets/icons/com.aitutor.hippo.png",
       "iconKind": "store",
       "results": {
-        "mi17": "review",
+        "mi17": "pass",
         "pad": "pass",
         "mi12": "pass"
       },
       "note": [
-        "小米 17 停在年龄选择。另两台可到登录页，部分内容需重试。",
-        "Xiaomi 17 reached age selection. The other devices reach sign-in, but some content needs a retry."
+        "小米 17 通过年龄确认后到登录页，重开时可见首页和升级提示。其他设备部分内容需重试。",
+        "Xiaomi 17 reaches sign-in after age confirmation and shows home with an update prompt on restart. Some content may require a retry on the other devices."
       ]
     },
     {
@@ -3804,14 +3823,38 @@
       "icon": "assets/icons/cn.gov.tax.its.png",
       "iconKind": "store",
       "results": {
-        "mi17": "stuck",
-        "pad": "stuck",
-        "mi12": "stuck"
+        "mi17": "clone",
+        "pad": "clone",
+        "mi12": "clone"
       },
       "note": [
-        "三台都停在启动画面，未进入首页。",
-        "All three devices stay on the splash screen."
-      ]
+        "先在系统安装同版个人所得税，再从已安装应用双开。首次同意隐私政策并跳过介绍后可进入首页。",
+        "Install the same version on the device and clone it in Orbit. Accept the privacy notice and skip the introduction to reach home."
+      ],
+      "testSetup": {
+        "mi17": {
+          "source": "installed",
+          "shadowMode": true,
+          "nativeConsistency": "on"
+        },
+        "pad": {
+          "source": "installed",
+          "shadowMode": true,
+          "nativeConsistency": "on"
+        },
+        "mi12": {
+          "source": "installed",
+          "shadowMode": true,
+          "nativeConsistency": "on"
+        }
+      },
+      "limits": {
+        "import": [
+          "mi17",
+          "pad",
+          "mi12"
+        ]
+      }
     },
     {
       "package": "com.kwai.videoeditor",
@@ -3872,14 +3915,19 @@
       "icon": "assets/icons/com.wuba.zhuanzhuan.png",
       "iconKind": "store",
       "results": {
-        "mi17": "review",
+        "mi17": "pass",
         "pad": "pass",
         "mi12": "pass"
       },
       "note": [
-        "小米 17 待确认，另两台可进入首页。",
-        "Both other devices reach home. Xiaomi 17 needs a retest."
-      ]
+        "小米 17 能到首页，但会提示设备存在安全风险。未继续操作。另两台能到首页。",
+        "Home appears on Xiaomi 17 with a device security warning. Testing stopped at the warning. Both other devices reach home."
+      ],
+      "limits": {
+        "security": [
+          "mi17"
+        ]
+      }
     },
     {
       "package": "com.microsoft.emmx",
@@ -3892,13 +3940,13 @@
       "icon": "assets/icons/com.microsoft.emmx.png",
       "iconKind": "store",
       "results": {
-        "mi17": "review",
+        "mi17": "stuck",
         "pad": "stuck",
         "mi12": "exit"
       },
       "note": [
-        "小米 12 返回桌面，平板停在启动画面。小米 17 仍需复测。",
-        "Xiaomi 12 returns to the launcher. The Pad stays on the splash screen. Xiaomi 17 needs a retest."
+        "小米 17 首次同意后和重开均停在启动图。平板也停在启动图，小米 12 退回桌面。",
+        "Xiaomi 17 stays on the splash screen after consent and on restart. The Pad also stalls, and Xiaomi 12 returns to the launcher."
       ]
     },
     {
@@ -3928,16 +3976,26 @@
       "icon": "assets/icons/com.alibaba.android.rimet.png",
       "iconKind": "store",
       "results": {
-        "mi17": "unstable",
-        "pad": "unstable",
-        "mi12": "clone"
+        "mi17": "clone",
+        "pad": "clone",
+        "mi12": "unstable"
       },
       "note": [
-        "小米 12 建议从本机已安装的同版钉钉创建分身。导入 APK 时可选「兼容启动」，首次加载约需一分钟。小米 17 和平板默认启动仍不稳定。",
-        "On Xiaomi 12, clone the same version installed on your phone. For an imported APK, choose Compatibility and allow about a minute to load. Default startup remains unstable on Xiaomi 17 and the Pad."
+        "小米 17 和平板请从已安装的同版钉钉双开。小米 12 首次能进入登录页，重开时可能退出。",
+        "On Xiaomi 17 and the Pad, clone the same installed version. Xiaomi 12 reaches sign-in but may exit on restart."
       ],
       "testSetup": {
         "mi12": {
+          "source": "installed",
+          "shadowMode": true,
+          "nativeConsistency": "on"
+        },
+        "mi17": {
+          "source": "installed",
+          "shadowMode": true,
+          "nativeConsistency": "on"
+        },
+        "pad": {
           "source": "installed",
           "shadowMode": true,
           "nativeConsistency": "on"
@@ -3945,6 +4003,7 @@
       },
       "limits": {
         "import": [
+          "mi17",
           "mi12"
         ]
       }
@@ -3976,13 +4035,13 @@
       "icon": "assets/icons/com.alibaba.wireless.png",
       "iconKind": "apk",
       "results": {
-        "mi17": "exit",
-        "pad": "exit",
+        "mi17": "pass",
+        "pad": "pass",
         "mi12": "pass"
       },
       "note": [
-        "小米 12 已可直接导入 APK，关闭后重开也能进入登录页。小米 17 和平板上次重开时闪退，待新版复测。",
-        "On Xiaomi 12, an imported APK now reaches sign-in even after a full restart. Xiaomi 17 and the Pad exited on restart in the last test."
+        "直接导入 APK，首次打开和重新启动均能进入登录页。",
+        "Import the APK to reach sign-in on first launch and restart."
       ]
     },
     {
@@ -4012,13 +4071,13 @@
       "icon": "assets/icons/com.ss.android.auto.png",
       "iconKind": "apk",
       "results": {
-        "mi17": "review",
+        "mi17": "pass",
         "pad": "pass",
         "mi12": "pass"
       },
       "note": [
-        "平板和小米 12 已能进入推荐页，小米 17 待确认。",
-        "The Pad and Xiaomi 12 open the feed. Xiaomi 17 needs a retest."
+        "三台都能看到推荐页，重开时可能弹出登录提示。",
+        "All three devices show recommendations. A sign-in prompt may appear on restart."
       ]
     },
     {
@@ -4048,13 +4107,13 @@
       "icon": "assets/icons/com.ximalaya.ting.android.png",
       "iconKind": "store",
       "results": {
-        "mi17": "review",
-        "pad": "exit",
+        "mi17": "pass",
+        "pad": "pass",
         "mi12": "pass"
       },
       "note": [
-        "平板重新打开时会退出。小米 12 已能稳定进入首页，小米 17 待确认。",
-        "Reopening fails on the Pad. Xiaomi 12 now reaches home. Xiaomi 17 needs a retest."
+        "首次打开可到登录页，重新打开可进入首页。",
+        "Sign-in is available on first launch. Reopening the clone shows home."
       ]
     },
     {
@@ -4104,13 +4163,13 @@
       "icon": "assets/icons/com.ss.android.article.video.png",
       "iconKind": "store",
       "results": {
-        "mi17": "exit",
+        "mi17": "pass",
         "pad": "pass",
-        "mi12": "review"
+        "mi12": "pass"
       },
       "note": [
-        "小米 17 同意后闪退，平板已能进入视频首页，小米 12 待确认。",
-        "Xiaomi 17 exits after consent. The Pad opens the video feed. Xiaomi 12 needs a retest."
+        "三台均可进入视频首页。",
+        "All three devices open the video feed."
       ]
     },
     {
@@ -4140,13 +4199,13 @@
       "icon": "assets/icons/com.tencent.wemeet.app.png",
       "iconKind": "store",
       "results": {
-        "mi17": "exit",
+        "mi17": "pass",
         "pad": "pass",
         "mi12": "pass"
       },
       "note": [
-        "小米 12 首次打开时点「跳过」即可进入登录页，平板也能进入登录页。小米 17 上次同意后退出。",
-        "On Xiaomi 12, tap Skip on the welcome screen to reach sign-in. The Pad also reaches sign-in. Xiaomi 17 exited after consent in the last test."
+        "首次打开遇到介绍页时点「跳过」即可进入登录页。",
+        "Tap Skip on the welcome screen to reach sign-in."
       ]
     },
     {
@@ -4176,13 +4235,13 @@
       "icon": "assets/icons/com.kuaiduizuoye.scan.png",
       "iconKind": "store",
       "results": {
-        "mi17": "review",
+        "mi17": "pass",
         "pad": "pass",
         "mi12": "pass"
       },
       "note": [
-        "小米 17 待确认，另两台能到身份问卷和首页。",
-        "The other devices reached the questionnaire and later home. Xiaomi 17 needs a retest."
+        "小米 17 首启可到身份问卷，重开能进首页。另两台也能进入问卷。",
+        "Xiaomi 17 shows an onboarding questionnaire and reaches home on restart. Both other devices reach the questionnaire."
       ]
     },
     {
@@ -4196,13 +4255,13 @@
       "icon": "assets/icons/com.ss.android.article.lite.png",
       "iconKind": "store",
       "results": {
-        "mi17": "exit",
+        "mi17": "pass",
         "pad": "pass",
         "mi12": "pass"
       },
       "note": [
-        "小米 17 同意后闪退，平板和小米 12 已能稳定进入首页。",
-        "Xiaomi 17 exits after consent. The Pad and Xiaomi 12 now reach home."
+        "三台均可进入首页，关闭分身后重开也正常。",
+        "Home opens on all three devices, including after a restart."
       ]
     },
     {
@@ -4232,18 +4291,19 @@
       "icon": "assets/icons/com.snda.wifilocating.png",
       "iconKind": "store",
       "results": {
-        "mi17": "review",
+        "mi17": "pass",
         "pad": "pass",
         "mi12": "pass"
       },
       "note": [
-        "平板和小米 12 能进首页，后台运行仍需确认。",
-        "Home opens on the Pad and Xiaomi 12. Background operation still needs checking."
+        "三台均能进入首页。部分后台进程会退出。",
+        "Home opens on all three devices. Some background processes can exit."
       ],
       "limits": {
         "background": [
-          "mi12",
-          "pad"
+          "mi17",
+          "pad",
+          "mi12"
         ]
       }
     },
@@ -4274,13 +4334,13 @@
       "icon": "assets/icons/com.sinovatech.unicom.ui.png",
       "iconKind": "store",
       "results": {
-        "mi17": "review",
+        "mi17": "exit",
         "pad": "pass",
         "mi12": "pass"
       },
       "note": [
-        "小米 17 待确认，另两台可查看首页和资费入口。",
-        "The other devices show home and plan options. Xiaomi 17 needs a retest."
+        "小米 17 首次可进首页，重新打开时退出。平板和小米 12 可正常打开。",
+        "Xiaomi 17 reaches home on first launch but exits on restart. The Pad and Xiaomi 12 open normally."
       ]
     },
     {
@@ -4294,13 +4354,13 @@
       "icon": "assets/icons/com.vivo.easyshare.png",
       "iconKind": "store",
       "results": {
-        "mi17": "review",
+        "mi17": "pass",
         "pad": "pass",
         "mi12": "pass"
       },
       "note": [
-        "小米 17 待确认。小米 12 已进首页，尚未验证重开。",
-        "Xiaomi 17 needs a retest. Xiaomi 12 reached home, but reopening remains unverified."
+        "三台可进首页。小米 17 未授权附近设备，小米 12 尚未核实冷启，未验证文件传输。",
+        "All three devices reach home. Nearby devices permission was not granted on Xiaomi 17. Xiaomi 12 cold start and file transfer remain unverified."
       ]
     },
     {
@@ -4394,16 +4454,26 @@
       "icon": "assets/icons/com.youku.phone.png",
       "iconKind": "store",
       "results": {
-        "mi17": "exit",
-        "pad": "exit",
+        "mi17": "clone",
+        "pad": "clone",
         "mi12": "clone"
       },
       "note": [
-        "小米 12 请先安装同版优酷，再从已安装应用双开。直接导入 APK 会退出。另两台尚未通过。",
-        "On Xiaomi 12, install the same version first and clone it from installed apps. Direct APK import exits. The other devices have not passed."
+        "请从本机已安装的同版优酷双开。首次打开和重新启动都能进入首页。",
+        "Clone the same version of Youku from installed apps. Home opens on both first launch and restart."
       ],
       "testSetup": {
         "mi12": {
+          "source": "installed",
+          "shadowMode": true,
+          "nativeConsistency": "on"
+        },
+        "mi17": {
+          "source": "installed",
+          "shadowMode": true,
+          "nativeConsistency": "on"
+        },
+        "pad": {
           "source": "installed",
           "shadowMode": true,
           "nativeConsistency": "on"
@@ -4411,6 +4481,8 @@
       },
       "limits": {
         "import": [
+          "mi17",
+          "pad",
           "mi12"
         ]
       }
@@ -4426,14 +4498,34 @@
       "icon": "assets/icons/com.ss.android.ugc.lifeservices.png",
       "iconKind": "store",
       "results": {
-        "mi17": "unstable",
-        "pad": "unstable",
-        "mi12": "unstable"
+        "mi17": "configured",
+        "pad": "configured",
+        "mi12": "configured"
       },
       "note": [
-        "三台首次打开都可能停在启动图。完全关闭分身再打开，实测可进入团购首页。",
-        "On all three devices, the first launch can stall on the splash screen. Closing the clone completely and reopening it brought up the deals page."
-      ]
+        "在分身设置中开启「定位权限启动兼容」，三台首次打开和重新启动都能进入登录页。",
+        "Turn on location startup compatibility in the clone settings. Sign-in appears on first launch and restart on all three devices."
+      ],
+      "testSetup": {
+        "mi17": {
+          "source": "apk",
+          "shadowMode": true,
+          "nativeConsistency": "on",
+          "locationOnRequest": true
+        },
+        "pad": {
+          "source": "apk",
+          "shadowMode": true,
+          "nativeConsistency": "on",
+          "locationOnRequest": true
+        },
+        "mi12": {
+          "source": "apk",
+          "shadowMode": true,
+          "nativeConsistency": "on",
+          "locationOnRequest": true
+        }
+      }
     },
     {
       "package": "com.yitong.mbank.psbc",
@@ -4446,13 +4538,13 @@
       "icon": "assets/icons/com.yitong.mbank.psbc.png",
       "iconKind": "store",
       "results": {
-        "mi17": "review",
+        "mi17": "exit",
         "pad": "anr",
         "mi12": "pass"
       },
       "note": [
-        "平板重新打开时无响应。小米 12 能进首页，小米 17 待确认。",
-        "The Pad stops responding on reopening. Xiaomi 12 reaches home. Xiaomi 17 needs a retest."
+        "三台首次都能到首页。重新打开时，小米 17 会退出，平板会无响应，小米 12 正常。",
+        "All three devices reach home on first launch. On restart, Xiaomi 17 exits, the Pad stops responding, and Xiaomi 12 opens normally."
       ]
     },
     {
@@ -4498,13 +4590,13 @@
       "icon": "assets/icons/com.aurora.xiaohe.aidoctor.png",
       "iconKind": "apk",
       "results": {
-        "mi17": "review",
+        "mi17": "pass",
         "pad": "pass",
         "mi12": "pass"
       },
       "note": [
-        "小米 17 待确认，另两台可到手机号登录页。",
-        "The other devices reach phone sign-in. Xiaomi 17 needs a retest."
+        "三台均可进入手机号登录页。",
+        "All three devices reach phone sign-in."
       ]
     },
     {
@@ -4550,14 +4642,31 @@
       "icon": "assets/icons/com.umetrip.android.msky.app.png",
       "iconKind": "apk",
       "results": {
-        "mi17": "exit",
+        "mi17": "clone",
         "pad": "exit",
-        "mi12": "exit"
+        "mi12": "unstable"
       },
       "note": [
-        "两台手机启动时会退出。平板即使从已安装应用双开，重开时仍会退出。",
-        "Both phones exit at startup. The Pad exits on reopening, even with an installed clone."
-      ]
+        "小米 17 从已安装应用双开，点「前往 APP 查看」后能到首页，重开也正常。平板重开时退出，小米 12 偶尔退出。",
+        "On Xiaomi 17, clone the installed app and finish the introduction to reach home. Restart works. The Pad exits on restart and Xiaomi 12 sometimes exits."
+      ],
+      "testSetup": {
+        "mi17": {
+          "source": "installed",
+          "shadowMode": true,
+          "nativeConsistency": "on"
+        },
+        "pad": {
+          "source": "installed",
+          "shadowMode": true,
+          "nativeConsistency": "on"
+        },
+        "mi12": {
+          "source": "installed",
+          "shadowMode": true,
+          "nativeConsistency": "on"
+        }
+      }
     },
     {
       "package": "com.htinns",
@@ -4570,13 +4679,13 @@
       "icon": "assets/icons/com.htinns.png",
       "iconKind": "apk",
       "results": {
-        "mi17": "review",
+        "mi17": "pass",
         "pad": "pass",
         "mi12": "pass"
       },
       "note": [
-        "小米 17 待确认，另两台可进入订房首页。",
-        "Both other devices open the booking page. Xiaomi 17 needs a retest."
+        "三台均到订房首页。小米 17 首次和重开可能显示营销弹窗。",
+        "All three devices reach hotel search. Xiaomi 17 can show promotional overlays on first launch and restart."
       ]
     },
     {
@@ -4596,7 +4705,7 @@
       }
     }
   ],
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "corpusCount": 243,
   "hostVersion": "4.0.0",
   "hostVersionCode": 400,

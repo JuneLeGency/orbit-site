@@ -164,6 +164,8 @@ def setup_labels(app,key,lang):
          (False,'inactive'):('关闭影子','Shadow off')}[info['shadowMode'],info['nativeConsistency']]
  labels=[t(*mode)]
  labels.append(t('导入 APK','APK import') if info['source']=='apk' else t('从已安装应用双开','Installed clone'))
+ if info.get('locationOnRequest'):
+  labels.append(t('开启定位权限启动兼容','Location startup compatibility on'))
  if info.get('hostPermission')=='READ_PHONE_STATE':
   labels.append(t('电话权限','Phone permission'))
  return labels
@@ -199,7 +201,7 @@ def condition_list(lang):
  <p>{t("“两项”指影子模式和原生代码一致性。关闭影子后，原生代码一致性不生效。“从已安装应用双开”指先在系统安装同版应用，再从 Orbit 创建分身。","“Both” refers to Shadow Mode and native code consistency. With Shadow Mode off, native consistency is inactive. For an installed clone, install the same version on the device first, then clone it in Orbit.")}</p>
  <div class="setup-head"><span>{t("应用","App")}</span>{''.join(f'<span>{t(*name)}</span>' for name in DEVICES.values())}</div>"""
  for a in special:
-  row=RETEST[a['package']]
+  row=version_record(a)
   html+=f'<div class="setup-row"><div>{link(a)}<small>{e(row["version"])}</small></div>'
   for key,name in DEVICES.items():
    labels=setup_labels(a,key,lang)

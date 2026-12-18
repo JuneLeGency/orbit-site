@@ -34,7 +34,7 @@ class TestCompatibility(unittest.TestCase):
                     self.assertFalse(setup['shadowMode'])
                 if state == 'authorized':
                     self.assertEqual(setup['hostPermission'], 'READ_PHONE_STATE')
-        self.assertEqual(counts, {'conditions': 14, 'off': 6, 'companion': 8})
+        self.assertEqual(counts, {'conditions': 18, 'off': 6, 'companion': 8})
 
     def test_bank_startup_with_network_warning(self):
         bank = next(a for a in c.DATA['apps'] if a['package'] == 'com.android.bankabc')
@@ -95,15 +95,36 @@ class TestCompatibility(unittest.TestCase):
                 self.assertIn(c.tx(lang, *entry['installed']['control']), html)
                 self.assertIn(c.tx(lang, *entry['report']['note']), html)
 
+    def test_mi17_follow_up(self):
+        apps = {a["package"]: a for a in c.DATA["apps"]}
+        expected = {
+            'com.MobileTicket': 'pass',
+            'com.aitutor.hippo': 'pass',
+            'com.aurora.xiaohe.aidoctor': 'pass',
+            'com.baidu.homework': 'pass',
+            'com.greenpoint.android.mc10086.activity': 'pass',
+            'com.htinns': 'pass',
+            'com.kuaiduizuoye.scan': 'pass',
+            'com.kugou.android': 'pass',
+            'com.microsoft.emmx': 'stuck',
+            'com.sinovatech.unicom.ui': 'exit',
+            'com.tencent.qqmusic': 'pass',
+            'com.umetrip.android.msky.app': 'clone',
+            'com.vivo.easyshare': 'pass',
+            'com.wuba.zhuanzhuan': 'pass',
+        }
+        for pkg, state in expected.items():
+            self.assertEqual(c.latest(apps[pkg])["mi17"], state, pkg)
+
     def test_catalog_and_chart_totals(self):
         from collections import Counter
         apps = c.DATA['apps']
         self.assertEqual(len({a['package'] for a in apps}), len(apps))
         self.assertEqual(c.DATA['corpusCount'], len(apps))
         self.assertEqual(Counter(c.result_bucket(a) for a in apps),
-                         {'stable': 208, 'repair': 20, 'review': 15})
+                         {'stable': 231, 'repair': 12})
         self.assertEqual(Counter(r['status'] for r in c.CHART_ROWS),
-                         {'stable': 65, 'repair': 17, 'review': 15, 'excluded': 3})
+                         {'stable': 88, 'repair': 9, 'excluded': 3})
         self.assertEqual(sum(r['tested'] == r['versionName'] for r in c.CHART_ROWS), 67)
         for a in apps:
             self.assertTrue((c.ROOT / a['icon']).is_file(), a['package'])
@@ -114,30 +135,43 @@ class TestCompatibility(unittest.TestCase):
     def test_retested_devices_and_limitations(self):
         apps = {a['package']: a for a in c.DATA['apps']}
         self.assertEqual(c.result_bucket(apps['com.baidu.netdisk']), 'stable')
-        self.assertEqual(c.latest(apps['com.xunlei.downloadprovider'])['mi12'], 'unstable')
+        self.assertEqual(c.latest(apps['com.xunlei.downloadprovider'])['mi12'], 'pass')
         self.assertEqual(c.issues(apps['com.xunlei.downloadprovider'])['background'], ['mi12'])
         self.assertEqual(c.setup_info(apps['com.youku.phone'], 'mi12')['source'], 'installed')
         self.assertEqual(c.latest(apps['com.ximalaya.ting.android'])['mi12'], 'pass')
-        self.assertEqual(c.latest(apps['com.ximalaya.ting.android'])['pad'], 'exit')
-        self.assertEqual(c.latest(apps['com.yitong.mbank.psbc'])['pad'], 'anr')
-        self.assertEqual(c.result_bucket(apps['com.ss.android.auto']), 'review')
+        self.assertEqual(c.latest(apps['com.ximalaya.ting.android'])['pad'], 'pass')
+        thunder = apps['com.xunlei.downloadprovider']
+        self.assertEqual(c.latest(thunder)['mi17'], 'unstable')
+        self.assertEqual(c.latest(thunder)['pad'], 'pass')
 
-    def test_mi12_update_preserves_other_device_failures(self):
+    def test_joint_retest_preserves_failures_and_explicit_conditions(self):
         apps = {a['package']: a for a in c.DATA['apps']}
-        ali = apps['com.alibaba.wireless']
-        self.assertEqual(ali['alias'], '1688')
-        self.assertEqual(c.latest(ali), dict(mi12='pass', mi17='exit', pad='exit'))
-        self.assertEqual(c.issues(ali), {'exit': ['mi17', 'pad']})
+        self.assertEqual(apps['com.alibaba.wireless']['alias'], '1688')
+        for pkg in ('com.alibaba.wireless', 'com.tencent.wemeet.app', 'com.ss.android.article.lite',
+                    'com.ximalaya.ting.android', 'com.netease.cloudmusic'):
+            self.assertEqual(set(c.latest(apps[pkg]).values()), {'pass'}, pkg)
+            self.assertNotIn('exit', c.issues(apps[pkg]))
         ding = apps['com.alibaba.android.rimet']
-        self.assertEqual(c.latest(ding)['mi12'], 'clone')
-        self.assertEqual(c.issues(ding)['import'], ['mi12'])
-        self.assertEqual(c.latest(apps['com.tencent.wemeet.app']),
-                         dict(mi12='pass', mi17='exit', pad='pass'))
+        self.assertEqual(c.latest(ding), dict(mi12='unstable', mi17='clone', pad='clone'))
+        self.assertEqual(set(c.issues(ding)['import']), {'mi17', 'mi12'})
         self.assertEqual(c.latest(apps['com.xhey.xcamera'])['mi12'], 'exit')
-
+        for pkg in ('cn.gov.tax.its', 'com.youku.phone', 'com.ct.client'):
+            app = apps[pkg]
+            self.assertEqual(set(c.latest(app).values()), {'clone'})
+            self.assertEqual(c.conditions(app), ['conditions'])
+            for device in c.DEVICES:
+                self.assertEqual(c.setup_info(app, device)['source'], 'installed')
+        bank = apps['com.yitong.mbank.psbc']
+        self.assertEqual(c.latest(bank), dict(mi17='exit', pad='anr', mi12='pass'))
+        self.assertIn('另一安装包', c.note(apps['com.ct.client'], 'zh'))
+        self.assertEqual(c.latest(apps['com.ss.android.auto']), dict.fromkeys(c.DEVICES, 'pass'))
+        self.assertEqual(c.issues(apps['com.snda.wifilocating'])['background'], list(c.DEVICES))
         deals = apps['com.ss.android.ugc.lifeservices']
-        self.assertEqual(c.latest(deals)['mi12'], 'unstable')
+        self.assertEqual(set(c.latest(deals).values()), {'configured'})
         self.assertNotIn('exit', c.issues(deals))
+        for device in c.DEVICES:
+            self.assertTrue(c.setup_info(deals, device)['locationOnRequest'])
+            self.assertIn('开启定位权限启动兼容', c.setup_labels(deals, device, 'zh'))
 
     def test_phone_chart(self):
         chart = c.CHART_ROWS
