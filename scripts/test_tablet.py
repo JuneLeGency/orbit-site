@@ -1,5 +1,6 @@
 import csv
 import unittest
+from unittest.mock import patch
 from collections import Counter
 
 import compatibility as c
@@ -33,6 +34,19 @@ class TestTabletMatrix(unittest.TestCase):
         with self.assertRaises(ValueError):
             tablet.classify('unknown.package', (version, code), 'PASS', 'pass')
 
+    def test_large_screen_flag_is_reviewed_separately(self):
+        self.assertIs(tablet.adapted('cn.wps.moffice_eng'), True)
+        self.assertIs(tablet.adapted('com.tencent.mm'), False)
+        self.assertTrue(any(layout == 'wide' and not tablet.adapted(pkg)
+                            for pkg, layout in c.LAYOUTS.items()))
+        for pkg in c.LAYOUTS:
+            self.assertIs(type(tablet.adapted(pkg)), bool)
+        app = c.DATA['apps'][0]
+        record = tablet.OBSERVATIONS[app['package']]
+        for bad in (1, 'false', None):
+            with patch.dict(record, largeScreenAdapted=bad), self.assertRaises(ValueError):
+                tablet.classify(app['package'], c.version(app), c.latest(app)['pad'], 'pass')
+
     def test_visible_columns_match_full_csv(self):
         with (tablet.DATA / 'app-matrix.csv').open(encoding='utf-8-sig', newline='') as f:
             rows = list(csv.reader(f))[1:]
@@ -40,13 +54,20 @@ class TestTabletMatrix(unittest.TestCase):
         for app, row in zip(c.DATA['apps'], rows):
             key = c.LAYOUTS[app['package']]
             self.assertEqual(row[:4], [app['name'], app['package'], *c.version(app)])
-            self.assertEqual(len(row), 10)
+            self.assertEqual(len(row), 11)
+            self.assertEqual(row[9], tablet.fit_label(tablet.adapted(app["package"]), "zh"))
             self.assertEqual(row[7:9], [tablet.mode(key, 'zh'), tablet.label(key, 'zh')])
         for lang in ('zh', 'en'):
             html = c.appendix(lang)
             for private in ('.local/compat-lab', '/Users/', 'data-pics=', 'file://'):
                 self.assertNotIn(private, html)
             self.assertIn('id="tablet-layout"', html)
+            self.assertIn('id="large-screen"', html)
+            for app in c.DATA['apps']:
+                card = html.split('id="app-' + app['package'] + '"', 1)[1].split('</article>', 1)[0]
+                flag = tablet.adapted(app['package'])
+                self.assertIn(f'data-large-screen="{str(flag).lower()}"', card)
+                self.assertIn(f'<strong>{tablet.fit_label(flag, lang)}</strong>', card)
             for k, n in Counter(c.LAYOUTS.values()).items():
                 self.assertEqual(html.count(f'data-layout="{k}"'), n)
                 self.assertEqual(html.count(tablet.format_cell(k, lang)), n)

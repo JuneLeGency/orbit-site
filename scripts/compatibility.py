@@ -351,8 +351,8 @@ def appendix(lang):
  <meta name="viewport" content="width=device-width,initial-scale=1">
  <script src="assets/locale.js"></script><title>Orbit · {title}</title>
  <link rel="icon" href="assets/favicon.svg"><link rel="stylesheet" href="assets/style.css"><link rel="stylesheet" href="assets/refresh.css">
- <link rel="stylesheet" href="assets/compatibility.css?v=20261219-tablet">
- <script defer src="assets/compatibility.js?v=20261219-tablet"></script></head><body>
+ <link rel="stylesheet" href="assets/compatibility.css?v=20261219-fit">
+ <script defer src="assets/compatibility.js?v=20261219-fit"></script></head><body>
  {site_header(lang,"compatibility")}<main class="compat-results">
  <div class="results-intro"><h1>{title}</h1><p>{t(f"更新于 {UPDATED.isoformat()} · 按实测版本统计，包含 Orbit 测试版。",f"Updated {UPDATED:%B} {UPDATED.day}, {UPDATED.year} · Results for the listed app versions include recent Orbit candidate builds.")}</p>
  <p>{t("完成必要的隐私确认后，能稳定停留在首页、登录页、新手问卷或家长确认页，即为启动通过。具体功能可能仍有限制。","We accept the privacy prompt if shown. A stable home, sign-in, onboarding questionnaire or parental confirmation screen counts as a pass. Other features may still have limits.")}</p></div>
@@ -369,20 +369,24 @@ def appendix(lang):
  <option value="off">{t("关闭影子通过","Passed with Shadow off")}</option>
  <option value="companion">{t("伴随模式通过","Companion Mode")}</option>
  <option value="supplemental">{t("专项记录","Separate records")}</option>
- {review_option}</select></label>{tablet.controls(LAYOUTS,lang)}</div>
+ {review_option}</select></label>{tablet.controls(LAYOUTS,lang)}
+ <label>{t("大屏适配","Large-screen fit")}<select id="large-screen">
+ <option value="">{t("全部","All")}</option><option value="true">{tablet.fit_label(True,lang)}</option>
+ <option value="false">{tablet.fit_label(False,lang)}</option></select></label></div>
  <p id="catalog-count" aria-live="polite"></p><div class="results-grid">
  <div class="matrix-columns" aria-hidden="true"><span>{t('应用与版本','App and version')}</span>
  {''.join(f'<span>{t(*name)}</span>' for name in DEVICES.values())}
- <span>{t('平板显示','Tablet display')}</span></div>"""
+ <span>{t('平板显示','Tablet display')}</span><span>{t('大屏适配','Large-screen fit')}</span></div>"""
  for app in DATA['apps']:
   results=latest(app)
   bucket=result_bucket(app)
   layout=LAYOUTS[app['package']]
+  adapted=tablet.adapted(app['package'])
   ver,code=version(app)
   chart=RANKED.get(app['package'])
   keywords=' '.join((app['name'],app['package'],app.get('alias',''),ver,code,chart['name'] if chart else ''))
   badge=f'<span class="chart-badge">{t("手机榜","Phone")} #{chart["rank"]}</span>' if chart else ""
-  s+=f"""<article class="compat-app result-card" tabindex="-1" id="app-{e(app['package'])}" data-keywords="{e(keywords)}" data-bucket="{bucket}" data-layout="{layout}" data-normal="{int(layout in tablet.NORMAL)}" data-ranked="{1 if chart else 0}" data-conditions="{' '.join(conditions(app))}">
+  s+=f"""<article class="compat-app result-card" tabindex="-1" id="app-{e(app['package'])}" data-keywords="{e(keywords)}" data-bucket="{bucket}" data-layout="{layout}" data-large-screen="{str(adapted).lower()}" data-normal="{int(layout in tablet.NORMAL)}" data-ranked="{1 if chart else 0}" data-conditions="{' '.join(conditions(app))}">
   <div class="result-card-head"><img src="{e(app['icon'])}" width="40" height="40" loading="lazy" alt=""><div><h3>{e(app['name'])}{badge}</h3>
   <small>{e(ver)} · {e(code)}</small><code>{e(app['package'])}</code></div></div><dl>"""
   for key, device in DEVICES.items():
@@ -397,7 +401,9 @@ def appendix(lang):
    config=''.join(f'<span class="result-setting">{e(item)}</span>' for item in setup)
    s+=f'<div><dt>{t(*device)}</dt><dd><span class="result-pill result-{kind}">{label}</span>{config}</dd></div>'
   s+=f'''</dl><div class="pad-cell"><span class="pad-caption">{t('平板显示','Tablet display')}</span>
-  <div>{tablet.format_cell(layout,lang)}</div></div>'''
+  <div>{tablet.format_cell(layout,lang)}</div></div>
+  <div class="fit-cell"><span class="pad-caption">{t('大屏适配','Large-screen fit')}</span>
+  <strong>{tablet.fit_label(adapted,lang)}</strong></div>'''
   if detail:=note(app,lang):
    s+=f'<p class="result-note">{e(detail)}</p>'
   s+='</article>'

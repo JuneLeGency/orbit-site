@@ -3,1458 +3,1701 @@
     "version": "3.16.70",
     "code": "3016070",
     "padResult": "PASS",
-    "layout": "wide"
+    "layout": "wide",
+    "largeScreenAdapted": true
   },
   "android.zhibo8": {
     "version": "7.2.8",
     "code": "353",
     "padResult": "PASS",
-    "layout": "centered"
+    "layout": "centered",
+    "largeScreenAdapted": false
   },
   "bubei.tingshu.pro": {
     "version": "8.8.03",
     "code": "248803",
     "padResult": "PASS",
-    "layout": "centered"
+    "layout": "centered",
+    "largeScreenAdapted": false
   },
   "cn.com.langeasy.EasyListen": {
     "version": "2.7.18",
     "code": "211",
     "padResult": "pass",
-    "layout": "portrait"
+    "layout": "portrait",
+    "largeScreenAdapted": false
   },
   "cn.dxy.android.aspirin": {
     "version": "11.66.0",
     "code": "20260910",
     "padResult": "PASS",
-    "layout": "wide"
+    "layout": "wide",
+    "largeScreenAdapted": false
   },
   "cn.etouch.ecalendar": {
     "version": "9.9.7",
     "code": "1035",
     "padResult": "PASS",
-    "layout": "centered"
+    "layout": "centered",
+    "largeScreenAdapted": false
   },
   "cn.fjnu.edu.paint": {
     "version": "9.3.4",
     "code": "1169",
     "padResult": "PASS",
-    "layout": "wide"
+    "layout": "wide",
+    "largeScreenAdapted": true
   },
   "cn.medlive.guideline.android": {
     "version": "9.15.0",
     "code": "450",
     "padResult": "PASS",
-    "layout": "centered"
+    "layout": "centered",
+    "largeScreenAdapted": false
   },
   "cn.wps.moffice_eng": {
     "version": "26.9.0",
     "code": "1990",
     "padResult": "PASS",
-    "layout": "wide"
+    "layout": "wide",
+    "largeScreenAdapted": true
   },
   "cn.xiaochuankeji.zuiyouLite": {
     "version": "2.99.370",
     "code": "29937000",
     "padResult": "PASS",
-    "layout": "wide"
+    "layout": "wide",
+    "largeScreenAdapted": false
   },
   "cn.youth.news": {
     "version": "6.4.6",
     "code": "216",
     "padResult": "HOME_VISIBLE",
-    "layout": "centered"
+    "layout": "centered",
+    "largeScreenAdapted": false
   },
   "co.runner.app": {
     "version": "5.47.13",
     "code": "54713",
     "padResult": "PASS",
-    "layout": "centered"
+    "layout": "centered",
+    "largeScreenAdapted": false
   },
   "com.Qunar": {
     "version": "10.4.23",
     "code": "345",
     "padResult": "LOGIN_REQUIRED",
-    "layout": "centered"
+    "layout": "centered",
+    "largeScreenAdapted": false
   },
   "com.adinnet.financialwaiter": {
     "version": "6.0.2",
     "code": "601",
     "padResult": "clone",
-    "layout": "wide"
+    "layout": "wide",
+    "largeScreenAdapted": false
   },
   "com.airbnb.android": {
     "version": "26.36.china",
     "code": "28025573",
     "padResult": "HOME_VISIBLE",
-    "layout": "wide"
+    "layout": "wide",
+    "largeScreenAdapted": true
   },
   "com.alihealth.llm.assistant": {
     "version": "1.2.54",
     "code": "1002031",
     "padResult": "pass",
-    "layout": "portrait"
+    "layout": "portrait",
+    "largeScreenAdapted": false
   },
   "com.android.bankabc": {
     "version": "11.3.0",
     "code": "118",
     "padResult": "configured",
-    "layout": "portrait"
+    "layout": "portrait",
+    "largeScreenAdapted": false
   },
   "com.android.lysq": {
     "version": "2.1.16",
     "code": "99",
     "padResult": "pass",
-    "layout": "portrait"
+    "layout": "portrait",
+    "largeScreenAdapted": false
   },
   "com.android.peiyin.mfpyzs": {
     "version": "2.1.8",
     "code": "218",
     "padResult": "pass",
-    "layout": "portrait"
+    "layout": "portrait",
+    "largeScreenAdapted": false
   },
   "com.android36kr.investment": {
     "version": "7.8.5",
     "code": "25101016",
     "padResult": "PASS",
-    "layout": "centered"
+    "layout": "centered",
+    "largeScreenAdapted": false
   },
   "com.anjuke.android.app": {
     "version": "17.42.0",
     "code": "322404",
     "padResult": "pass",
-    "layout": "portrait"
+    "layout": "portrait",
+    "largeScreenAdapted": false
   },
   "com.antgroup.aijk.android": {
     "version": "1.1.63.8100",
     "code": "2631",
     "padResult": "LOGIN_REQUIRED",
-    "layout": "wide"
+    "layout": "wide",
+    "largeScreenAdapted": false
   },
   "com.auramarker.zine": {
     "version": "6.9.6",
     "code": "494",
     "padResult": "LOGIN_REQUIRED",
-    "layout": "centered"
+    "layout": "centered",
+    "largeScreenAdapted": false
   },
   "com.baidu.carlife": {
     "version": "8.9.7",
     "code": "285",
     "padResult": "authorized",
-    "layout": "wide"
+    "layout": "wide",
+    "largeScreenAdapted": true
   },
   "com.baidu.dumate": {
     "version": "1.14.0.10",
     "code": "114001",
     "padResult": "PASS",
-    "layout": "centered"
+    "layout": "centered",
+    "largeScreenAdapted": false
   },
   "com.baidu.searchbox": {
     "version": "15.76.0.10",
     "code": "513279232",
     "padResult": "PASS",
-    "layout": "wide"
+    "layout": "wide",
+    "largeScreenAdapted": true
   },
   "com.baidu.searchbox.lite": {
     "version": "7.20.0.10",
     "code": "127141120",
     "padResult": "PASS",
-    "layout": "centered"
+    "layout": "centered",
+    "largeScreenAdapted": false
   },
   "com.baidu.video": {
     "version": "8.15.27",
     "code": "1081527002",
     "padResult": "PASS",
-    "layout": "unknown"
+    "layout": "unknown",
+    "largeScreenAdapted": false
   },
   "com.bankcomm.Bankcomm": {
     "version": "10.5.0",
     "code": "40500018",
     "padResult": "PASS",
-    "layout": "centered"
+    "layout": "centered",
+    "largeScreenAdapted": false
   },
   "com.bestrie.aa": {
     "version": "5.3.2",
     "code": "50035",
     "padResult": "LOGIN_REQUIRED",
-    "layout": "wide"
+    "layout": "wide",
+    "largeScreenAdapted": false
   },
   "com.bikann.mfxssk": {
     "version": "2.47.00",
     "code": "20470",
     "padResult": "PASS",
-    "layout": "centered"
+    "layout": "centered",
+    "largeScreenAdapted": false
   },
   "com.boohee.one": {
     "version": "15.8.2",
     "code": "1383",
     "padResult": "PASS",
-    "layout": "centered"
+    "layout": "centered",
+    "largeScreenAdapted": false
   },
   "com.cgbchina.xpt": {
     "version": "11.7.2",
     "code": "20260911",
     "padResult": "HOME_VISIBLE",
-    "layout": "centered"
+    "layout": "centered",
+    "largeScreenAdapted": false
   },
   "com.chaozh.iReaderFree": {
     "version": "8.8.1",
     "code": "80810",
     "padResult": "PASS",
-    "layout": "centered"
+    "layout": "centered",
+    "largeScreenAdapted": false
   },
   "com.chaozh.iReaderFree15": {
     "version": "8.6.9.2",
     "code": "80692",
     "padResult": "PASS",
-    "layout": "centered"
+    "layout": "centered",
+    "largeScreenAdapted": false
   },
   "com.china3s.strip": {
     "version": "17.3.2",
     "code": "1732",
     "padResult": "configured",
-    "layout": "limited"
+    "layout": "limited",
+    "largeScreenAdapted": false
   },
   "com.chinamworld.main": {
     "version": "9.7.0",
     "code": "2381",
     "padResult": "PASS",
-    "layout": "centered"
+    "layout": "centered",
+    "largeScreenAdapted": false
   },
   "com.cib.cibmb": {
     "version": "8.0.4",
     "code": "202",
     "padResult": "PASS",
-    "layout": "centered"
+    "layout": "centered",
+    "largeScreenAdapted": false
   },
   "com.clipzz.media": {
     "version": "4.2.7",
     "code": "427",
     "padResult": "COMPANION_PASS",
-    "layout": "companion"
+    "layout": "companion",
+    "largeScreenAdapted": false
   },
   "com.cmcc.cmvideo": {
     "version": "6.7.5",
     "code": "260705006",
     "padResult": "PASS",
-    "layout": "centered"
+    "layout": "centered",
+    "largeScreenAdapted": false
   },
   "com.codoon.gps": {
     "version": "10.81.0",
     "code": "5680",
     "padResult": "PASS",
-    "layout": "centered"
+    "layout": "centered",
+    "largeScreenAdapted": false
   },
   "com.cyclotron.in": {
     "version": "3.9.9.9",
     "code": "20260928",
     "padResult": "pass",
-    "layout": "centered"
+    "layout": "centered",
+    "largeScreenAdapted": false
   },
   "com.dailyyoga.cn": {
     "version": "9.89.1.0",
     "code": "591",
     "padResult": "ONBOARDING_REACHED",
-    "layout": "centered"
+    "layout": "centered",
+    "largeScreenAdapted": false
   },
   "com.daowangtech.park": {
     "version": "4.2.1",
     "code": "70",
     "padResult": "PASS",
-    "layout": "centered"
+    "layout": "centered",
+    "largeScreenAdapted": false
   },
   "com.dmooo.resumeone": {
     "version": "3.4.7",
     "code": "347",
     "padResult": "LOGIN_REQUIRED",
-    "layout": "wide"
+    "layout": "wide",
+    "largeScreenAdapted": false
   },
   "com.douban.frodo": {
     "version": "7.134.0",
     "code": "362",
     "padResult": "LOGIN_REQUIRED",
-    "layout": "centered"
+    "layout": "centered",
+    "largeScreenAdapted": false
   },
   "com.douguo.recipe": {
     "version": "8.2.30.2",
     "code": "672",
     "padResult": "PASS",
-    "layout": "centered"
+    "layout": "centered",
+    "largeScreenAdapted": false
   },
   "com.duyao.poisonnovel": {
     "version": "2.7.9",
     "code": "279",
     "padResult": "COMPANION_PASS",
-    "layout": "companion"
+    "layout": "companion",
+    "largeScreenAdapted": false
   },
   "com.duyao.poisonnovelgirl": {
     "version": "2.7.7",
     "code": "277",
     "padResult": "PASS",
-    "layout": "centered"
+    "layout": "centered",
+    "largeScreenAdapted": false
   },
   "com.dw.btime": {
     "version": "11.15.5",
     "code": "3800",
     "padResult": "PASS",
-    "layout": "centered"
+    "layout": "centered",
+    "largeScreenAdapted": false
   },
   "com.dz.mfxsqj": {
     "version": "7.22.0",
     "code": "11072200",
     "padResult": "PASS",
-    "layout": "centered"
+    "layout": "centered",
+    "largeScreenAdapted": false
   },
   "com.eastmoney.app.qhsjkh": {
     "version": "7.0.1",
     "code": "7070010",
     "padResult": "PASS",
-    "layout": "centered"
+    "layout": "centered",
+    "largeScreenAdapted": false
   },
   "com.eg.android.AlipayGphone": {
     "version": "12.12.26.8100",
     "code": "212270",
     "padResult": "pass",
-    "layout": "portrait"
+    "layout": "portrait",
+    "largeScreenAdapted": false
   },
   "com.ez08.compass": {
     "version": "8.26.11",
     "code": "2100012172",
     "padResult": "LOGIN_REQUIRED",
-    "layout": "wide"
+    "layout": "wide",
+    "largeScreenAdapted": false
   },
   "com.faloo.BookReader4Android": {
     "version": "7.5.2",
     "code": "352",
     "padResult": "clone",
-    "layout": "centered"
+    "layout": "centered",
+    "largeScreenAdapted": false
   },
   "com.faster.dsyd": {
     "version": "1.7.9",
     "code": "49",
     "padResult": "PASS",
-    "layout": "centered"
+    "layout": "centered",
+    "largeScreenAdapted": false
   },
   "com.fenbi.android.leo": {
     "version": "3.142.2",
     "code": "31420299",
     "padResult": "PASS",
-    "layout": "wide"
+    "layout": "wide",
+    "largeScreenAdapted": true
   },
   "com.fnzh.fnzhapp": {
     "version": "3.7.2",
     "code": "133",
     "padResult": "clone",
-    "layout": "portrait"
+    "layout": "portrait",
+    "largeScreenAdapted": false
   },
   "com.foxit.mobile.pdf.edit": {
     "version": "4.8.33091",
     "code": "1948",
     "padResult": "PASS",
-    "layout": "wide"
+    "layout": "wide",
+    "largeScreenAdapted": false
   },
   "com.funinput.digit": {
     "version": "4.5.14",
     "code": "168",
     "padResult": "PASS",
-    "layout": "centered"
+    "layout": "centered",
+    "largeScreenAdapted": false
   },
   "com.funshion.video.mobile": {
     "version": "4.7.3.12",
     "code": "47312",
     "padResult": "PASS",
-    "layout": "wide"
+    "layout": "wide",
+    "largeScreenAdapted": false
   },
   "com.geekapp.scanner": {
     "version": "5.3.21",
     "code": "301520",
     "padResult": "PASS",
-    "layout": "centered"
+    "layout": "centered",
+    "largeScreenAdapted": false
   },
   "com.golday.miqi": {
     "version": "4.7.0",
     "code": "77",
     "padResult": "PASS",
-    "layout": "centered"
+    "layout": "centered",
+    "largeScreenAdapted": false
   },
   "com.gotokeep.keep": {
     "version": "9.1.50",
     "code": "50113",
     "padResult": "PASS",
-    "layout": "centered"
+    "layout": "centered",
+    "largeScreenAdapted": false
   },
   "com.gszc.yuqiu": {
     "version": "1.0.6",
     "code": "106",
     "padResult": "clone",
-    "layout": "portrait"
+    "layout": "portrait",
+    "largeScreenAdapted": false
   },
   "com.gtgj.view": {
     "version": "8.9.8.4",
     "code": "488",
     "padResult": "PASS",
-    "layout": "centered"
+    "layout": "centered",
+    "largeScreenAdapted": false
   },
   "com.guliguli.youxiao": {
     "version": "2.6.7",
     "code": "62",
     "padResult": "PASS",
-    "layout": "wide"
+    "layout": "wide",
+    "largeScreenAdapted": true
   },
   "com.haowan.yhzyxzs": {
     "version": "1.0.0",
     "code": "10000",
     "padResult": "PASS",
-    "layout": "centered"
+    "layout": "centered",
+    "largeScreenAdapted": false
   },
   "com.hll.phone_recycle": {
     "version": "6.0.5.3",
     "code": "200006053",
     "padResult": "COMPANION_PASS",
-    "layout": "companion"
+    "layout": "companion",
+    "largeScreenAdapted": false
   },
   "com.hm.hmysct": {
     "version": "1.9.2",
     "code": "192",
     "padResult": "PASS",
-    "layout": "centered"
+    "layout": "centered",
+    "largeScreenAdapted": false
   },
   "com.hnjc.dl": {
     "version": "2.9.118",
     "code": "232",
     "padResult": "PASS",
-    "layout": "centered"
+    "layout": "centered",
+    "largeScreenAdapted": false
   },
   "com.huxiu": {
     "version": "9.12.2",
     "code": "91202",
     "padResult": "PASS",
-    "layout": "centered"
+    "layout": "centered",
+    "largeScreenAdapted": false
   },
   "com.icbc": {
     "version": "11.1.0.8.0",
     "code": "1110800",
     "padResult": "configured",
-    "layout": "portrait"
+    "layout": "portrait",
+    "largeScreenAdapted": false
   },
   "com.iflytek.translateapp": {
     "version": "1.0.3681",
     "code": "3681",
     "padResult": "HOME_VISIBLE",
-    "layout": "centered"
+    "layout": "centered",
+    "largeScreenAdapted": false
   },
   "com.ikang.official": {
     "version": "9.2.0",
     "code": "177",
     "padResult": "PASS",
-    "layout": "centered"
+    "layout": "centered",
+    "largeScreenAdapted": false
   },
   "com.immomo.momo": {
     "version": "9.22.8",
     "code": "15054",
     "padResult": "PASS",
-    "layout": "wide"
+    "layout": "wide",
+    "largeScreenAdapted": false
   },
   "com.immomo.vchat": {
     "version": "4.9.8",
     "code": "2180",
     "padResult": "LOGIN_REQUIRED",
-    "layout": "wide"
+    "layout": "wide",
+    "largeScreenAdapted": false
   },
   "com.imoblife.now": {
     "version": "5.2.7",
     "code": "2026091301",
     "padResult": "pass",
-    "layout": "portrait"
+    "layout": "portrait",
+    "largeScreenAdapted": false
   },
   "com.jiaming.qiming": {
     "version": "5.5.4",
     "code": "5540",
     "padResult": "pass",
-    "layout": "portrait"
+    "layout": "portrait",
+    "largeScreenAdapted": false
   },
   "com.jingdong.pdj": {
     "version": "15.10.50",
     "code": "8500030",
     "padResult": "PASS",
-    "layout": "wide"
+    "layout": "wide",
+    "largeScreenAdapted": true
   },
   "com.jkydt.app": {
     "version": "10.0.1",
     "code": "321",
     "padResult": "PASS",
-    "layout": "centered"
+    "layout": "centered",
+    "largeScreenAdapted": false
   },
   "com.ketech.thunderfire": {
     "version": "2.0.203",
     "code": "203",
     "padResult": "LOGIN_REQUIRED",
-    "layout": "centered"
+    "layout": "centered",
+    "largeScreenAdapted": false
   },
   "com.kidsplus.bobo": {
     "version": "4.0.7",
     "code": "26022611",
     "padResult": "PARENTAL_REQUIRED",
-    "layout": "wide"
+    "layout": "wide",
+    "largeScreenAdapted": false
   },
   "com.kuaishou.nebula": {
     "version": "14.8.20.11879",
     "code": "11879",
     "padResult": "clone",
-    "layout": "portrait"
+    "layout": "portrait",
+    "largeScreenAdapted": false
   },
   "com.kylin.read": {
     "version": "7.3.7.32",
     "code": "73732",
     "padResult": "PASS",
-    "layout": "centered"
+    "layout": "centered",
+    "largeScreenAdapted": false
   },
   "com.lanjinger.choiassociatedpress": {
     "version": "8.8.3",
     "code": "235",
     "padResult": "PASS",
-    "layout": "centered"
+    "layout": "centered",
+    "largeScreenAdapted": false
   },
   "com.leisu.sports": {
     "version": "11.1.0",
     "code": "2026070110",
     "padResult": "PASS",
-    "layout": "centered"
+    "layout": "centered",
+    "largeScreenAdapted": false
   },
   "com.lutongnet.brainadventure.plugin": {
     "version": "4.01.05",
     "code": "40105",
     "padResult": "PASS",
-    "layout": "wide"
+    "layout": "wide",
+    "largeScreenAdapted": true
   },
   "com.luyun.diary": {
     "version": "2.5.6",
     "code": "256",
     "padResult": "PASS",
-    "layout": "centered"
+    "layout": "centered",
+    "largeScreenAdapted": false
   },
   "com.mampod.ergedd": {
     "version": "4.9.0",
     "code": "40900",
     "padResult": "PASS",
-    "layout": "centered"
+    "layout": "centered",
+    "largeScreenAdapted": false
   },
   "com.miu360.feidi.passenger": {
     "version": "3.14.7",
     "code": "20260730",
     "padResult": "PASS",
-    "layout": "centered"
+    "layout": "centered",
+    "largeScreenAdapted": false
   },
   "com.mxzfly.haluo": {
     "version": "5.37.1",
     "code": "199",
     "padResult": "PASS",
-    "layout": "centered"
+    "layout": "centered",
+    "largeScreenAdapted": false
   },
   "com.mytian.appstore.rz": {
     "version": "3.7.1.250822",
     "code": "133",
     "padResult": "LOGIN_REQUIRED",
-    "layout": "wide"
+    "layout": "wide",
+    "largeScreenAdapted": false
   },
   "com.netease.moyi": {
     "version": "2.30.1",
     "code": "212",
     "padResult": "LOGIN_REQUIRED",
-    "layout": "centered"
+    "layout": "centered",
+    "largeScreenAdapted": false
   },
   "com.pandavisa": {
     "version": "3.22.5",
     "code": "912",
     "padResult": "pass",
-    "layout": "portrait"
+    "layout": "portrait",
+    "largeScreenAdapted": false
   },
   "com.pdswp.su.smartcalendar": {
     "version": "4.9.3",
     "code": "4930",
     "padResult": "PASS",
-    "layout": "wide"
+    "layout": "wide",
+    "largeScreenAdapted": false
   },
   "com.psyone.brainmusic": {
     "version": "7.0.7",
     "code": "257",
     "padResult": "pass",
-    "layout": "portrait"
+    "layout": "portrait",
+    "largeScreenAdapted": false
   },
   "com.putao.KidReading.bookbook": {
     "version": "2.6.5",
     "code": "20096",
     "padResult": "pass",
-    "layout": "wide"
+    "layout": "wide",
+    "largeScreenAdapted": false
   },
   "com.pzds.pzds": {
     "version": "5.3.7",
     "code": "537",
     "padResult": "PASS",
-    "layout": "centered"
+    "layout": "centered",
+    "largeScreenAdapted": false
   },
   "com.qidian.QDReader": {
     "version": "7.9.476",
     "code": "1976",
     "padResult": "PASS",
-    "layout": "wide"
+    "layout": "wide",
+    "largeScreenAdapted": true
   },
   "com.qihakeji.videoparsemusic": {
     "version": "3.0.6",
     "code": "36",
     "padResult": "COMPANION_PASS",
-    "layout": "companion"
+    "layout": "companion",
+    "largeScreenAdapted": false
   },
   "com.qq.ac.android": {
     "version": "13.0.8",
     "code": "247",
     "padResult": "PASS",
-    "layout": "centered"
+    "layout": "centered",
+    "largeScreenAdapted": false
   },
   "com.realtech.xiaocan": {
     "version": "3.20.9",
     "code": "2970",
     "padResult": "HOME_VISIBLE",
-    "layout": "wide"
+    "layout": "wide",
+    "largeScreenAdapted": false
   },
   "com.rj.syslearning": {
     "version": "7.3.7",
     "code": "243",
     "padResult": "LOGIN_REQUIRED",
-    "layout": "centered"
+    "layout": "centered",
+    "largeScreenAdapted": false
   },
   "com.run.yoga": {
     "version": "4.2.37",
     "code": "63",
     "padResult": "ONBOARDING_REACHED",
-    "layout": "centered"
+    "layout": "centered",
+    "largeScreenAdapted": false
   },
   "com.sankuai.meituan": {
     "version": "12.66.202",
     "code": "1200660202",
     "padResult": "PASS",
-    "layout": "centered"
+    "layout": "centered",
+    "largeScreenAdapted": false
   },
   "com.sankuai.moviepro": {
     "version": "8.13.1",
     "code": "8013011",
     "padResult": "PASS",
-    "layout": "centered"
+    "layout": "centered",
+    "largeScreenAdapted": false
   },
   "com.sdiread.kt.ktandroid": {
     "version": "6.15.1",
     "code": "161",
     "padResult": "PASS",
-    "layout": "centered"
+    "layout": "centered",
+    "largeScreenAdapted": false
   },
   "com.sfacg": {
     "version": "5.2.96",
     "code": "5296",
     "padResult": "default",
-    "layout": "wide"
+    "layout": "wide",
+    "largeScreenAdapted": false
   },
   "com.sieredu.freetiku": {
     "version": "1.13.0",
     "code": "278",
     "padResult": "pass",
-    "layout": "wide"
+    "layout": "wide",
+    "largeScreenAdapted": false
   },
   "com.sinyee.babybus.world": {
     "version": "10.00.80.77",
     "code": "10008077",
     "padResult": "PASS",
-    "layout": "wide"
+    "layout": "wide",
+    "largeScreenAdapted": true
   },
   "com.smile.gifmaker": {
     "version": "14.9.20.50799",
     "code": "50799",
     "padResult": "default",
-    "layout": "portrait"
+    "layout": "portrait",
+    "largeScreenAdapted": false
   },
   "com.sohu.sohuvideo": {
     "version": "10.2.71",
     "code": "10002071",
     "padResult": "PASS",
-    "layout": "wide"
+    "layout": "wide",
+    "largeScreenAdapted": true
   },
   "com.soufun.app": {
     "version": "9.138",
     "code": "340",
     "padResult": "COMPANION_PASS",
-    "layout": "companion"
+    "layout": "companion",
+    "largeScreenAdapted": false
   },
   "com.spa.magic_spa": {
     "version": "3.0.5",
     "code": "20260720",
     "padResult": "clone",
-    "layout": "portrait"
+    "layout": "portrait",
+    "largeScreenAdapted": false
   },
   "com.ss.android.article.news": {
     "version": "18.5.0",
     "code": "18500",
     "padResult": "PASS",
-    "layout": "centered"
+    "layout": "centered",
+    "largeScreenAdapted": false
   },
   "com.ss.android.ugc.live": {
     "version": "40.5.0",
     "code": "400501",
     "padResult": "PASS",
-    "layout": "wide"
+    "layout": "wide",
+    "largeScreenAdapted": false
   },
   "com.ss.readpoem": {
     "version": "6.1.56",
     "code": "246",
     "padResult": "LOGIN_REQUIRED",
-    "layout": "centered"
+    "layout": "centered",
+    "largeScreenAdapted": false
   },
   "com.suanaiyanxishe.loveandroid": {
     "version": "3.2.2",
     "code": "20260417",
     "padResult": "LOGIN_REQUIRED",
-    "layout": "centered"
+    "layout": "centered",
+    "largeScreenAdapted": false
   },
   "com.sutitong.jingtu": {
     "version": "2.1.0",
     "code": "20",
     "padResult": "HOME_VISIBLE",
-    "layout": "centered"
+    "layout": "centered",
+    "largeScreenAdapted": false
   },
   "com.syey.jinrikk": {
     "version": "6.3.6",
     "code": "204",
     "padResult": "PASS",
-    "layout": "centered"
+    "layout": "centered",
+    "largeScreenAdapted": false
   },
   "com.tencent.map": {
     "version": "11.6.0",
     "code": "5994",
     "padResult": "PASS",
-    "layout": "wide"
+    "layout": "wide",
+    "largeScreenAdapted": true
   },
   "com.tencent.tmgp.sixrooms": {
     "version": "10.3.4.1",
     "code": "793",
     "padResult": "LOGIN_REQUIRED",
-    "layout": "centered"
+    "layout": "centered",
+    "largeScreenAdapted": false
   },
   "com.tianyancha.skyeye": {
     "version": "16.9.10",
     "code": "160910",
     "padResult": "PASS",
-    "layout": "centered"
+    "layout": "centered",
+    "largeScreenAdapted": false
   },
   "com.tipsoon.android": {
     "version": "5.0.73",
     "code": "712",
     "padResult": "PASS",
-    "layout": "centered"
+    "layout": "centered",
+    "largeScreenAdapted": false
   },
   "com.tommy.mjtt_an_pro": {
     "version": "8.0.5",
     "code": "473",
     "padResult": "PASS",
-    "layout": "centered"
+    "layout": "centered",
+    "largeScreenAdapted": false
   },
   "com.touchtv.touchtv": {
     "version": "7.0.1",
     "code": "217",
     "padResult": "unstable",
-    "layout": "failed"
+    "layout": "failed",
+    "largeScreenAdapted": false
   },
   "com.towords": {
     "version": "15.80",
     "code": "158000",
     "padResult": "LOGIN_REQUIRED",
-    "layout": "wide"
+    "layout": "wide",
+    "largeScreenAdapted": false
   },
   "com.vistastory.news": {
     "version": "3.7.4",
     "code": "122",
     "padResult": "PASS",
-    "layout": "centered"
+    "layout": "centered",
+    "largeScreenAdapted": false
   },
   "com.xiachufang": {
     "version": "8.8.93",
     "code": "933",
     "padResult": "PASS",
-    "layout": "centered"
+    "layout": "centered",
+    "largeScreenAdapted": false
   },
   "com.xiangha": {
     "version": "10.3.3",
     "code": "673",
     "padResult": "PASS",
-    "layout": "centered"
+    "layout": "centered",
+    "largeScreenAdapted": false
   },
   "com.xiaobanlong.main": {
     "version": "10.5.3",
     "code": "484",
     "padResult": "PASS",
-    "layout": "centered"
+    "layout": "centered",
+    "largeScreenAdapted": false
   },
   "com.xiaoenai.app": {
     "version": "9.6.28",
     "code": "6159",
     "padResult": "LOGIN_REQUIRED",
-    "layout": "centered"
+    "layout": "centered",
+    "largeScreenAdapted": false
   },
   "com.xiaolachuxing.user": {
     "version": "2.4.14",
     "code": "20414",
     "padResult": "PASS",
-    "layout": "centered"
+    "layout": "centered",
+    "largeScreenAdapted": false
   },
   "com.xingjiabi.shengsheng": {
     "version": "8.7.0.1",
     "code": "8701",
     "padResult": "LOGIN_REQUIRED",
-    "layout": "centered"
+    "layout": "centered",
+    "largeScreenAdapted": false
   },
   "com.xinli.yixinli": {
     "version": "11.0.37",
     "code": "100110037",
     "padResult": "HOME_VISIBLE",
-    "layout": "wide"
+    "layout": "wide",
+    "largeScreenAdapted": false
   },
   "com.xlzg.sign": {
     "version": "2026.02.15",
     "code": "20260215",
     "padResult": "LOGIN_REQUIRED",
-    "layout": "centered"
+    "layout": "centered",
+    "largeScreenAdapted": false
   },
   "com.xs.fm": {
     "version": "6.7.1.32",
     "code": "671",
     "padResult": "PASS",
-    "layout": "centered"
+    "layout": "centered",
+    "largeScreenAdapted": false
   },
   "com.xs.fm.lite": {
     "version": "6.7.1.32",
     "code": "671",
     "padResult": "PASS",
-    "layout": "centered"
+    "layout": "centered",
+    "largeScreenAdapted": false
   },
   "com.xuexue.ai.english.android": {
     "version": "4.9.0.330",
     "code": "330",
     "padResult": "PASS",
-    "layout": "wide"
+    "layout": "wide",
+    "largeScreenAdapted": true
   },
   "com.xunlianying.app": {
     "version": "1.4.5",
     "code": "55",
     "padResult": "LOGIN_REQUIRED",
-    "layout": "centered"
+    "layout": "centered",
+    "largeScreenAdapted": false
   },
   "com.yaya.zone": {
     "version": "13.11.1",
     "code": "131110007",
     "padResult": "PASS",
-    "layout": "centered"
+    "layout": "centered",
+    "largeScreenAdapted": false
   },
   "com.ygkj.chelaile.standard": {
     "version": "7.6.3",
     "code": "432",
     "padResult": "pass",
-    "layout": "portrait"
+    "layout": "portrait",
+    "largeScreenAdapted": false
   },
   "com.yougewang.aiyundong": {
     "version": "9.9.2",
     "code": "299",
     "padResult": "COMPANION_PASS",
-    "layout": "companion"
+    "layout": "companion",
+    "largeScreenAdapted": false
   },
   "com.yuesheng.taidaowei": {
     "version": "3.2.20",
     "code": "3220",
     "padResult": "configured",
-    "layout": "limited"
+    "layout": "limited",
+    "largeScreenAdapted": false
   },
   "com.yz.studio.pysq": {
     "version": "2.2.41",
     "code": "441",
     "padResult": "pass",
-    "layout": "centered"
+    "layout": "centered",
+    "largeScreenAdapted": false
   },
   "com.yz.studio.tts": {
     "version": "2.2.28",
     "code": "99",
     "padResult": "pass",
-    "layout": "portrait"
+    "layout": "portrait",
+    "largeScreenAdapted": false
   },
   "com.zhezhesy.games": {
     "version": "2.5.9",
     "code": "25900",
     "padResult": "HOME_VISIBLE",
-    "layout": "centered"
+    "layout": "centered",
+    "largeScreenAdapted": false
   },
   "com.zhuying.zq": {
     "version": "2.1.0",
     "code": "30",
     "padResult": "HOME_VISIBLE",
-    "layout": "centered"
+    "layout": "centered",
+    "largeScreenAdapted": false
   },
   "com.ziroom.ziroomcustomer": {
     "version": "7.21.7",
     "code": "443",
     "padResult": "PASS",
-    "layout": "centered"
+    "layout": "centered",
+    "largeScreenAdapted": false
   },
   "com.zszyysc.game": {
     "version": "1.0.8",
     "code": "10850",
     "padResult": "pass",
-    "layout": "portrait"
+    "layout": "portrait",
+    "largeScreenAdapted": false
   },
   "ctrip.android.view": {
     "version": "8.96.2",
     "code": "2118",
     "padResult": "PASS",
-    "layout": "centered"
+    "layout": "centered",
+    "largeScreenAdapted": false
   },
   "im.xingzhe": {
     "version": "3.27.6",
     "code": "2026081701",
     "padResult": "PASS",
-    "layout": "wide"
+    "layout": "wide",
+    "largeScreenAdapted": false
   },
   "io.moreless.tide": {
     "version": "5.6.7",
     "code": "1589",
     "padResult": "PASS",
-    "layout": "wide"
+    "layout": "wide",
+    "largeScreenAdapted": true
   },
   "me.ddkj.cp": {
     "version": "8.46.0",
     "code": "380",
     "padResult": "LOGIN_REQUIRED",
-    "layout": "wide"
+    "layout": "wide",
+    "largeScreenAdapted": false
   },
   "net.cheoo.littleboy": {
     "version": "0.90.048",
     "code": "49",
     "padResult": "LOGIN_REQUIRED",
-    "layout": "centered"
+    "layout": "centered",
+    "largeScreenAdapted": false
   },
   "net.ffrj.pinkwallet": {
     "version": "5.60",
     "code": "5600",
     "padResult": "LOGIN_REQUIRED",
-    "layout": "centered"
+    "layout": "centered",
+    "largeScreenAdapted": false
   },
   "uni.UNI3F3F8C0": {
     "version": "1.1.8",
     "code": "125",
     "padResult": "clone",
-    "layout": "limited"
+    "layout": "limited",
+    "largeScreenAdapted": false
   },
   "wei.com.kai.wei.kaikai.wei": {
     "version": "V1.0",
     "code": "1",
     "padResult": "PASS",
-    "layout": "centered"
+    "layout": "centered",
+    "largeScreenAdapted": false
   },
   "zjdf.zhaogongzuo": {
     "version": "6.7.14",
     "code": "6071414",
     "padResult": "COMPANION_PASS",
-    "layout": "companion"
+    "layout": "companion",
+    "largeScreenAdapted": false
   },
   "com.tencent.mm": {
     "version": "8.0.78",
     "code": "3180",
     "padResult": "LOGIN_REQUIRED",
-    "layout": "centered"
+    "layout": "centered",
+    "largeScreenAdapted": false
   },
   "com.tencent.mobileqq": {
     "version": "9.3.70",
     "code": "16410",
     "padResult": "LOGIN_REQUIRED",
-    "layout": "wide"
+    "layout": "wide",
+    "largeScreenAdapted": false
   },
   "com.quark.browser": {
     "version": "10.18.5.1160",
     "code": "1160",
     "padResult": "PASS",
-    "layout": "centered"
+    "layout": "centered",
+    "largeScreenAdapted": false
   },
   "com.phoenix.read": {
     "version": "7.2.9.32",
     "code": "72932",
     "padResult": "PASS",
-    "layout": "wide"
+    "layout": "wide",
+    "largeScreenAdapted": false
   },
   "com.ss.android.ugc.aweme": {
     "version": "39.0.0",
     "code": "390001",
     "padResult": "PASS",
-    "layout": "centered"
+    "layout": "centered",
+    "largeScreenAdapted": false
   },
   "com.larus.nova": {
     "version": "14.0.0",
     "code": "14000001",
     "padResult": "PASS",
-    "layout": "wide"
+    "layout": "wide",
+    "largeScreenAdapted": true
   },
   "com.xingin.xhs": {
     "version": "9.40.1",
     "code": "9401803",
     "padResult": "PASS",
-    "layout": "centered"
+    "layout": "centered",
+    "largeScreenAdapted": false
   },
   "com.jingdong.app.mall": {
     "version": "16.0.50",
     "code": "102810",
     "padResult": "pass",
-    "layout": "portrait"
+    "layout": "portrait",
+    "largeScreenAdapted": false
   },
   "tv.danmaku.bili": {
     "version": "9.13.0",
     "code": "9130500",
     "padResult": "PASS",
-    "layout": "centered"
+    "layout": "centered",
+    "largeScreenAdapted": false
   },
   "com.taobao.idlefish": {
     "version": "7.28.40",
     "code": "521",
     "padResult": "pass",
-    "layout": "unknown"
+    "layout": "unknown",
+    "largeScreenAdapted": false
   },
   "com.ss.android.ugc.aweme.lite": {
     "version": "40.6.0",
     "code": "400601",
     "padResult": "PASS",
-    "layout": "centered"
+    "layout": "centered",
+    "largeScreenAdapted": false
   },
   "com.luna.music": {
     "version": "21.1.0",
     "code": "100211030",
     "padResult": "pass",
-    "layout": "wide"
+    "layout": "wide",
+    "largeScreenAdapted": true
   },
   "com.UCMobile": {
     "version": "19.3.2.1568",
     "code": "11568",
     "padResult": "PASS",
-    "layout": "centered"
+    "layout": "centered",
+    "largeScreenAdapted": false
   },
   "com.tencent.mtt": {
     "version": "20.4.0.0035",
     "code": "20400500",
     "padResult": "HOME_VISIBLE",
-    "layout": "wide"
+    "layout": "wide",
+    "largeScreenAdapted": true
   },
   "com.xunmeng.pinduoduo": {
     "version": "8.26.0",
     "code": "82600",
     "padResult": "PASS",
-    "layout": "centered"
+    "layout": "centered",
+    "largeScreenAdapted": false
   },
   "com.dragon.read": {
     "version": "7.3.9.32",
     "code": "73932",
     "padResult": "PASS",
-    "layout": "wide"
+    "layout": "wide",
+    "largeScreenAdapted": true
   },
   "com.aliyun.tongyi": {
     "version": "7.8.7.3135",
     "code": "70807",
     "padResult": "pass",
-    "layout": "centered"
+    "layout": "centered",
+    "largeScreenAdapted": false
   },
   "com.ss.android.ugc.livelite": {
     "version": "41.5.0",
     "code": "410501",
     "padResult": "pass",
-    "layout": "wide"
+    "layout": "wide",
+    "largeScreenAdapted": false
   },
   "com.cat.readall": {
     "version": "19.6.0",
     "code": "19600",
     "padResult": "pass",
-    "layout": "centered"
+    "layout": "centered",
+    "largeScreenAdapted": false
   },
   "com.MobileTicket": {
     "version": "5.9.6.8",
     "code": "280",
     "padResult": "pass",
-    "layout": "limited"
+    "layout": "limited",
+    "largeScreenAdapted": false
   },
   "com.lemon.lv": {
     "version": "22.6.0",
     "code": "226001600",
     "padResult": "pass",
-    "layout": "wide"
+    "layout": "wide",
+    "largeScreenAdapted": true
   },
   "com.baidu.homework": {
     "version": "14.57.0",
     "code": "2890",
     "padResult": "pass",
-    "layout": "unknown"
+    "layout": "unknown",
+    "largeScreenAdapted": false
   },
   "com.netease.cloudmusic": {
     "version": "9.6.43",
     "code": "9006043",
     "padResult": "pass",
-    "layout": "wide"
+    "layout": "wide",
+    "largeScreenAdapted": false
   },
   "com.deepseek.chat": {
     "version": "2.10.3",
     "code": "307",
     "padResult": "pass",
-    "layout": "wide"
+    "layout": "wide",
+    "largeScreenAdapted": false
   },
   "com.ss.android.yumme.video": {
     "version": "41.6.0",
     "code": "410601",
     "padResult": "pass",
-    "layout": "wide"
+    "layout": "wide",
+    "largeScreenAdapted": true
   },
   "com.kugou.android": {
     "version": "22.0.0",
     "code": "22009",
     "padResult": "pass",
-    "layout": "wide"
+    "layout": "wide",
+    "largeScreenAdapted": false
   },
   "com.sina.weibo": {
     "version": "16.12.1",
     "code": "8311",
     "padResult": "pass",
-    "layout": "centered"
+    "layout": "centered",
+    "largeScreenAdapted": false
   },
   "com.xt.retouch": {
     "version": "16.5.0",
     "code": "165080",
     "padResult": "pass",
-    "layout": "wide"
+    "layout": "wide",
+    "largeScreenAdapted": true
   },
   "cn.soulapp.android": {
     "version": "6.46.0",
     "code": "26120804",
     "padResult": "pass",
-    "layout": "centered"
+    "layout": "centered",
+    "largeScreenAdapted": false
   },
   "com.taobao.taobao": {
     "version": "10.70.10",
     "code": "871",
     "padResult": "pass",
-    "layout": "wide"
+    "layout": "wide",
+    "largeScreenAdapted": true
   },
   "com.tencent.qqmusic": {
     "version": "21.0.6.8",
     "code": "7808",
     "padResult": "pass",
-    "layout": "centered"
+    "layout": "centered",
+    "largeScreenAdapted": false
   },
   "com.autonavi.minimap": {
     "version": "17.06.0.2020",
     "code": "170600",
     "padResult": "pass",
-    "layout": "wide"
+    "layout": "wide",
+    "largeScreenAdapted": true
   },
   "com.greenpoint.android.mc10086.activity": {
     "version": "12.5.9",
     "code": "125902",
     "padResult": "pass",
-    "layout": "limited"
+    "layout": "limited",
+    "largeScreenAdapted": false
   },
   "com.xunlei.downloadprovider": {
     "version": "25.3.50.336",
     "code": "18336",
     "padResult": "pass",
-    "layout": "wide"
+    "layout": "wide",
+    "largeScreenAdapted": false
   },
   "com.tencent.qqlive": {
     "version": "9.05.05.32663",
     "code": "32663",
     "padResult": "pass",
-    "layout": "wide"
+    "layout": "wide",
+    "largeScreenAdapted": true
   },
   "com.ct.client": {
     "version": "13.1.0",
     "code": "13100",
     "padResult": "clone",
-    "layout": "centered"
+    "layout": "centered",
+    "largeScreenAdapted": false
   },
   "com.aitutor.hippo": {
     "version": "5.6.1",
     "code": "50601",
     "padResult": "pass",
-    "layout": "wide"
+    "layout": "wide",
+    "largeScreenAdapted": false
   },
   "com.baidu.netdisk": {
     "version": "13.39.2",
     "code": "4296",
     "padResult": "pass",
-    "layout": "centered"
+    "layout": "centered",
+    "largeScreenAdapted": false
   },
   "com.unionpay": {
     "version": "10.4.0",
     "code": "4670",
     "padResult": "pass",
-    "layout": "centered"
+    "layout": "centered",
+    "largeScreenAdapted": false
   },
   "com.shizhuang.duapp": {
     "version": "6.6.0",
     "code": "1180",
     "padResult": "pass",
-    "layout": "wide"
+    "layout": "wide",
+    "largeScreenAdapted": true
   },
   "cn.gov.tax.its": {
     "version": "2.3.7",
     "code": "20307",
     "padResult": "clone",
-    "layout": "centered"
+    "layout": "centered",
+    "largeScreenAdapted": false
   },
   "com.kwai.videoeditor": {
     "version": "8.28.0.828002",
     "code": "828002",
     "padResult": "pass",
-    "layout": "wide"
+    "layout": "wide",
+    "largeScreenAdapted": true
   },
   "com.kwai.hisense": {
     "version": "3.175.0.351631",
     "code": "351631",
     "padResult": "pass",
-    "layout": "centered"
+    "layout": "centered",
+    "largeScreenAdapted": false
   },
   "com.tmri.app.main": {
     "version": "3.6.1",
     "code": "30601",
     "padResult": "pass",
-    "layout": "centered"
+    "layout": "centered",
+    "largeScreenAdapted": false
   },
   "com.wuba.zhuanzhuan": {
     "version": "12.22.15",
     "code": "12022015",
     "padResult": "pass",
-    "layout": "centered"
+    "layout": "centered",
+    "largeScreenAdapted": false
   },
   "com.microsoft.emmx": {
     "version": "158.0.4370.61",
     "code": "437006105",
     "padResult": "stuck",
-    "layout": "failed"
+    "layout": "failed",
+    "largeScreenAdapted": false
   },
   "com.qiyi.video": {
     "version": "17.12.0",
     "code": "800171250",
     "padResult": "pass",
-    "layout": "centered"
+    "layout": "centered",
+    "largeScreenAdapted": false
   },
   "com.alibaba.android.rimet": {
     "version": "9.0.17",
     "code": "1288",
     "padResult": "clone",
-    "layout": "centered"
+    "layout": "centered",
+    "largeScreenAdapted": false
   },
   "com.hpbr.bosszhipin": {
     "version": "14.220",
     "code": "1422010",
     "padResult": "pass",
-    "layout": "centered"
+    "layout": "centered",
+    "largeScreenAdapted": false
   },
   "com.alibaba.wireless": {
     "version": "12.30.0.0",
     "code": "2134122884",
     "padResult": "pass",
-    "layout": "wide"
+    "layout": "wide",
+    "largeScreenAdapted": false
   },
   "com.antgroup.leopard.android": {
     "version": "2.2.80.8000",
     "code": "103781",
     "padResult": "pass",
-    "layout": "wide"
+    "layout": "wide",
+    "largeScreenAdapted": false
   },
   "com.ss.android.auto": {
     "version": "9.3.6",
     "code": "936",
     "padResult": "pass",
-    "layout": "centered"
+    "layout": "centered",
+    "largeScreenAdapted": false
   },
   "com.dianping.v1": {
     "version": "11.77.3",
     "code": "11077003",
     "padResult": "pass",
-    "layout": "centered"
+    "layout": "centered",
+    "largeScreenAdapted": false
   },
   "com.ximalaya.ting.android": {
     "version": "9.5.38.3",
     "code": "10829",
     "padResult": "pass",
-    "layout": "wide"
+    "layout": "wide",
+    "largeScreenAdapted": true
   },
   "com.xhey.xcamera": {
     "version": "v3.0.510.4",
     "code": "30051004",
     "padResult": "exit",
-    "layout": "failed"
+    "layout": "failed",
+    "largeScreenAdapted": false
   },
   "com.mt.mtxx.mtxx": {
     "version": "12.26.0",
     "code": "122600",
     "padResult": "pass",
-    "layout": "wide"
+    "layout": "wide",
+    "largeScreenAdapted": true
   },
   "com.ss.android.article.video": {
     "version": "10.9.0",
     "code": "1090",
     "padResult": "pass",
-    "layout": "centered"
+    "layout": "centered",
+    "largeScreenAdapted": false
   },
   "my.maya.android": {
     "version": "41.6.0",
     "code": "410601",
     "padResult": "pass",
-    "layout": "wide"
+    "layout": "wide",
+    "largeScreenAdapted": false
   },
   "com.tencent.wemeet.app": {
     "version": "3.50.0.449",
     "code": "2024141723",
     "padResult": "pass",
-    "layout": "centered"
+    "layout": "centered",
+    "largeScreenAdapted": false
   },
   "com.shoujiduoduo.ringtone": {
     "version": "8.10.57.0",
     "code": "60810570",
     "padResult": "pass",
-    "layout": "centered"
+    "layout": "centered",
+    "largeScreenAdapted": false
   },
   "com.kuaiduizuoye.scan": {
     "version": "7.13.2",
     "code": "1910",
     "padResult": "pass",
-    "layout": "centered"
+    "layout": "centered",
+    "largeScreenAdapted": false
   },
   "com.ss.android.article.lite": {
     "version": "19.6.0.0",
     "code": "19600",
     "padResult": "pass",
-    "layout": "centered"
+    "layout": "centered",
+    "largeScreenAdapted": false
   },
   "com.tencent.transfer": {
     "version": "1.5.56",
     "code": "1292",
     "padResult": "pass",
-    "layout": "centered"
+    "layout": "centered",
+    "largeScreenAdapted": false
   },
   "com.snda.wifilocating": {
     "version": "5.2.61",
     "code": "261211",
     "padResult": "pass",
-    "layout": "wide"
+    "layout": "wide",
+    "largeScreenAdapted": false
   },
   "com.parallel.odyssey": {
     "version": "2.39.0",
     "code": "2390050",
     "padResult": "pass",
-    "layout": "wide"
+    "layout": "wide",
+    "largeScreenAdapted": false
   },
   "com.sinovatech.unicom.ui": {
     "version": "13.3",
     "code": "198",
     "padResult": "pass",
-    "layout": "centered"
+    "layout": "centered",
+    "largeScreenAdapted": false
   },
   "com.vivo.easyshare": {
     "version": "7.4.2.14",
     "code": "9402027",
     "padResult": "pass",
-    "layout": "wide"
+    "layout": "wide",
+    "largeScreenAdapted": false
   },
   "com.baidu.BaiduMap": {
     "version": "22.3.0",
     "code": "1680",
     "padResult": "pass",
-    "layout": "wide"
+    "layout": "wide",
+    "largeScreenAdapted": true
   },
   "com.zidongdianji": {
     "version": "2.1.13.7",
     "code": "62",
     "padResult": "pass",
-    "layout": "centered"
+    "layout": "centered",
+    "largeScreenAdapted": false
   },
   "net.huanci.hsjpro": {
     "version": "3.5.0",
     "code": "329",
     "padResult": "pass",
-    "layout": "wide"
+    "layout": "wide",
+    "largeScreenAdapted": false
   },
   "com.tencent.hunyuan.app.chat": {
     "version": "2.97.0",
     "code": "70268161",
     "padResult": "pass",
-    "layout": "wide"
+    "layout": "wide",
+    "largeScreenAdapted": true
   },
   "com.xingye.app": {
     "version": "2.65.209",
     "code": "2650209",
     "padResult": "pass",
-    "layout": "centered"
+    "layout": "centered",
+    "largeScreenAdapted": false
   },
   "com.youku.phone": {
     "version": "11.2.28",
     "code": "936",
     "padResult": "clone",
-    "layout": "wide"
+    "layout": "wide",
+    "largeScreenAdapted": true
   },
   "com.ss.android.ugc.lifeservices": {
     "version": "38.4.1",
     "code": "380402",
     "padResult": "configured",
-    "layout": "wide"
+    "layout": "wide",
+    "largeScreenAdapted": false
   },
   "com.yitong.mbank.psbc": {
     "version": "12.0.1",
     "code": "215",
     "padResult": "anr",
-    "layout": "failed"
+    "layout": "failed",
+    "largeScreenAdapted": false
   },
   "com.fvcorp.android.aijiasuclient": {
     "version": "4.12.2.0",
     "code": "134",
     "padResult": "pass",
-    "layout": "portrait"
+    "layout": "portrait",
+    "largeScreenAdapted": false
   },
   "com.dewmobile.kuaiya": {
     "version": "6.7.5 (CN)",
     "code": "515",
     "padResult": "pass",
-    "layout": "centered"
+    "layout": "centered",
+    "largeScreenAdapted": false
   },
   "com.aurora.xiaohe.aidoctor": {
     "version": "4.7.0",
     "code": "407080",
     "padResult": "pass",
-    "layout": "centered"
+    "layout": "centered",
+    "largeScreenAdapted": false
   },
   "com.duolingo": {
     "version": "6.108.3-china",
     "code": "2514",
     "padResult": "pass",
-    "layout": "centered"
+    "layout": "centered",
+    "largeScreenAdapted": false
   },
   "cn.xuexi.android": {
     "version": "2.75.0",
     "code": "27503",
     "padResult": "pass",
-    "layout": "unknown"
+    "layout": "unknown",
+    "largeScreenAdapted": false
   },
   "com.umetrip.android.msky.app": {
     "version": "8.7.0",
     "code": "704",
     "padResult": "exit",
-    "layout": "failed"
+    "layout": "failed",
+    "largeScreenAdapted": false
   },
   "com.htinns": {
     "version": "9.50.0",
     "code": "10095000",
     "padResult": "pass",
-    "layout": "centered"
+    "layout": "centered",
+    "largeScreenAdapted": false
   },
   "com.bytedance.dreamina": {
     "version": "2.4.6",
     "code": "2461600",
     "padResult": "pass",
-    "layout": "centered"
+    "layout": "centered",
+    "largeScreenAdapted": false
   }
 }
